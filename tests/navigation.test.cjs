@@ -7,7 +7,7 @@ const vm = require('node:vm');
 const source = process.env.APP_SOURCE ? fs.readFileSync(process.env.APP_SOURCE, 'utf8') : fs.readFileSync('app.js', 'utf8');
 const fixture = Object.fromEntries(['vocabulary', 'spelling', 'grammar', 'reading', 'listening'].map(k => [k, JSON.parse(fs.readFileSync(`data/exams/2026-10-quiz1/${k}.json`))]));
 
-function harness() {
+function harness(appSource = source) {
   const elements = new Map(), timers = new Map(), saved = new Map(), historyEntries = [];
   let timerId = 0, choices = [], renderedButtons = [], cancelCount = 0;
   function element(id) {
@@ -36,7 +36,7 @@ function harness() {
     return [];
   }, title: '' }, localStorage: { getItem: k => saved.get(k) || null, setItem: (k,v) => saved.set(k,v), removeItem: k => saved.delete(k) }, setTimeout(fn) { timers.set(++timerId, fn); return timerId; }, clearTimeout: id => timers.delete(id), confirm: () => false, fetch: async () => { throw Error('Unexpected fetch'); }, console });
   // Only omit startup networking. All renderers and click handlers are unchanged.
-  vm.runInContext(source.replace(/loadAll\(\)\.then\(renderHome\);\s*$/, '').replace(/loadAll\(\);\s*$/, ''), context);
+  vm.runInContext(appSource.replace(/loadAll\(\)\.then\(renderHome\);\s*$/, '').replace(/loadAll\(\);\s*$/, ''), context);
   const run = code => vm.runInContext(code, context);
   context.fixture = fixture;
   run(`currentExam = { id: '2026-10-quiz1', title: 'Grade 5 Quiz 1', subtitle: 'Module 1', grade: 5 }; Object.assign(data, fixture); examIndex.exams = [currentExam, {id:'other', title:'Other test', subtitle:'Module 2', available:true}]; currentExam.available = true;`);
@@ -878,6 +878,109 @@ test('midterm reading: the correct choice is not usually the longest (no length 
 
 // ---------- Grade 5 Fall Quiz 2 (Module 3) ----------
 const quiz2 = Object.fromEntries(['vocabulary', 'spelling', 'grammar', 'reading', 'listening', 'game'].map(k => [k, JSON.parse(fs.readFileSync(`data/exams/2026-12-quiz2/${k}.json`))]));
+
+test('FoxLand offers two six-question missions only on Quiz 2, plus complete practice', () => {
+  const h = quiz2Harness(); h.run('renderHome()');
+  assert.match(h.element('app').innerHTML, /Small missions/);
+  assert.equal(h.buttons().filter(b => b.dataset.foxQuest).length, 2);
+  assert.match(h.element('app').innerHTML, /Full practice & daily missions/);
+  assert.match(h.element('app').innerHTML, /data-fox-topic="reading"/);
+  for (const id of ['signals', 'rescue']) {
+    h.run(`startFoxlandQuest('${id}')`);
+    assert.match(h.element('app').innerHTML, /of 6/);
+    h.element('back-btn').onclick();
+    assert.match(h.element('app').innerHTML, /Small missions/);
+  }
+  h.run("currentExam.id='2026-11-midterm'; renderHome()");
+  assert.doesNotMatch(h.element('app').innerHTML, /Small missions/);
+});
+
+test('a finished FoxLand mission earns stars once without replacing full scores or finishing daily missions', () => {
+  const h = quiz2Harness();
+  h.run("shuffle = a => a; writeProgress('vocab:word', 55); startFoxlandQuest('signals')");
+  for (let i = 0; i < 6; i++) {
+    const choice = h.choices().find(b => b.dataset.idx === '0');
+    choice.onclick(); choice.onclick(); h.flush();
+  }
+  assert.match(h.element('app').innerHTML, /Crew safely home/);
+  assert.equal(h.run('ensureExamGame().stars'), 10);
+  assert.equal(h.run('foxlandState().rounds.length'), 1);
+  assert.equal(h.run("readProgress('vocab:word').best"), 55);
+  assert.equal(h.run('Object.keys(ensureExamGame().scores).length'), 0);
+  assert.equal(h.run('dailyMissionCount().done'), 0);
+  h.flush();
+  assert.equal(h.run('ensureExamGame().stars'), 10);
+  h.element('fox-return').onclick();
+  assert.match(h.element('app').innerHTML, /1 completed today/);
+  assert.equal(h.run("foxlandQuests().find(q => q.id==='signals').mode"), 'blank');
+});
+
+test('ending a FoxLand mission early saves mistakes but gives no stars or completed mission', () => {
+  const h = quiz2Harness(); h.run("shuffle = a => a; startFoxlandQuest('signals')");
+  h.choices().find(b => b.dataset.idx === '1').onclick();
+  h.element('quiz-next').onclick(); h.element('quiz-end').onclick();
+  assert.match(h.element('app').innerHTML, /Round ended/);
+  assert.equal(h.run('ensureExamGame().stars'), 0);
+  assert.equal(h.run('foxlandState().rounds.length'), 0);
+  assert.equal(h.run("missedItems('vocab:word').length"), 1);
+  h.run('vocabularyTopic()');
+  assert.match(h.element('app').innerHTML, /Review Definition → Word \(1\)/);
+});
+
+test('base decorations unlock with lifetime stars, save the selection, and cannot spend stars', () => {
+  const h = quiz2Harness(); h.run('renderHome()');
+  const locked = h.buttons().find(b => b.dataset.foxDecor === 'rocket');
+  assert.match(locked.attrs, /disabled/);
+  locked.onclick();
+  assert.equal(h.run('foxlandState().decor'), 'flag');
+  h.run('ensureExamGame().stars = 20; renderHome()');
+  h.buttons().find(b => b.dataset.foxDecor === 'treehouse').onclick();
+  assert.equal(h.run('foxlandState().decor'), 'treehouse');
+  assert.equal(h.run('ensureExamGame().stars'), 20);
+  const stored = JSON.parse(h.saved.get('cs-english-exam-game'));
+  assert.equal(stored['2026-12-quiz2'].foxland.decor, 'treehouse');
+  assert.match(h.element('app').innerHTML, /Treetop hideout/);
+});
+
+test('FoxLand grammar rotates units and keeps its scores out of full-set badges', () => {
+  const h = quiz2Harness(); h.run("shuffle = a => a; startFoxlandQuest('rescue')");
+  const set = quiz2.grammar.practiceSets.find(s => s.id === 'mng-l7-book');
+  for (const q of set.items.slice(0, 6)) {
+    h.choices().find(b => +b.dataset.idx === q.answer).onclick(); h.flush();
+  }
+  assert.equal(h.run('foxlandState().rounds.length'), 1);
+  assert.equal(h.run('Object.keys(progress).length'), 0);
+  assert.equal(h.run('Object.keys(ensureExamGame().badges).length'), 0);
+  assert.equal(h.run("foxlandQuests().find(q => q.id==='rescue').setId"), 'mng-l8-book');
+});
+
+test('offline preview loads the real app, art, and exam without any server request', async () => {
+  const os = require('node:os'), path = require('node:path');
+  const { execFileSync } = require('node:child_process');
+  const folder = fs.mkdtempSync(path.join(os.tmpdir(), 'foxland-preview-'));
+  try {
+    const file = path.join(folder, 'preview.html');
+    execFileSync(process.execPath, ['scripts/create-foxland-preview.cjs', file]);
+    const html = fs.readFileSync(file, 'utf8');
+    assert.doesNotMatch(html, /(?:src|href)="(?:assets\/|app\.js|styles\.css)/);
+    assert.match(html, /data:image\/webp;base64,/);
+    assert.match(html, /data:font\/woff2;base64,/);
+    const scripts = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)];
+    const h = harness(scripts.at(-1)[1]);
+    await h.run('loadAll()');
+    assert.equal(h.run('currentExam.id'), '2026-12-quiz2');
+    assert.match(h.element('app').innerHTML, /Small missions/);
+    assert.match(h.element('app').innerHTML, /data:image\/webp;base64,/);
+    assert.ok(h.saved.has('cs-english-exam-preview-current-exam'));
+    assert.ok(!h.saved.has('cs-english-exam-current-exam'));
+    h.run("shuffle = a => a; startFoxlandQuest('signals')");
+    for (let i = 0; i < 6; i++) {
+      h.choices().find(b => b.dataset.idx === '0').onclick(); h.flush();
+    }
+    assert.match(h.element('app').innerHTML, /Crew safely home/);
+    assert.equal(h.run('ensureExamGame().stars'), 10);
+  } finally { fs.rmSync(folder, { recursive: true, force: true }); }
+});
 
 function quiz2Harness(day = '2026-12-07') {
   const h = harness();

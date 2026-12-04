@@ -62,8 +62,74 @@
   --mark-ink: #473600;
   --del-bg: #ffe0e0;
   --del-ink: #7b1c1c;
+  --fox-meadow: #e5f0db;
+  --fox-meadow-ink: #355338;
 
   --font: "Andika", system-ui, -apple-system, "Segoe UI", "PingFang TC", "Microsoft JhengHei", sans-serif;
+}
+
+/* FoxLand: a small, finite adventure before the full study menus. */
+.fox-home { display: grid; gap: 24px; }
+.fox-hero { overflow: hidden; border-radius: 18px; background: var(--info-bg); border: 2px solid var(--info-line); }
+.fox-hero-art { width: 100%; height: 240px; object-fit: cover; object-position: center 38%; display: block; }
+.fox-hero-copy { padding: 24px 28px; }
+.fox-eyebrow { display: block; font-size: 0.8rem; letter-spacing: 0.08em; font-weight: 700; color: var(--info-ink); }
+.fox-hero h2 { font-size: 2rem; line-height: 1.2; margin: 10px 0 12px; color: var(--info-ink); }
+.fox-hero-copy p { margin: 0 0 16px; color: var(--info-ink); }
+.fox-hero-pills { display: flex; gap: 8px; flex-wrap: wrap; }
+.fox-hero-pills span, .fox-today, .fox-star-count { border-radius: 999px; padding: 6px 12px; font-size: 0.9rem; background: var(--card); color: var(--info-ink); }
+.fox-section-head { display: flex; gap: 12px; align-items: center; justify-content: space-between; }
+.fox-section-head h3 { font-size: 1.4rem; line-height: 1.3; margin: 6px 0 0; color: var(--text); }
+.fox-section-intro { color: var(--muted); font-size: 0.9rem; margin: 10px 0 18px; }
+.fox-today { color: var(--good); background: var(--good-soft); flex-shrink: 0; }
+.fox-mission-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+button.fox-mission-card { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; text-align: left; background: var(--card); color: var(--text); margin: 0; border: 2px solid var(--border); padding: 22px; font-weight: 400; box-shadow: 0 8px 18px var(--shadow); }
+button.fox-mission-card:hover { border-color: var(--primary); background: var(--paper); }
+.fox-mission-icon { font-size: 2rem; line-height: 1.2; }
+.fox-mission-card strong { font-size: 1.4rem; line-height: 1.25; }
+.fox-mission-card > span:not([class]) { font-size: 0.9rem; color: var(--muted); }
+.fox-mission-meta { font-size: 0.8rem; color: var(--muted); margin-top: auto; }
+.fox-mission-go { padding: 10px 16px; background: var(--primary); color: var(--card); border-radius: 10px; font-weight: 700; }
+.fox-base { padding: 24px; border: 2px solid var(--good-wash-line); background: var(--card); border-radius: 18px; }
+.fox-star-count { background: var(--gold-bg); color: var(--gold-ink); font-weight: 700; }
+.fox-base-scene { position: relative; display: flex; align-items: flex-end; justify-content: center; gap: 18px; min-height: 185px; padding: 24px 16px 52px; margin-top: 20px; border-radius: 14px; background: var(--fox-meadow); color: var(--fox-meadow-ink); }
+.fox-base-house { font-size: 3rem; line-height: 1; }
+.fox-base-companion, .fox-base-decoration { font-size: 3rem; line-height: 1; }
+.fox-base-caption { position: absolute; bottom: 12px; font-size: 0.9rem; font-weight: 700; }
+.fox-base-help { font-size: 0.9rem; color: var(--muted); }
+.fox-decor-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
+button.fox-decor { margin: 0; padding: 12px 6px; display: flex; flex-direction: column; align-items: center; gap: 6px; border: 2px solid var(--border); background: var(--paper); color: var(--text); border-radius: 12px; }
+.fox-decor > span { font-size: 1.4rem; }
+.fox-decor b { font-size: 0.8rem; }
+.fox-decor small { font-size: 0.8rem; color: var(--muted); font-weight: 400; }
+button.fox-decor.selected { background: var(--good-soft); border-color: var(--good); }
+button.fox-decor:disabled { opacity: 1; background: var(--locked-bg); color: var(--locked-ink); }
+.fox-practice { margin: 0; }
+.fox-practice h3 { margin-top: 0; }
+.fox-practice p { color: var(--muted); font-size: 0.9rem; }
+.fox-explore-grid { display: flex; flex-wrap: wrap; gap: 8px; }
+.fox-explore-grid button { flex: 1; margin: 0; font-size: 0.9rem; }
+.fox-full-practice > summary, .fox-badge-drawer > summary { cursor: pointer; padding: 16px 20px; border: 2px solid var(--border); border-radius: 14px; background: var(--card); font-weight: 700; color: var(--muted); }
+.fox-full-practice[open] > summary, .fox-badge-drawer[open] > summary { margin-bottom: 12px; }
+.fox-quiz-brief { display: flex; align-items: center; gap: 14px; border-radius: 12px; padding: 16px; margin-bottom: 20px; background: var(--info-bg); color: var(--info-ink); }
+.fox-quiz-brief > span { font-size: 2rem; }
+.fox-quiz-brief small { display: block; font-size: 0.9rem; margin-top: 4px; }
+.fox-reward { text-align: center; background: var(--good-wash); border: 2px solid var(--good-wash-line); padding: 24px; border-radius: 18px; margin-bottom: 20px; }
+.fox-reward-icon { font-size: 3rem; display: block; }
+.fox-reward h3 { color: var(--good); }
+@media (min-width: 700px) {
+  .fox-hero { display: grid; grid-template-columns: 1fr 1fr; }
+  .fox-hero-art { grid-column: 2; grid-row: 1; height: 100%; min-height: 310px; object-position: 62% center; }
+  .fox-hero-copy { grid-column: 1; grid-row: 1; align-self: center; }
+}
+@media (max-width: 540px) {
+  .fox-hero-art { height: 175px; }
+  .fox-hero-copy { padding: 20px; }
+  .fox-section-head { flex-wrap: wrap; }
+  .fox-mission-grid { grid-template-columns: 1fr; }
+  .fox-base { padding: 18px; }
+  .fox-decor-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .fox-explore-grid button { flex-basis: 100%; }
 }
 
 * { box-sizing: border-box; }

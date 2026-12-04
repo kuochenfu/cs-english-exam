@@ -52,6 +52,25 @@ Six reviewers (two for reading, one each for vocabulary, spelling, grammar, and 
 
 Details per topic: `word_lists.md` (vocabulary and spelling), `grammar.md`, `reading.md`.
 
+## FoxLand short missions (2026-12-04)
+
+Quiz 2 opens with two optional six-question rescue missions: vocabulary rotates
+through definition-to-word, cloze, and word-to-definition; grammar rotates through
+the complete book's Lessons 7–10 pools. Questions are sampled from the existing
+authored material, without rewriting teacher questions. Reading, spelling,
+listening, full practice, daily missions, and badges remain available below.
+
+Finishing a short mission earns 5–10 stars and a separate record in this exam's
+game state. It does not update full-set scores, daily missions, or score badges.
+Wrong answers retain the original activity IDs so Boss Review can find them.
+Ending early keeps mistakes but awards no stars. Base decorations unlock at
+0/8/20/40/70 lifetime stars, can be selected freely, and never spend stars.
+
+The home uses the existing `racing-the-wave.webp` painting. No new art required.
+For a server-free trial, run `node scripts/create-foxland-preview.cjs`; the
+generated `output/foxland-preview.html` embeds this exam, images, and fonts, and
+uses separate preview storage. It is an optional handoff, not a deployment build.
+
 ## Missing Reference Material
 
 1. Module 3 HW folder (teacher definitions and homework sentences would replace the self-written ones)

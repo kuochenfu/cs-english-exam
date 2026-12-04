@@ -758,9 +758,100 @@ function badgesHTML() {
   </div>`;
 }
 
+// FoxLand is a short-session entrance for Quiz 2. Its scores never replace a
+// complete practice set's record; missed items keep their original topic IDs.
+function foxlandEnabled() { return currentExam?.id === "2026-12-quiz2"; }
+const FOXLAND_DECOR = [
+  { id: "flag", icon: "🚩", name: "FoxLand flag", stars: 0 },
+  { id: "garden", icon: "🌻", name: "Sunflower garden", stars: 8 },
+  { id: "treehouse", icon: "🌳", name: "Treetop hideout", stars: 20 },
+  { id: "telescope", icon: "🔭", name: "Star observatory", stars: 40 },
+  { id: "rocket", icon: "🚀", name: "Rescue rocket", stars: 70 }
+];
+function foxlandState() {
+  const state = ensureExamGame();
+  state.foxland ||= { rounds: [], decor: "flag" };
+  return state.foxland;
+}
+function foxlandQuests() {
+  const rounds = foxlandState().rounds;
+  const vocabCount = rounds.filter(r => r.id === "signals").length;
+  const grammarCount = rounds.filter(r => r.id === "rescue").length;
+  const sets = (data.grammar.practiceSets || []).filter(s => s.items?.length);
+  const preferred = ["mng-l7-book", "mng-l8-book", "mng-l9-book", "mng-l10-book"]
+    .map(id => sets.find(s => s.id === id)).filter(Boolean);
+  const pool = preferred.length ? preferred : sets;
+  return [
+    { id: "signals", topic: "vocab", icon: "📡", title: "Restore the signal", place: "Coastal lookout", mode: ["word", "blank", "definition"][vocabCount % 3], count: Math.min(6, data.vocabulary.words.length), story: "The lookout has lost its signal. Decode the words to reconnect FoxLand!" },
+    { id: "rescue", topic: "grammar", icon: "🚁", title: "Ready for rescue", place: "Rescue station", setId: pool[grammarCount % pool.length]?.id, count: Math.min(6, pool[grammarCount % pool.length]?.items.length || 0), story: "The rescue team needs clear instructions. Help your crew get ready!" }
+  ].filter(q => q.count > 0);
+}
+function startFoxlandQuest(id) {
+  const quest = foxlandQuests().find(q => q.id === id);
+  if (!quest) return;
+  if (quest.topic === "vocab") vocabularyTopic({ foxland: quest });
+  else grammarTopic({ foxland: quest });
+}
+function recordFoxlandRound(quest, correct, total) {
+  const state = foxlandState();
+  const examGame = ensureExamGame();
+  const starsEarned = 5 + Math.round(5 * correct / total);
+  const before = examGame.stars;
+  state.rounds.push({ id: quest.id, at: todayString(), correct, total });
+  if (state.rounds.length > 200) state.rounds.splice(0, state.rounds.length - 200);
+  examGame.stars += starsEarned;
+  ensureTodayGame().stars += starsEarned;
+  const unlocked = FOXLAND_DECOR.filter(d => d.stars > before && d.stars <= examGame.stars);
+  saveGame();
+  return `<div class="fox-reward" role="status"><span class="fox-reward-icon" aria-hidden="true">🦊</span><h3>Mission complete, President Fox Lover!</h3><p>Your crew is back at base. <b>+${starsEarned} stars</b></p>${unlocked.map(d => `<p>${d.icon} New base decoration: <b>${d.name}</b>!</p>`).join("")}<p class="hint">${correct === total ? "Every signal is clear!" : "Your missed questions are saved for another visit."} One mission is a good place to stop.</p></div>`;
+}
+function foxlandBaseHTML() {
+  const state = foxlandState();
+  const stars = ensureExamGame().stars;
+  const chosen = FOXLAND_DECOR.find(d => d.id === state.decor && d.stars <= stars) || FOXLAND_DECOR[0];
+  const next = FOXLAND_DECOR.find(d => d.stars > stars);
+  return `<section class="fox-base" aria-labelledby="fox-base-title">
+    <div class="fox-section-head"><div><span class="fox-eyebrow">MAKE IT YOURS</span><h3 id="fox-base-title">Your rescue base</h3></div><span class="fox-star-count">⭐ ${stars}</span></div>
+    <div class="fox-base-scene"><span class="fox-base-companion" aria-hidden="true">🦊</span><span class="fox-base-house" aria-hidden="true">🏡</span><span class="fox-base-decoration" aria-hidden="true">${chosen.icon}</span><span class="fox-base-caption">${chosen.name}</span></div>
+    <p class="fox-base-help">${next ? `${next.stars - stars} more stars to unlock ${next.icon} ${next.name.toLowerCase()}.` : "Your whole collection is unlocked. Pick your favorite!"} Unlocks use your total stars; choosing costs nothing.</p>
+    <div class="fox-decor-grid">${FOXLAND_DECOR.map(d => `<button type="button" id="fox-decor-${d.id}" class="fox-decor ${d.id === chosen.id ? "selected" : ""}" data-fox-decor="${d.id}" aria-pressed="${d.id === chosen.id}" ${d.stars > stars ? "disabled" : ""}><span aria-hidden="true">${d.icon}</span><b>${d.name}</b><small>${d.stars > stars ? `🔒 ${d.stars} stars` : d.id === chosen.id ? "✓ On display" : "Display"}</small></button>`).join("")}</div>
+  </section>`;
+}
+function renderFoxlandHome(resetPosition = true) {
+  const state = foxlandState();
+  const today = state.rounds.filter(r => r.at === todayString());
+  const quests = foxlandQuests();
+  const missed = totalMissedForCurrentExam();
+  renderContent(`<div class="fox-home">
+    <section class="fox-hero" aria-labelledby="fox-title">
+      <img class="fox-hero-art" src="assets/2026-12-quiz2/passages/racing-the-wave.webp" alt="A coastal lookout connects to an ocean buoy and satellite at sunset." width="1280" height="720">
+      <div class="fox-hero-copy"><span class="fox-eyebrow">THE FOXLAND RESCUE CLUB · MODULE 3</span><h2 id="fox-title">Small missions.<br>Big fox energy.</h2><p>Welcome back, President Fox Lover. Your crew is ready.</p><div class="fox-hero-pills"><span>🦊 You’re in command</span><span>⭐ ${ensureExamGame().stars} stars</span></div></div>
+    </section>
+    <section class="fox-missions" aria-labelledby="fox-missions-title"><div class="fox-section-head"><div><span class="fox-eyebrow">PICK YOUR ADVENTURE</span><h3 id="fox-missions-title">One little mission. Then you decide.</h3></div>${today.length ? `<span class="fox-today">✓ ${today.length} completed today</span>` : ""}</div><p class="fox-section-intro">Six questions, no countdown. Finish one to bring your crew home.</p>
+      <div class="fox-mission-grid">${quests.map(q => `<button class="fox-mission-card" data-fox-quest="${q.id}"><span class="fox-mission-icon" aria-hidden="true">${q.icon}</span><span class="fox-eyebrow">${q.place}</span><strong>${q.title}</strong><span>${q.story}</span><span class="fox-mission-meta">${q.count} questions · ${q.topic === "vocab" ? "Vocabulary" : "Grammar"} · +5–10 ⭐</span><span class="fox-mission-go">Let’s go →</span></button>`).join("")}</div>
+    </section>
+    ${foxlandBaseHTML()}
+    <section class="panel fox-practice"><h3>Keep exploring</h3><p>Read a complete story, practice spelling, or listen to your crew.</p><div class="fox-explore-grid"><button class="ghost" data-fox-topic="reading">📚 Reading</button><button class="ghost" data-fox-topic="spell">🔤 Spelling</button><button class="ghost" data-fox-topic="listen">🎧 Listening</button></div>${missed ? `<button class="boss-button" id="boss-review">💥 Boss Review · ${missed} to revisit</button>` : `<p class="hint">✨ Your review queue is clear.</p>`}</section>
+    <details class="fox-full-practice"><summary>📋 Full practice & daily missions</summary><div class="panel"><p>Short missions have their own records. Complete a full set here for test scores, daily missions, and badges.</p>${dailyMissionsHTML()}<div class="cards quest-map">${topicCards(moduleWeeksLabel()).filter(t => topicIsAvailable(t.id)).map(t => `<button class="card quest-card" data-topic="${t.id}"><span class="icon">${t.icon}</span><h3>${t.title}</h3><span>${esc(readTopicProgress(t.id)?.text || "Not tried yet")}</span></button>`).join("")}</div></div></details>
+    <details class="fox-badge-drawer"><summary>🏅 Your badge collection</summary>${badgesHTML()}</details>
+  </div>`, resetPosition);
+  document.querySelectorAll("button[data-fox-quest]").forEach(b => { b.onclick = () => startFoxlandQuest(b.dataset.foxQuest); });
+  document.querySelectorAll("button[data-fox-decor]").forEach(b => { b.onclick = () => {
+    const decor = FOXLAND_DECOR.find(d => d.id === b.dataset.foxDecor);
+    if (!decor || decor.stars > ensureExamGame().stars) return;
+    state.decor = decor.id; saveGame(); renderFoxlandHome(false);
+    $(`fox-decor-${decor.id}`).focus();
+  }; });
+  document.querySelectorAll("button[data-fox-topic]").forEach(b => { b.onclick = () => routes[b.dataset.foxTopic](); });
+  document.querySelectorAll("button[data-topic]").forEach(b => { b.onclick = () => routes[b.dataset.topic](); });
+  document.querySelectorAll("button[data-mission-topic]").forEach(b => { b.onclick = () => routes[b.dataset.missionTopic](); });
+  if ($("boss-review")) $("boss-review").onclick = bossReview;
+}
+
 function renderHome() {
   if (!currentExam) return renderExamPicker();
   enterScreen("Home", renderHome, [testScreen()]);
+  if (foxlandEnabled()) return renderFoxlandHome();
   const moduleLabel = moduleWeeksLabel();
   const topics = topicCards(moduleLabel).filter(t => topicIsAvailable(t.id));
   const examGame = ensureExamGame();
@@ -856,7 +947,7 @@ function runQuiz(topicId, title, items, getQ, options = {}) {
       </div>`);
     return;
   }
-  let i = 0, correct = 0;
+  let i = 0, correct = 0, finished = false;
   const missed = [];
   const log = []; // every answered question, in order: {prompt, picked, answer, ok}
   const order = shuffle([...items.keys()]);
@@ -871,6 +962,7 @@ function runQuiz(topicId, title, items, getQ, options = {}) {
     const choiceOrder = shuffle([...choices.keys()]);
     renderContent(`
       <div class="panel">
+        ${options.foxland ? `<div class="fox-quiz-brief"><span aria-hidden="true">${options.foxland.icon}</span><div><b>${esc(options.foxland.title)}</b><small>${esc(options.foxland.story)}</small></div></div>` : ""}
         <div class="quiz-status">
           <span class="quiz-count">Question <b>${i + 1}</b> of ${order.length}</span>
           <span class="quiz-tally"><span class="tally-good">✅ <b id="tally-good">${correct}</b></span><span class="tally-bad">❌ <b id="tally-bad">${missed.length}</b></span></span>
@@ -890,8 +982,11 @@ function runQuiz(topicId, title, items, getQ, options = {}) {
       </div>`);
     if ($("quiz-end")) $("quiz-end").onclick = () => finish(true);
     if (options.speakChoice) bindSpeakChoiceToggle();
+    let pickedAnswer = false;
     document.querySelectorAll(".choices button").forEach(b => {
       b.onclick = () => {
+        if (pickedAnswer) return;
+        pickedAnswer = true;
         const picked = +b.dataset.idx;
         const isCorrect = picked === answer;
         const epoch = screenEpoch;
@@ -943,37 +1038,45 @@ function runQuiz(topicId, title, items, getQ, options = {}) {
   }
 
   function finish(early = false) {
+    if (finished) return;
     const answered = log.length;
     if (early && !answered) return step();
+    finished = true;
     const partial = early && answered < order.length;
     const total = partial ? answered : order.length;
     const pct = Math.round((correct/total)*100);
     // Only a full round saves a best score or earns rewards; an early stop just shows the record.
-    let reward = null;
+    let reward = null, foxReward = "";
     if (!partial) {
-      if (!options.reviewOnly) writeProgress(options.progressId || topicId, pct, { correct, total });
-      reward = recordGameCompletion(topicId, pct, correct, order.length, { reviewOnly: !!options.reviewOnly });
+      if (options.foxland && !options.reviewOnly) foxReward = recordFoxlandRound(options.foxland, correct, total);
+      else {
+        if (!options.reviewOnly) writeProgress(options.progressId || topicId, pct, { correct, total });
+        reward = recordGameCompletion(topicId, pct, correct, order.length, { reviewOnly: !!options.reviewOnly });
+      }
     }
     const row = (m, n) => `<li class="${m.ok ? "ok" : "miss"}"><span class="result-mark" aria-label="${m.ok ? "correct" : "wrong"}">${m.ok ? "✅" : "❌"}</span><span><span class="result-q">${n}. ${esc(m.prompt)}</span><br>${m.ok ? `<b>${m.answer}</b>` : `Answer: <b>${m.answer}</b> · you said: <s>${m.picked}</s>`}</span></li>`;
     renderContent(`
       <div class="panel">
-        <h2>${partial ? "⏸️ Round ended" : "🎉 Done!"}</h2>
+        <h2>${partial ? "⏸️ Round ended" : options.foxland ? "🏁 Crew safely home!" : "🎉 Done!"}</h2>
+        ${foxReward}
         <div class="result-summary">
           <span class="tally-good">✅ <b>${correct}</b> right</span>
           <span class="tally-bad">❌ <b>${missed.length}</b> wrong</span>
           <span>${partial ? `${answered} of ${order.length} answered` : `${pct}%`}</span>
         </div>
-        ${partial ? `<p class="exam-label">Best score saves only after a full round. Wrong answers are already saved for review.</p>` : ""}
+        ${partial ? `<p class="exam-label">${options.foxland ? "Finish the mission to earn stars." : "Best score saves only after a full round."} Wrong answers are already saved for review.</p>` : ""}
+        ${options.foxland ? `<p class="hint">Short mission record · full practice scores stay separate.</p><button id="fox-return">🏡 Back to my base</button>` : ""}
         ${reward ? gameRewardHTML(reward) : ""}
         ${!missed.length && !partial ? "<p>Perfect score! 🌟</p>" : ""}
         <details class="result-log" ${missed.length ? "open" : ""}><summary>Answer record (${answered})</summary>
           <ol class="result-list">${log.map((m, n) => row(m, n + 1)).join("")}</ol>
         </details>
-        <button id="finish-next">🔁 Practice again</button>
+        <button id="finish-next" ${options.foxland ? 'class="ghost"' : ""}>🔁 Practice again</button>
         ${missed.length ? `<button class="ghost" id="finish-missed">Redo the ${missed.length} wrong</button>` : ""}
       </div>`);
     $("finish-next").onclick = () => runQuiz(topicId, title, items, getQ, options);
-    if ($("finish-missed")) $("finish-missed").onclick = () => runQuiz(topicId, title, missed.map(m => m.item), getQ, { ...options, reviewOnly: true });
+    if (options.foxland) $("fox-return").onclick = renderHome;
+    if ($("finish-missed")) $("finish-missed").onclick = () => runQuiz(topicId, title, missed.map(m => m.item), getQ, { ...options, foxland: undefined, reviewOnly: true });
   }
 
   step();
@@ -1142,7 +1245,7 @@ function vocabularyTopic(context = {}) {
   if (!words.length) return emptyTopic("Vocabulary");
   const vocabKey = name => `vocab:${name}`;
   const reviewCount = name => missedItems(vocabKey(name)).filter(m => words.some(w => w.word === m.id)).length;
-  const vocabOptions = (name, reviewOnly = false) => ({reviewOnly, speakChoice: true, progressId: `${vocabKey(name)}${quiz1Enabled() && context.week ? ':week'+context.week : ''}`, parents:[...topicParents(context), {title:'Vocabulary',render:()=>vocabularyTopic(context)}], itemId:w=>w.word, itemLabel:w=>w.word});
+  const vocabOptions = (name, reviewOnly = false) => ({reviewOnly, foxland: context.foxland, speakChoice: true, progressId: `${vocabKey(name)}${quiz1Enabled() && context.week ? ':week'+context.week : ''}`, parents: context.foxland ? homeTrail() : [...topicParents(context), {title:'Vocabulary',render:()=>vocabularyTopic(context)}], itemId:w=>w.word, itemLabel:w=>w.word});
   const missedDef = reviewCount("definition");
   const missedWord = reviewCount("word");
   const missedBlank = reviewCount("blank");
@@ -1279,6 +1382,11 @@ function vocabularyTopic(context = {}) {
       <span class="mode-title">${label}</span>
       <span class="mode-meta">${count} questions · ${roundRecord(readProgress(vocabOptions(name).progressId))}</span>
     </button>`;
+  if (foxlandEnabled() && context.foxland) {
+    const quest = context.foxland;
+    const selected = shuffle([...words]).slice(0, quest.count);
+    return ({ word: startWord, definition: startDefinition, blank: startBlank }[quest.mode] || startWord)(selected);
+  }
   renderContent(`
     <div class="panel">
       <h2>📖 Vocabulary</h2>
@@ -1665,11 +1773,17 @@ function grammarTopic(context = {}) {
   const start = (set, quizItems = set.items) => {
     const topicId = `grammar:${set.id}`;
     runQuiz(topicId, set.title, quizItems, makeQuestion, {
+      foxland: context.foxland,
+      ...(context.foxland ? { parents: homeTrail() } : {}),
       itemId: it => it.id || it.q,
       itemLabel: it => it.q,
     });
   };
 
+  if (foxlandEnabled() && context.foxland) {
+    const set = practiceSets.find(s => s.id === context.foxland.setId);
+    if (set) return start(set, shuffle([...set.items]).slice(0, context.foxland.count));
+  }
   renderContent(`
     <div class="panel">
       <h2>✏️ Grammar</h2>
