@@ -23,7 +23,9 @@
       ],
       "avoid": [
         "widespread"
-      ]
+      ],
+      "image": "assets/2026-12-quiz2/vocabulary/alarming.webp",
+      "imageAlt": "Two worried children on a far-off hill watch a volcano puff a big grey cloud."
     },
     {
       "week": 1,
@@ -45,7 +47,9 @@
         "confers",
         "conferred",
         "conferring"
-      ]
+      ],
+      "image": "assets/2026-12-quiz2/vocabulary/confer.webp",
+      "imageAlt": "A mayor and a fire chief lean over a map and talk to make a plan."
     },
     {
       "week": 1,
@@ -74,7 +78,9 @@
         "trigger",
         "spark",
         "set off"
-      ]
+      ],
+      "image": "assets/2026-12-quiz2/vocabulary/consequence.webp",
+      "imageAlt": "A child's elbow tips over blue paint, and the paint spreads over a drawing."
     },
     {
       "week": 1,
@@ -90,7 +96,9 @@
       ],
       "forms": [
         "evacuations"
-      ]
+      ],
+      "image": "assets/2026-12-quiz2/vocabulary/evacuation.webp",
+      "imageAlt": "Families with backpacks walk calmly to a bus while a helper guides them."
     },
     {
       "week": 1,
@@ -106,7 +114,9 @@
       ],
       "forms": [
         "reservoirs"
-      ]
+      ],
+      "image": "assets/2026-12-quiz2/vocabulary/reservoir.webp",
+      "imageAlt": "A child and parent look out over a large lake held behind a dam."
     },
     {
       "week": 1,
@@ -126,7 +136,9 @@
       ],
       "forms": [
         "victims"
-      ]
+      ],
+      "image": "assets/2026-12-quiz2/vocabulary/victim.webp",
+      "imageAlt": "A rescuer wraps a warm blanket around a soaked, smiling child at a shelter."
     },
     {
       "week": 1,
@@ -150,7 +162,9 @@
       ],
       "avoid": [
         "alarming"
-      ]
+      ],
+      "image": "assets/2026-12-quiz2/vocabulary/widespread.webp",
+      "imageAlt": "Calm floodwater covers nearly every street of a town seen from a hill."
     },
     {
       "week": 1,
@@ -166,7 +180,9 @@
       ],
       "forms": [
         "seismographs"
-      ]
+      ],
+      "image": "assets/2026-12-quiz2/vocabulary/seismograph.webp",
+      "imageAlt": "A child points at a machine whose pen draws tall zigzag lines on paper."
     },
     {
       "week": 2,
@@ -193,7 +209,9 @@
         "maintenance",
         "repair",
         "upkeep"
-      ]
+      ],
+      "image": "assets/2026-12-quiz2/vocabulary/destruction.webp",
+      "imageAlt": "Two children look sadly at a big sandcastle a wave has ruined."
     },
     {
       "week": 2,
@@ -217,7 +235,9 @@
       ],
       "avoid": [
         "eventually"
-      ]
+      ],
+      "image": "assets/2026-12-quiz2/vocabulary/literally.webp",
+      "imageAlt": "A laughing child on a mountaintop has their head truly inside a cloud."
     },
     {
       "week": 2,
@@ -240,7 +260,9 @@
       ],
       "avoid": [
         "category"
-      ]
+      ],
+      "image": "assets/2026-12-quiz2/vocabulary/magnitude.webp",
+      "imageAlt": "A child spreads their arms wide beside small, medium and huge ring symbols."
     },
     {
       "week": 2,
@@ -260,7 +282,9 @@
       ],
       "avoid": [
         "destruction"
-      ]
+      ],
+      "image": "assets/2026-12-quiz2/vocabulary/maintenance.webp",
+      "imageAlt": "A child and grandparent oil a bicycle chain and pump up a tire."
     },
     {
       "week": 2,
@@ -288,7 +312,9 @@
         "mobile",
         "previous",
         "earlier"
-      ]
+      ],
+      "image": "assets/2026-12-quiz2/vocabulary/modified.webp",
+      "imageAlt": "A child adds bright new wooden braces to a cardboard model house."
     },
     {
       "week": 2,
@@ -313,7 +339,9 @@
         "lateral",
         "sideways",
         "side-to-side"
-      ]
+      ],
+      "image": "assets/2026-12-quiz2/vocabulary/parallel.webp",
+      "imageAlt": "Two straight railroad rails run side by side across green grass."
     },
     {
       "week": 2,
@@ -343,7 +371,9 @@
         "in the end",
         "original",
         "unchanged"
-      ]
+      ],
+      "image": "assets/2026-12-quiz2/vocabulary/prior.webp",
+      "imageAlt": "A child packs an emergency bag while a storm is still far away."
     },
     {
       "week": 2,
@@ -365,7 +395,9 @@
         "radiates",
         "radiated",
         "radiating"
-      ]
+      ],
+      "image": "assets/2026-12-quiz2/vocabulary/radiate.webp",
+      "imageAlt": "Cracks spread out in every direction from one point in thin puddle ice."
     },
     {
       "week": 2,
@@ -386,7 +418,9 @@
       "forms": [
         "thrusts",
         "thrusting"
-      ]
+      ],
+      "image": "assets/2026-12-quiz2/vocabulary/thrust.webp",
+      "imageAlt": "A child pushes a heavy wooden door open suddenly and hard."
     },
     {
       "week": 2,
@@ -413,7 +447,9 @@
         "triggers",
         "triggered",
         "triggering"
-      ]
+      ],
+      "image": "assets/2026-12-quiz2/vocabulary/trigger.webp",
+      "imageAlt": "A child taps the first domino and starts a long chain falling."
     },
     {
       "week": 2,
@@ -433,7 +469,9 @@
       ],
       "avoid": [
         "parallel"
-      ]
+      ],
+      "image": "assets/2026-12-quiz2/vocabulary/lateral.webp",
+      "imageAlt": "A child copies a crab walking sideways across the sand."
     },
     {
       "week": 3,
@@ -461,7 +499,9 @@
         "movable",
         "portable",
         "stationary"
-      ]
+      ],
+      "image": "assets/2026-12-quiz2/vocabulary/anchored.webp",
+      "imageAlt": "A boat's chain runs down to an anchor holding it firmly on the sea floor."
     },
     {
       "week": 3,
@@ -482,7 +522,9 @@
       ],
       "avoid": [
         "magnitude"
-      ]
+      ],
+      "image": "assets/2026-12-quiz2/vocabulary/category.webp",
+      "imageAlt": "A child points to one of five storm icons that grow from small to large."
     },
     {
       "week": 3,
@@ -509,7 +551,9 @@
         "literally",
         "later",
         "prior"
-      ]
+      ],
+      "image": "assets/2026-12-quiz2/vocabulary/eventually.webp",
+      "imageAlt": "Three panels show a child plant a seed, water it, and finally stand by a tall sunflower."
     },
     {
       "week": 3,
@@ -529,7 +573,9 @@
       ],
       "forms": [
         "foundations"
-      ]
+      ],
+      "image": "assets/2026-12-quiz2/vocabulary/foundation.webp",
+      "imageAlt": "A child in a hard hat looks at the concrete base under a new house frame."
     },
     {
       "week": 3,
@@ -558,7 +604,9 @@
         "modified",
         "loose",
         "drifting"
-      ]
+      ],
+      "image": "assets/2026-12-quiz2/vocabulary/mobile.webp",
+      "imageAlt": "A nurse checks a child at the open door of a clinic van."
     },
     {
       "week": 3,
@@ -578,7 +626,9 @@
       ],
       "forms": [
         "regions"
-      ]
+      ],
+      "image": "assets/2026-12-quiz2/vocabulary/region.webp",
+      "imageAlt": "A child sweeps a hand over one large highlighted area of a picture map."
     },
     {
       "week": 3,
@@ -598,7 +648,9 @@
       ],
       "forms": [
         "surges"
-      ]
+      ],
+      "image": "assets/2026-12-quiz2/vocabulary/surge.webp",
+      "imageAlt": "From a safe hill, a family watches seawater rush over a wall onto an empty road."
     },
     {
       "week": 3,
@@ -620,7 +672,9 @@
         "tracks",
         "tracked",
         "tracking"
-      ]
+      ],
+      "image": "assets/2026-12-quiz2/vocabulary/track.webp",
+      "imageAlt": "A child follows a hurricane's dotted path on a big weather screen."
     }
   ],
   "practiceSets": [

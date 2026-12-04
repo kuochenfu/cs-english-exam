@@ -38,6 +38,7 @@ All five topics were generated on 2026-12-04 from the notice, the word list, and
 
 - Grammar Units 7-8 reuse the midterm's My Next Grammar Lesson 7-8 textbook sets (same book) and generated sets. Lessons 9-10 have textbook-exact sets (`mng-l9-book`, `mng-l10-book`, added 2026-12-04 from the photos) plus generated sets that follow the book: will and be going to are taught as the same meaning, and the modals are can, could, may (permission), should, have to, must, mustn't.
 - Reading anchor charts reuse the midterm posters for Author's Purpose, Text Structure, Figurative Language, and Central Idea; Content-Area Words is a new chart without a poster.
+- Illustrations (2026-12-04, Codex image_gen in the midterm style): 27 vocabulary pictures (`assets/2026-12-quiz2/vocabulary/`, 512x512) and 10 passage pictures (`assets/2026-12-quiz2/passages/`, 1280x720); prompts and alt text in `image-art/prompts.json` and `image-art/reading-prompts.json`. All scenes are calm and safe: victim shows a rescued, smiling child; surge shows a family watching from a safe hilltop.
 - Badges: 10 painted Module 3 cat & fox badges (`assets/badges/2026-12-quiz2/`, drawn with Codex image_gen on 2026-12-04; prompts in `badge-art/prompts.json`).
 
 Details per topic: `word_lists.md` (vocabulary and spelling), `grammar.md`, `reading.md`.

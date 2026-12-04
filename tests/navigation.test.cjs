@@ -960,3 +960,8 @@ test('every Quiz 2 topic menu renders', () => {
     assert.ok(h.element('app').innerHTML.length > 200, fn);
   }
 });
+
+test('every Quiz 2 word and passage has an illustration that exists', () => {
+  for (const w of quiz2.vocabulary.words) { assert.ok(w.image && fs.existsSync(w.image), w.word); assert.ok(w.imageAlt, w.word + ' alt'); }
+  for (const p of quiz2.reading.passages) { assert.ok(p.image && fs.existsSync(p.image), p.id); assert.ok(p.imageAlt, p.id + ' alt'); }
+});

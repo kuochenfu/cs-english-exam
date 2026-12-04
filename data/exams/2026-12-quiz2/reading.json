@@ -490,7 +490,9 @@
           "sampleAnswer": "Magma is lighter than the solid rock around it, so it rises and collects in a magma chamber several kilometers underground. More magma pushes in, and the gases inside it make the pressure build. Eventually the pressure is too great, so the magma forces its way up through cracks and bursts out of a vent, where it is called lava.",
           "skill": "evidence"
         }
-      ]
+      ],
+      "image": "assets/2026-12-quiz2/passages/mountains-of-fire.webp",
+      "imageAlt": "A cutaway volcano shows magma rising from an underground chamber, up through a vent, to lava flowing gently down its slopes."
     },
     {
       "id": "q2_reading_the_shakes",
@@ -642,7 +644,9 @@
           "sampleAnswer": "An early seismograph had a heavy weight with a pen hanging from a frame, and a paper drum turned under the pen. When the ground shook, the frame and drum shook too, but the heavy weight stayed still. So the still pen drew a zigzag line on the moving paper, called a seismogram. On a calm day the line was nearly straight.",
           "skill": "evidence"
         }
-      ]
+      ],
+      "image": "assets/2026-12-quiz2/passages/reading-the-shakes.webp",
+      "imageAlt": "An old seismograph's pen draws a zigzag line on a turning paper drum while a scientist watches in a quiet station."
     },
     {
       "id": "q2_racing_the_wave",
@@ -792,7 +796,9 @@
           "sampleAnswer": "First, seismographs detect the earthquake, and computers report where it was and its magnitude within minutes. Next, a sensor on the ocean floor notices that the water above it has grown deeper and sends a signal to a buoy, which relays it by satellite to the warning center. Then the center alerts officials, sirens and phone alerts go off, and communities evacuate to high ground or inland.",
           "skill": "evidence"
         }
-      ]
+      ],
+      "image": "assets/2026-12-quiz2/passages/racing-the-wave.webp",
+      "imageAlt": "A tsunami-warning buoy floats on a calm open ocean and sends a signal to a satellite, which relays it to a warning center on shore."
     },
     {
       "id": "q2_life_of_a_hurricane",
@@ -942,7 +948,9 @@
           "sampleAnswer": "A hurricane gets its energy from warm ocean water. The warm water heats the air, the moist air rises and forms clouds, and more air rushes in, so warm water is the storm's fuel. Over land there is no warm water, so the hurricane loses its fuel and eventually weakens.",
           "skill": "evidence"
         }
-      ]
+      ],
+      "image": "assets/2026-12-quiz2/passages/life-of-a-hurricane.webp",
+      "imageAlt": "Seen from space, a giant hurricane spirals over the blue ocean around a clear eye, with a weather satellite watching from above."
     },
     {
       "id": "q2_when_the_sea_comes_ashore",
@@ -1092,7 +1100,9 @@
           "sampleAnswer": "One condition is a shallow, gently sloping sea floor. The pushed water cannot flow away underneath, so it piles up higher. Another condition is a surge arriving at high tide, because the tide and the surge add together. A larger, slower storm also matters because it pushes water for a longer time over a wider area.",
           "skill": "evidence"
         }
-      ]
+      ],
+      "image": "assets/2026-12-quiz2/passages/sea-comes-ashore.webp",
+      "imageAlt": "Storm-driven seawater spills over a seawall and floods an empty coastal street of houses, while palm trees bend in the wind."
     },
     {
       "id": "q2_buildings_that_bend",
@@ -1242,7 +1252,9 @@
           "sampleAnswer": "One solution is a strong foundation. Engineers drive long piles deep into the earth until they reach firmer layers, and the building is anchored to them, so it does not sink or tip over in shaking soft soil. Another is base isolation. The building rests on pads of rubber and steel that bend and soak up the sideways motion, so the building moves much less than the ground.",
           "skill": "evidence"
         }
-      ]
+      ],
+      "image": "assets/2026-12-quiz2/passages/buildings-that-bend.webp",
+      "imageAlt": "A cutaway of a hospital shows it resting on thick rubber-and-steel pads and X-shaped braces as the ground shifts beneath it."
     },
     {
       "id": "q2_two_spinning_storms",
@@ -1391,7 +1403,9 @@
           "sampleAnswer": "First, they form in different places: hurricanes form over warm tropical oceans, but tornadoes almost always form over land from thunderstorms. Second, they are very different sizes: a hurricane can be hundreds of kilometers across, while most tornadoes are only a few hundred meters wide. Also, hurricanes can be tracked for days, but tornado warnings often come only minutes ahead.",
           "skill": "evidence"
         }
-      ]
+      ],
+      "image": "assets/2026-12-quiz2/passages/two-spinning-storms.webp",
+      "imageAlt": "Side by side, a huge hurricane swirls over the ocean on the left and a narrow tornado touches down over farm fields on the right."
     },
     {
       "id": "q2_krafft_volcano_chasers",
@@ -1541,7 +1555,9 @@
           "sampleAnswer": "After the Armero disaster, the Kraffts helped make a video showing what volcanic dangers look like. After they died at Mount Unzen, the video was shown to officials and people near Mount Pinatubo. Many people understood the danger and agreed to leave, so when Pinatubo erupted twelve days after the Kraffts died, many thousands of lives were saved.",
           "skill": "evidence"
         }
-      ]
+      ],
+      "image": "assets/2026-12-quiz2/passages/krafft-volcano-chasers.webp",
+      "imageAlt": "Katia and Maurice Krafft, in silver heat suits, film and photograph a glowing lava river from a safe rocky distance."
     },
     {
       "id": "q2_night_before_mara",
@@ -1690,7 +1706,9 @@
           "sampleAnswer": "At first Grandpa refuses to leave. He sits on the porch with his arms folded and says he has ridden out a dozen storms and is not going anywhere. After Nina shows him the storm surge map, he agrees to go. At the end, after he sees the flood line, he hugs Nina and says chairs can be replaced but granddaughters can't, which shows he now knows leaving was right and cares more about his family than his house.",
           "skill": "evidence"
         }
-      ]
+      ],
+      "image": "assets/2026-12-quiz2/passages/night-before-mara.webp",
+      "imageAlt": "On a windy porch, Nina shows Grandpa the storm surge map on a phone while her dad and brother board up the windows."
     },
     {
       "id": "q2_two_views_eruption",
@@ -1840,7 +1858,9 @@
           "sampleAnswer": "In Text 1, \"A fountain of orange lava leaps from the crater, higher than a twenty-story building\" helps me picture lava shooting very high into the air. In Text 2, \"his tears were rivers of molten light\" helps me picture glowing, melted lava running down the mountain's sides the way tears run down a face.",
           "skill": "evidence"
         }
-      ]
+      ],
+      "image": "assets/2026-12-quiz2/passages/two-views-eruption.webp",
+      "imageAlt": "From a camp on a distant ridge at night, a scientist sketches an erupting volcano in a journal while lava glows down its empty slope."
     }
   ]
 }
