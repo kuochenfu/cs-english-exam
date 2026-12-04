@@ -1,0 +1,3127 @@
+{
+  "title": "Grammar — Past Simple, Future, and Modal Verbs (My Next Grammar, Units 7-10)",
+  "intro": "Quiz 2 grammar: past simple regular and irregular verbs (Units 7-8), future with will and be going to (Unit 9), and modal verbs (Unit 10). Time clues, hidden subjects, will vs going to, must vs don't have to, error spotting, and rewrites at the Grade 5 high-standard level. Includes the textbook exercises for Units 7-8.",
+  "explanation": {
+    "title": "Past, Future, and Modals Quick Guide",
+    "intro": "Quiz 2 Grammar 範圍是 My Next Grammar 第 7–10 單元：規則動詞過去式、不規則動詞過去式、未來式 will / be going to、情態助動詞。第 7–8 單元期中考考過，重點在第 9–10 單元。先看時間線索決定時態，再看主詞，最後檢查助動詞後面是不是原形。",
+    "cards": [
+      {
+        "term": "U7 Past Simple — -ed Spelling",
+        "formula": "cook → cooked · learn → learned (add -ed) · use → used · wave → waved (e: add -d) · try → tried · worry → worried (consonant + y: y → i + -ed) · drop → dropped · hop → hopped · rub → rubbed (double) · exceptions: showed, fixed, stayed",
+        "meaning": "規則動詞過去式加 -ed。字尾 e 只加 -d；子音＋y 改 -ied；母音＋y 直接加 -ed；短母音＋單一子音重複子音（stop, plan, hop）。兩個音節重音在後才重複（prefer, admit），重音在前不重複（visit, open, listen）。seize 是規則動詞：seized。",
+        "examples": [
+          "The robin hopped along the wall. (hope → hoped 是「希望」)",
+          "Mary hesitated, then she opened the door.",
+          "The captain seized the rope just in time."
+        ],
+        "verbs": [
+          "cooked",
+          "used",
+          "tried",
+          "worried",
+          "dropped",
+          "hopped",
+          "rubbed",
+          "showed",
+          "fixed",
+          "stayed",
+          "seized"
+        ]
+      },
+      {
+        "term": "U7 Did / Didn't + Base",
+        "formula": "didn't + base verb · Did + subject + base verb? · Yes, I did. / No, she didn't. · Wh- + did + subject + base?",
+        "meaning": "過去式的否定和問句用 did / didn't，所有主詞都一樣。用了 did，後面動詞一定回到原形，不能再加 -ed 或用不規則過去式。",
+        "examples": [
+          "We didn't visit the museum last weekend.",
+          "Did the airship land safely? Yes, it did.",
+          "Where did they bury the key ten years ago?"
+        ],
+        "verbs": [
+          "did",
+          "didn't",
+          "Did…?"
+        ]
+      },
+      {
+        "term": "U7 -ed Sounds & Past Time Words",
+        "formula": "/d/ after voiced sounds: learned, rained, opened · /t/ after voiceless sounds (f, k, p, s, x, ch, sh): cooked, jumped, washed · /ɪd/ after t or d: needed, wanted · time words: yesterday, last…, …ago, in + year",
+        "meaning": "看到 yesterday、last…、…ago、in 2019 就用過去式。-ed 三種唸法：字尾 t / d 唸 /ɪd/（課本寫 /id/）；無聲子音 f, k, p, s, x, ch, sh 後唸 /t/；有聲音（b, g, l, m, n, r, v, 母音）後唸 /d/。",
+        "examples": [
+          "needed /ɪd/ · jumped /t/ · rained /d/",
+          "The ash covered the town two days ago.",
+          "We learned about tsunamis yesterday."
+        ],
+        "verbs": [
+          "yesterday",
+          "last…",
+          "…ago",
+          "in + year"
+        ]
+      },
+      {
+        "term": "U8 Irregular Verbs Table",
+        "formula": "build → built · buy → bought · catch → caught · come → came · do → did · drink → drank · eat → ate · feel → felt · give → gave · go → went · have → had · hear → heard · know → knew · leave → left · make → made · meet → met · read → read · ride → rode · run → ran · say → said · see → saw · sing → sang · sit → sat · sleep → slept · swim → swam · teach → taught · think → thought · write → wrote · also: take → took · bring → brought · fly → flew · begin → began · grow → grew · throw → threw",
+        "meaning": "不規則動詞要背。小心長得像的：brought（帶來）/ bought（買）、thought（想）/ taught（教）。過去式 went / saw / wrote 單獨用；gone / seen / written 是過去分詞，前面要有 have / has，不能單獨當過去式。",
+        "examples": [
+          "I saw a shooting star last night. (not: I seen)",
+          "He went to the library an hour ago. (not: He gone)",
+          "The whole airship shook during the storm."
+        ],
+        "verbs": [
+          "built",
+          "bought",
+          "caught",
+          "came",
+          "did",
+          "drank",
+          "ate",
+          "felt",
+          "gave",
+          "went",
+          "had",
+          "heard",
+          "knew",
+          "left",
+          "made",
+          "met",
+          "read",
+          "rode",
+          "ran",
+          "said",
+          "saw",
+          "sang",
+          "sat",
+          "slept",
+          "swam",
+          "taught",
+          "thought",
+          "wrote"
+        ]
+      },
+      {
+        "term": "U9 Will vs Be Going To — Meaning",
+        "formula": "be going to = plan made before · prediction from what you see now (Look!) · will = decision at the moment · offer · promise · prediction / belief (I think…)",
+        "meaning": "已經計畫好、或眼前有證據（Look at the clouds!）用 be going to；說話當下才決定、主動幫忙、承諾、單純猜測用 will。",
+        "examples": [
+          "Look at those dark clouds! It is going to rain.",
+          "\"This bag is heavy.\" \"I'll carry it for you.\"",
+          "We're going to visit Grandma on Sunday. Dad bought the tickets."
+        ],
+        "verbs": [
+          "will",
+          "'ll",
+          "am / is / are going to"
+        ]
+      },
+      {
+        "term": "U9 Future — Form, Negatives, Questions",
+        "formula": "will + base verb (all subjects) · won't + base · Will…? Yes, it will. / No, it won't. · am / is / are going to + base · isn't / aren't going to · Is…going to? Yes, she is.",
+        "meaning": "will 後面接原形，不分主詞，不加 to、不加 -s。be going to 的 be 要跟主詞一致（one of / each of / everyone → is）。問句把 will 或 be 移到主詞前面，不用 do / does。",
+        "examples": [
+          "The storm will reach the coast tonight. (not: will reaches)",
+          "One of the scientists is going to study the lava.",
+          "Will it be sunny tomorrow? No, it won't."
+        ],
+        "verbs": [
+          "will be",
+          "won't",
+          "is going to",
+          "isn't going to"
+        ]
+      },
+      {
+        "term": "U10 Modal Verbs — Meaning",
+        "formula": "can / can't = ability, permission · could = past ability, polite request · may = permission, maybe · might = maybe · must = rule · mustn't = not allowed · have to / has to = need to · don't have to = not needed · should / shouldn't = advice",
+        "meaning": "must 是規定（必須）；mustn't 是禁止（不可以）；don't have to 是不需要（可以不做）。should 只是建議（最好）。could 是 can 的過去式，也可以禮貌請求。may / might 表示「可能」。",
+        "examples": [
+          "You must leave the beach when the siren sounds.",
+          "You mustn't use the elevator during an earthquake.",
+          "You don't have to bring a pencil. I have one for you."
+        ],
+        "verbs": [
+          "can",
+          "could",
+          "may",
+          "might",
+          "must",
+          "mustn't",
+          "have to",
+          "don't have to",
+          "should"
+        ]
+      },
+      {
+        "term": "U10 Modals — Form",
+        "formula": "modal + base verb · no -s, no to · He can swim. (not: can swims / can to swim) · Can she…? Yes, she can. · has to / have to → Does he have to…? He doesn't have to… · past: could, had to",
+        "meaning": "can、could、may、might、must、should 後面接原形，不加 -s、不加 to，主詞是 he / she 也不變。否定直接加 not，問句把 modal 移到前面。have to 例外：要跟主詞變 has to，否定和問句用 do / does / did。",
+        "examples": [
+          "She can swim very fast.",
+          "Does Ben have to stay home? Yes, he does.",
+          "We couldn't go out yesterday, so we had to stay inside."
+        ],
+        "verbs": [
+          "can swim",
+          "must leave",
+          "has to",
+          "doesn't have to",
+          "had to",
+          "couldn't"
+        ]
+      },
+      {
+        "term": "Tricky Subjects",
+        "formula": "one of / each of / everyone / nobody → singular · subject + phrase → head noun · along with → first subject · news → singular · scissors → plural",
+        "meaning": "高標題常把主詞藏起來。把 of the …、in the …、along with … 蓋住，找真正的主詞再決定 is / are、was / were、verb-s。過去式一般動詞不分單複數，但 was / were 要分。",
+        "examples": [
+          "One of the passengers is looking through the porthole.",
+          "Each of the passengers was looking out the window.",
+          "The captain, along with his crew, is steering the airship."
+        ],
+        "verbs": [
+          "one of",
+          "each of",
+          "everyone",
+          "along with"
+        ]
+      }
+    ],
+    "tips": [
+      "先看時間線索：yesterday / last… / ago → 過去式；now / Look! → 進行式；tomorrow / next… / tonight → will 或 be going to；every day → 一般現在式。",
+      "Look at the clouds! 這種「眼前有證據」用 be going to；I'll help you. 這種「當下決定、幫忙、承諾」用 will。",
+      "will、can、could、may、might、must、should 後面一律原形：will reach、can swim（不是 will reaches、can swims、must to wear）。",
+      "did、didn't、does、doesn't 後面也是原形：didn't go、Does he have to…?（不是 didn't went、Does he has to）。",
+      "mustn't = 不可以；don't have to = 不需要。You don't have to bring a pencil.（不帶也可以）vs You mustn't touch the wires.（禁止）",
+      "規定、法律用 must / have to；只是好建議用 should。題目寫 the law、the rule、the sign says 時選 must 或 mustn't。",
+      "改成過去式：can → could，must / have to → had to，後面動詞仍是原形：We had to stay inside.（不是 had to stayed）",
+      "找真正的主詞：one of / each of / everyone / nobody 是單數 → is going to、has to。",
+      "-ed 拼字：carry → carried、stop → stopped、plan → planned、visit → visited、play → played；小心 bought / brought、thought / taught。"
+    ]
+  },
+  "items": [
+    {
+      "id": "mix-01",
+      "q": "One of the volcanoes in Japan ____ last year.",
+      "choices": [
+        "erupts",
+        "is going to erupt",
+        "erupted",
+        "will erupt"
+      ],
+      "answer": 2,
+      "use": "hidden subject + time clue"
+    },
+    {
+      "id": "mix-02",
+      "q": "Last week the ash cloud ____ the sun for three days.",
+      "choices": [
+        "coverd",
+        "coveres",
+        "will cover",
+        "covered"
+      ],
+      "answer": 3,
+      "use": "-ed spelling"
+    },
+    {
+      "id": "mix-03",
+      "q": "\"Did the hikers reach the top?\" \"No, they ____.\"",
+      "choices": [
+        "didn't",
+        "don't",
+        "weren't",
+        "couldn't to"
+      ],
+      "answer": 0,
+      "use": "short answer"
+    },
+    {
+      "id": "mix-04",
+      "q": "The earthquake ____ the whole building at 3 a.m. yesterday.",
+      "choices": [
+        "shook",
+        "shaked",
+        "shakes",
+        "shooked"
+      ],
+      "answer": 0,
+      "use": "irregular past"
+    },
+    {
+      "id": "mix-05",
+      "q": "We ____ about tsunamis in science class two days ago.",
+      "choices": [
+        "learn",
+        "are learning",
+        "learned",
+        "will learn"
+      ],
+      "answer": 2,
+      "use": "time clue"
+    },
+    {
+      "id": "mix-06",
+      "q": "My mom ____ a big box of canned food at the store yesterday.",
+      "choices": [
+        "bought",
+        "boughted",
+        "buys",
+        "buyed"
+      ],
+      "answer": 0,
+      "use": "irregular past"
+    },
+    {
+      "id": "mix-07",
+      "q": "Look at the smoke! The volcano ____ erupt!",
+      "choices": [
+        "was",
+        "are going to",
+        "is going to",
+        "erupted"
+      ],
+      "answer": 2,
+      "use": "evidence clue"
+    },
+    {
+      "id": "mix-08",
+      "q": "\"It's so hot in here.\" \"I ____ open the window.\"",
+      "choices": [
+        "will",
+        "is",
+        "am going to",
+        "does"
+      ],
+      "answer": 0,
+      "use": "quick decision"
+    },
+    {
+      "id": "mix-09",
+      "q": "During an earthquake, you ____ hide under a strong table. It's the school safety rule.",
+      "choices": [
+        "must",
+        "mustn't",
+        "can't",
+        "might"
+      ],
+      "answer": 0,
+      "use": "rule"
+    },
+    {
+      "id": "mix-10",
+      "q": "You ____ bring food to the drill, but you can if you want.",
+      "choices": [
+        "must",
+        "don't have to",
+        "has to",
+        "mustn't"
+      ],
+      "answer": 1,
+      "use": "not needed"
+    },
+    {
+      "id": "mix-11",
+      "q": "When Grandpa was young, he ____ climb trees very fast.",
+      "choices": [
+        "cans",
+        "can",
+        "could",
+        "could to"
+      ],
+      "answer": 2,
+      "use": "past ability"
+    },
+    {
+      "id": "mix-12",
+      "q": "Each of the families ____ to leave the island last night.",
+      "choices": [
+        "had",
+        "having",
+        "have",
+        "has"
+      ],
+      "answer": 0,
+      "use": "hidden subject + time clue"
+    },
+    {
+      "id": "mix-13",
+      "q": "Which sentence is correct?",
+      "choices": [
+        "They not see the tornado.",
+        "They didn't saw the tornado.",
+        "They don't saw the tornado.",
+        "They didn't see the tornado."
+      ],
+      "answer": 3,
+      "use": "find the mistake"
+    },
+    {
+      "id": "mix-14",
+      "q": "Next month the scientists ____ new sensors on the volcano.",
+      "choices": [
+        "put",
+        "will puts",
+        "will put",
+        "puts"
+      ],
+      "answer": 2,
+      "use": "time clue"
+    },
+    {
+      "id": "mix-15",
+      "q": "Make it negative: \"The wind will blow the roof off.\"",
+      "choices": [
+        "The wind doesn't will blow the roof off.",
+        "The wind won't blows the roof off.",
+        "The wind won't blow the roof off.",
+        "The wind will blow not the roof off."
+      ],
+      "answer": 2,
+      "use": "rewrite"
+    },
+    {
+      "id": "mix-16",
+      "q": "Make it a question: \"Ben has to stay home.\"",
+      "choices": [
+        "Does Ben has to stay home?",
+        "Do Ben have to stay home?",
+        "Does Ben have to stay home?",
+        "Has Ben to stay home?"
+      ],
+      "answer": 2,
+      "use": "rewrite"
+    },
+    {
+      "id": "mix-17",
+      "q": "What is the past form of \"carry\"?",
+      "choices": [
+        "carryied",
+        "carryed",
+        "carried",
+        "caried"
+      ],
+      "answer": 2,
+      "use": "-ed spelling"
+    },
+    {
+      "id": "mix-18",
+      "q": "Which past form ends with an /ɪd/ sound?",
+      "choices": [
+        "played",
+        "washed",
+        "needed",
+        "helped"
+      ],
+      "answer": 2,
+      "use": "-ed sound"
+    },
+    {
+      "id": "mix-19",
+      "q": "Which past form ends with a /t/ sound?",
+      "choices": [
+        "cleaned",
+        "rained",
+        "jumped",
+        "wanted"
+      ],
+      "answer": 2,
+      "use": "-ed sound"
+    },
+    {
+      "id": "mix-20",
+      "q": "The firefighters ____ the people out of the building yesterday.",
+      "choices": [
+        "will help",
+        "helps",
+        "helpped",
+        "helped"
+      ],
+      "answer": 3,
+      "use": "-ed spelling"
+    },
+    {
+      "id": "mix-21",
+      "q": "Everyone ____ going to bring a flashlight tomorrow.",
+      "choices": [
+        "are",
+        "were",
+        "be",
+        "is"
+      ],
+      "answer": 3,
+      "use": "hidden subject"
+    },
+    {
+      "id": "mix-22",
+      "q": "____ I borrow your pencil, please?",
+      "choices": [
+        "May",
+        "Are",
+        "Must",
+        "Do"
+      ],
+      "answer": 0,
+      "use": "permission"
+    },
+    {
+      "id": "mix-23",
+      "q": "Kids ____ play near the river after a typhoon. It's too dangerous.",
+      "choices": [
+        "shouldn't",
+        "should",
+        "can",
+        "don't have to"
+      ],
+      "answer": 0,
+      "use": "advice"
+    },
+    {
+      "id": "mix-24",
+      "q": "I ____ the radio last night, so I ____ hear the warning.",
+      "choices": [
+        "didn't turn on / can",
+        "don't turn on / can't",
+        "didn't turned on / couldn't",
+        "didn't turn on / couldn't"
+      ],
+      "answer": 3,
+      "use": "two time clues"
+    }
+  ],
+  "practiceSets": [
+    {
+      "id": "mng-l7-book",
+      "title": "My Next Grammar Unit 7 — Textbook Practice (pp. 28-29)",
+      "description": "The textbook exercises: past tense with did / didn't, -ed spelling, and -ed pronunciation (/t/, /d/, /id/).",
+      "items": [
+        {
+          "id": "mng7-01",
+          "q": "Past tense: (rain) ____ it ____ all day yesterday? Yes, it did.",
+          "choices": [
+            "Did / rained",
+            "Was / rain",
+            "Does / rain",
+            "Did / rain"
+          ],
+          "answer": 3,
+          "use": "did + base"
+        },
+        {
+          "id": "mng7-02",
+          "q": "Past tense: (wait) The plane was late. We ____ for two hours.",
+          "choices": [
+            "waited",
+            "wait",
+            "were wait",
+            "waitted"
+          ],
+          "answer": 0,
+          "use": "add -ed"
+        },
+        {
+          "id": "mng7-03",
+          "q": "Past tense: (not clean) Jenny ____ her room last weekend.",
+          "choices": [
+            "wasn't clean",
+            "didn't clean",
+            "didn't cleaned",
+            "doesn't clean"
+          ],
+          "answer": 1,
+          "use": "didn't + base"
+        },
+        {
+          "id": "mng7-04",
+          "q": "Past tense: (enjoy) ____ you ____ the party yesterday? No, I didn't.",
+          "choices": [
+            "Did / enjoyed",
+            "Do / enjoy",
+            "Did / enjoy",
+            "Were / enjoy"
+          ],
+          "answer": 2,
+          "use": "did + base"
+        },
+        {
+          "id": "mng7-05",
+          "q": "Write the past form: ask",
+          "choices": [
+            "askd",
+            "asket",
+            "askked",
+            "asked"
+          ],
+          "answer": 3,
+          "use": "add -ed"
+        },
+        {
+          "id": "mng7-06",
+          "q": "Write the past form: marry",
+          "choices": [
+            "marryied",
+            "marred",
+            "marryed",
+            "married"
+          ],
+          "answer": 3,
+          "use": "consonant + y → -ied"
+        },
+        {
+          "id": "mng7-07",
+          "q": "Write the past form: hope",
+          "choices": [
+            "hopeed",
+            "hopt",
+            "hoped",
+            "hopped"
+          ],
+          "answer": 2,
+          "use": "e → add -d"
+        },
+        {
+          "id": "mng7-08",
+          "q": "Write the past form: enjoy",
+          "choices": [
+            "enjoyed",
+            "enjoyd",
+            "enjoied",
+            "enjoyyed"
+          ],
+          "answer": 0,
+          "use": "vowel + y → add -ed"
+        },
+        {
+          "id": "mng7-09",
+          "q": "Write the past form: stop",
+          "choices": [
+            "stopeed",
+            "stopt",
+            "stopped",
+            "stoped"
+          ],
+          "answer": 2,
+          "use": "double consonant"
+        },
+        {
+          "id": "mng7-10",
+          "q": "Write the past form: snow",
+          "choices": [
+            "snowed",
+            "snowd",
+            "snowwed",
+            "snoed"
+          ],
+          "answer": 0,
+          "use": "exception: w not doubled"
+        },
+        {
+          "id": "mng7-11",
+          "q": "Write the past form: change",
+          "choices": [
+            "changed",
+            "chainged",
+            "changeed",
+            "changd"
+          ],
+          "answer": 0,
+          "use": "e → add -d"
+        },
+        {
+          "id": "mng7-12",
+          "q": "Write the past form: plan",
+          "choices": [
+            "planed",
+            "planned",
+            "planneed",
+            "plannd"
+          ],
+          "answer": 1,
+          "use": "double consonant"
+        },
+        {
+          "id": "mng7-13",
+          "q": "Write the past form: study",
+          "choices": [
+            "studed",
+            "studyed",
+            "studied",
+            "studieed"
+          ],
+          "answer": 2,
+          "use": "consonant + y → -ied"
+        },
+        {
+          "id": "mng7-14",
+          "q": "Write the past form: reach",
+          "choices": [
+            "reachd",
+            "reached",
+            "reachhed",
+            "reacht"
+          ],
+          "answer": 1,
+          "use": "add -ed"
+        },
+        {
+          "id": "mng7-15",
+          "q": "How do you say the -ed in “opened”?",
+          "choices": [
+            "/t/",
+            "/d/",
+            "/id/"
+          ],
+          "answer": 1,
+          "use": "after a voiced sound → /d/"
+        },
+        {
+          "id": "mng7-16",
+          "q": "How do you say the -ed in “wanted”?",
+          "choices": [
+            "/t/",
+            "/d/",
+            "/id/"
+          ],
+          "answer": 2,
+          "use": "after /t/ or /d/ → /id/"
+        },
+        {
+          "id": "mng7-17",
+          "q": "How do you say the -ed in “helped”?",
+          "choices": [
+            "/t/",
+            "/d/",
+            "/id/"
+          ],
+          "answer": 0,
+          "use": "after a voiceless sound → /t/"
+        },
+        {
+          "id": "mng7-18",
+          "q": "How do you say the -ed in “needed”?",
+          "choices": [
+            "/t/",
+            "/d/",
+            "/id/"
+          ],
+          "answer": 2,
+          "use": "after /t/ or /d/ → /id/"
+        },
+        {
+          "id": "mng7-19",
+          "q": "How do you say the -ed in “smelled”?",
+          "choices": [
+            "/t/",
+            "/d/",
+            "/id/"
+          ],
+          "answer": 1,
+          "use": "after a voiced sound → /d/"
+        },
+        {
+          "id": "mng7-20",
+          "q": "How do you say the -ed in “looked”?",
+          "choices": [
+            "/t/",
+            "/d/",
+            "/id/"
+          ],
+          "answer": 0,
+          "use": "after a voiceless sound → /t/"
+        },
+        {
+          "id": "mng7-21",
+          "q": "How do you say the -ed in “learned”?",
+          "choices": [
+            "/t/",
+            "/d/",
+            "/id/"
+          ],
+          "answer": 1,
+          "use": "after a voiced sound → /d/"
+        },
+        {
+          "id": "mng7-22",
+          "q": "How do you say the -ed in “peeled”?",
+          "choices": [
+            "/t/",
+            "/d/",
+            "/id/"
+          ],
+          "answer": 1,
+          "use": "after a voiced sound → /d/"
+        },
+        {
+          "id": "mng7-23",
+          "q": "How do you say the -ed in “rubbed”?",
+          "choices": [
+            "/t/",
+            "/d/",
+            "/id/"
+          ],
+          "answer": 1,
+          "use": "after a voiced sound → /d/"
+        },
+        {
+          "id": "mng7-24",
+          "q": "How do you say the -ed in “cooked”?",
+          "choices": [
+            "/t/",
+            "/d/",
+            "/id/"
+          ],
+          "answer": 0,
+          "use": "after a voiceless sound → /t/"
+        },
+        {
+          "id": "mng7-25",
+          "q": "How do you say the -ed in “dropped”?",
+          "choices": [
+            "/t/",
+            "/d/",
+            "/id/"
+          ],
+          "answer": 0,
+          "use": "after a voiceless sound → /t/"
+        },
+        {
+          "id": "mng7-26",
+          "q": "How do you say the -ed in “washed”?",
+          "choices": [
+            "/t/",
+            "/d/",
+            "/id/"
+          ],
+          "answer": 0,
+          "use": "after a voiceless sound → /t/"
+        },
+        {
+          "id": "mng7-27",
+          "q": "How do you say the -ed in “added”?",
+          "choices": [
+            "/t/",
+            "/d/",
+            "/id/"
+          ],
+          "answer": 2,
+          "use": "after /t/ or /d/ → /id/"
+        },
+        {
+          "id": "mng7-28",
+          "q": "How do you say the -ed in “visited”?",
+          "choices": [
+            "/t/",
+            "/d/",
+            "/id/"
+          ],
+          "answer": 2,
+          "use": "after /t/ or /d/ → /id/"
+        }
+      ]
+    },
+    {
+      "id": "mng-l8-book",
+      "title": "My Next Grammar Unit 8 — Textbook Practice (pp. 32-33)",
+      "description": "The textbook exercises: irregular past forms, affirmative / negative / question sentences, and the word-bank fill-in.",
+      "items": [
+        {
+          "id": "mng8-01",
+          "q": "Write the past form: buy",
+          "choices": [
+            "boughted",
+            "buyed",
+            "brought",
+            "bought"
+          ],
+          "answer": 3,
+          "use": "irregular (not brought)"
+        },
+        {
+          "id": "mng8-02",
+          "q": "Write the past form: catch",
+          "choices": [
+            "catched",
+            "cought",
+            "caught",
+            "caughted"
+          ],
+          "answer": 2,
+          "use": "irregular"
+        },
+        {
+          "id": "mng8-03",
+          "q": "Write the past form: ride",
+          "choices": [
+            "roded",
+            "rid",
+            "rode",
+            "rided"
+          ],
+          "answer": 2,
+          "use": "irregular"
+        },
+        {
+          "id": "mng8-04",
+          "q": "Write the past form: think",
+          "choices": [
+            "taught",
+            "thinked",
+            "thougt",
+            "thought"
+          ],
+          "answer": 3,
+          "use": "irregular (not taught)"
+        },
+        {
+          "id": "mng8-05",
+          "q": "Write the past form: give",
+          "choices": [
+            "gave",
+            "given",
+            "gived",
+            "gaved"
+          ],
+          "answer": 0,
+          "use": "irregular"
+        },
+        {
+          "id": "mng8-06",
+          "q": "Write the past form: read",
+          "choices": [
+            "readed",
+            "read",
+            "red",
+            "reed"
+          ],
+          "answer": 1,
+          "use": "same spelling, says “red”"
+        },
+        {
+          "id": "mng8-07",
+          "q": "Write the past form: know",
+          "choices": [
+            "known",
+            "knowed",
+            "new",
+            "knew"
+          ],
+          "answer": 3,
+          "use": "irregular"
+        },
+        {
+          "id": "mng8-08",
+          "q": "Write the past form: sleep",
+          "choices": [
+            "sleept",
+            "slept",
+            "slepped",
+            "sleeped"
+          ],
+          "answer": 1,
+          "use": "irregular"
+        },
+        {
+          "id": "mng8-09",
+          "q": "Write the sentence in the past tense (affirmative): They / hear the news",
+          "choices": [
+            "They heard the news.",
+            "They heared the news.",
+            "They hear the news.",
+            "They did heard the news."
+          ],
+          "answer": 0,
+          "use": "hear → heard"
+        },
+        {
+          "id": "mng8-10",
+          "q": "Write the sentence in the past tense (negative): He / buy new shoes",
+          "choices": [
+            "He didn't bought new shoes.",
+            "He wasn't buy new shoes.",
+            "He didn't buy new shoes.",
+            "He doesn't buy new shoes."
+          ],
+          "answer": 2,
+          "use": "didn't + base"
+        },
+        {
+          "id": "mng8-11",
+          "q": "Write the sentence in the past tense (question): you / know the answer",
+          "choices": [
+            "Did you know the answer?",
+            "Were you know the answer?",
+            "Do you know the answer?",
+            "Did you knew the answer?"
+          ],
+          "answer": 0,
+          "use": "Did + base"
+        },
+        {
+          "id": "mng8-12",
+          "q": "Write the sentence in the past tense (affirmative): We / say goodbye",
+          "choices": [
+            "We say goodbye.",
+            "We said goodbye.",
+            "We sayed goodbye.",
+            "We did said goodbye."
+          ],
+          "answer": 1,
+          "use": "say → said"
+        },
+        {
+          "id": "mng8-13",
+          "q": "Write the sentence in the past tense (negative): I / have breakfast",
+          "choices": [
+            "I didn't had breakfast.",
+            "I didn't have breakfast.",
+            "I wasn't have breakfast.",
+            "I don't have breakfast."
+          ],
+          "answer": 1,
+          "use": "didn't + base"
+        },
+        {
+          "id": "mng8-14",
+          "q": "Write the sentence in the past tense (question): she / read the email",
+          "choices": [
+            "Did she readed the email?",
+            "Did she read the email?",
+            "Was she read the email?",
+            "Does she read the email?"
+          ],
+          "answer": 1,
+          "use": "Did + base"
+        },
+        {
+          "id": "mng8-15",
+          "q": "Write the sentence in the past tense (negative): The bus / leave early",
+          "choices": [
+            "The bus didn't left early.",
+            "The bus didn't leave early.",
+            "The bus wasn't leave early.",
+            "The bus doesn't leave early."
+          ],
+          "answer": 1,
+          "use": "didn't + base"
+        },
+        {
+          "id": "mng8-16",
+          "q": "Write the sentence in the past tense (question): you / make a sandwich",
+          "choices": [
+            "Do you make a sandwich?",
+            "Did you made a sandwich?",
+            "Did you make a sandwich?",
+            "Were you make a sandwich?"
+          ],
+          "answer": 2,
+          "use": "Did + base"
+        },
+        {
+          "id": "mng8-17",
+          "q": "Write the sentence in the past tense (affirmative): He / swim in the pool",
+          "choices": [
+            "He swims in the pool.",
+            "He swum in the pool.",
+            "He swimmed in the pool.",
+            "He swam in the pool."
+          ],
+          "answer": 3,
+          "use": "swim → swam"
+        },
+        {
+          "id": "mng8-18",
+          "q": "Word bank (build, drink, eat, feel, leave, see, sleep): Mr. Davis is sleepy. He ____ only five hours last night.",
+          "choices": [
+            "left",
+            "sleeped",
+            "felt",
+            "slept"
+          ],
+          "answer": 3,
+          "use": "sleep → slept"
+        },
+        {
+          "id": "mng8-19",
+          "q": "Word bank (build, drink, eat, feel, leave, see, sleep): We went camping. We ____ many stars in the sky.",
+          "choices": [
+            "saw",
+            "ate",
+            "seen",
+            "seed"
+          ],
+          "answer": 0,
+          "use": "see → saw (not seen)"
+        },
+        {
+          "id": "mng8-20",
+          "q": "Word bank (build, drink, eat, feel, leave, see, sleep): I ____ a model rocket after school. It was fun.",
+          "choices": [
+            "saw",
+            "builded",
+            "ate",
+            "built"
+          ],
+          "answer": 3,
+          "use": "build → built"
+        },
+        {
+          "id": "mng8-21",
+          "q": "Word bank (build, drink, eat, feel, leave, see, sleep): They ____ the party early. They were tired.",
+          "choices": [
+            "slept",
+            "felt",
+            "leaved",
+            "left"
+          ],
+          "answer": 3,
+          "use": "leave → left"
+        },
+        {
+          "id": "mng8-22",
+          "q": "Word bank (build, drink, eat, feel, leave, see, sleep): Amy ____ steak for dinner yesterday.",
+          "choices": [
+            "eaten",
+            "drank",
+            "ate",
+            "eated"
+          ],
+          "answer": 2,
+          "use": "eat → ate"
+        },
+        {
+          "id": "mng8-23",
+          "q": "Word bank (build, drink, eat, feel, leave, see, sleep): He ____ a lot of water after the race.",
+          "choices": [
+            "drunk",
+            "drinked",
+            "ate",
+            "drank"
+          ],
+          "answer": 3,
+          "use": "drink → drank"
+        },
+        {
+          "id": "mng8-24",
+          "q": "Word bank (build, drink, eat, feel, leave, see, sleep): Jack ____ good after the concert. He played the clarinet well.",
+          "choices": [
+            "felt",
+            "feeled",
+            "fell",
+            "left"
+          ],
+          "answer": 0,
+          "use": "feel → felt"
+        }
+      ]
+    },
+    {
+      "id": "l7-past-regular",
+      "title": "Unit 7 — Past Simple: Regular Verbs",
+      "description": "-ed spelling rules, did / didn't + base verb, questions, short answers, past time words, and -ed sounds.",
+      "items": [
+        {
+          "id": "l7-01",
+          "q": "What is the past form of \"stop\"?",
+          "choices": [
+            "stopped",
+            "stopeed",
+            "stopt",
+            "stoped"
+          ],
+          "answer": 0,
+          "use": "CVC → double"
+        },
+        {
+          "id": "l7-02",
+          "q": "What is the past form of \"study\"?",
+          "choices": [
+            "studed",
+            "studieed",
+            "studyed",
+            "studied"
+          ],
+          "answer": 3,
+          "use": "consonant + y → ied"
+        },
+        {
+          "id": "l7-03",
+          "q": "What is the past form of \"play\"?",
+          "choices": [
+            "plaed",
+            "playyed",
+            "played",
+            "plaied"
+          ],
+          "answer": 2,
+          "use": "vowel + y → ed"
+        },
+        {
+          "id": "l7-04",
+          "q": "What is the past form of \"plan\"?",
+          "choices": [
+            "planneed",
+            "planned",
+            "planed",
+            "plannd"
+          ],
+          "answer": 1,
+          "use": "CVC → double"
+        },
+        {
+          "id": "l7-05",
+          "q": "What is the past form of \"prefer\"?",
+          "choices": [
+            "preferrd",
+            "preferd",
+            "preferred",
+            "prefered"
+          ],
+          "answer": 2,
+          "use": "stress on last syllable → double"
+        },
+        {
+          "id": "l7-06",
+          "q": "What is the past form of \"visit\"?",
+          "choices": [
+            "visited",
+            "visitied",
+            "visitted",
+            "visitd"
+          ],
+          "answer": 0,
+          "use": "stress on first syllable → no doubling"
+        },
+        {
+          "id": "l7-07",
+          "q": "Which word is spelled correctly?",
+          "choices": [
+            "enjoied",
+            "carried",
+            "droped",
+            "hurryed"
+          ],
+          "answer": 1,
+          "use": "-ed spelling"
+        },
+        {
+          "id": "l7-08",
+          "q": "Which past form is spelled WRONG?",
+          "choices": [
+            "opened",
+            "hoped",
+            "listened",
+            "admited"
+          ],
+          "answer": 3,
+          "use": "-ed spelling"
+        },
+        {
+          "id": "l7-09",
+          "q": "Mary ____ to open the rusty door yesterday, but it was stuck.",
+          "choices": [
+            "attempts",
+            "attempted",
+            "is attempting",
+            "attempt"
+          ],
+          "answer": 1,
+          "use": "yesterday → past"
+        },
+        {
+          "id": "l7-10",
+          "q": "The robin ____ along the top of the old wall last spring.",
+          "choices": [
+            "hopped",
+            "hoped",
+            "hops",
+            "hopes"
+          ],
+          "answer": 0,
+          "use": "hop → hopped (not hoped)"
+        },
+        {
+          "id": "l7-11",
+          "q": "Mary ____ for a moment before she turned the key.",
+          "choices": [
+            "hesitates",
+            "hesitating",
+            "hesitated",
+            "hesitate"
+          ],
+          "answer": 2,
+          "use": "past sequence"
+        },
+        {
+          "id": "l7-12",
+          "q": "Yesterday the captain ____ the rope just in time.",
+          "choices": [
+            "seizing",
+            "seizes",
+            "sieze",
+            "seized"
+          ],
+          "answer": 3,
+          "use": "seize is regular"
+        },
+        {
+          "id": "l7-13",
+          "q": "Long ago, someone ____ a strange message on the garden wall.",
+          "choices": [
+            "scrawl",
+            "scrawls",
+            "scrawling",
+            "scrawled"
+          ],
+          "answer": 3,
+          "use": "long ago → past"
+        },
+        {
+          "id": "l7-14",
+          "q": "Many people ____ the airship's first flight in 1910.",
+          "choices": [
+            "witnessed",
+            "witnesses",
+            "witnessing",
+            "witness"
+          ],
+          "answer": 0,
+          "use": "in + year → past"
+        },
+        {
+          "id": "l7-15",
+          "q": "The warm spring sun ____ the sleeping garden last April.",
+          "choices": [
+            "awaken",
+            "awakened",
+            "awakening",
+            "awakens"
+          ],
+          "answer": 1,
+          "use": "last April → past"
+        },
+        {
+          "id": "l7-16",
+          "q": "Dickon gently ____ the excited fox cub when it tried to run away.",
+          "choices": [
+            "restrains",
+            "restrain",
+            "restrained",
+            "restraining"
+          ],
+          "answer": 2,
+          "use": "past + when clause"
+        },
+        {
+          "id": "l7-17",
+          "q": "We didn't ____ the museum last weekend.",
+          "choices": [
+            "visits",
+            "visiting",
+            "visited",
+            "visit"
+          ],
+          "answer": 3,
+          "use": "didn't + base"
+        },
+        {
+          "id": "l7-18",
+          "q": "____ you ____ your grandma last Sunday?",
+          "choices": [
+            "Did / call",
+            "Did / called",
+            "Do / called",
+            "Were / call"
+          ],
+          "answer": 0,
+          "use": "Did + base"
+        },
+        {
+          "id": "l7-19",
+          "q": "Where ____ they ____ the old key ten years ago?",
+          "choices": [
+            "did / buried",
+            "did / bury",
+            "do / buried",
+            "were / bury"
+          ],
+          "answer": 1,
+          "use": "wh- question past"
+        },
+        {
+          "id": "l7-20",
+          "q": "\"Did the airship land safely?\" \"Yes, it ____.\"",
+          "choices": [
+            "landed",
+            "was",
+            "did",
+            "does"
+          ],
+          "answer": 2,
+          "use": "short answer"
+        },
+        {
+          "id": "l7-21",
+          "q": "We moved to Taipei ____.",
+          "choices": [
+            "right now",
+            "next year",
+            "every day",
+            "in 2019"
+          ],
+          "answer": 3,
+          "use": "past time words"
+        },
+        {
+          "id": "l7-22",
+          "q": "I ____ my homework two hours ____.",
+          "choices": [
+            "finished / ago",
+            "finishing / ago",
+            "finish / ago",
+            "finished / last"
+          ],
+          "answer": 0,
+          "use": "ago"
+        },
+        {
+          "id": "l7-23",
+          "q": "Which time phrase does NOT go with the past simple?",
+          "choices": [
+            "last night",
+            "in 2020",
+            "right now",
+            "three days ago"
+          ],
+          "answer": 2,
+          "use": "past time words"
+        },
+        {
+          "id": "l7-24",
+          "q": "Last spring the tendrils ____ up the wall and ____ the gate.",
+          "choices": [
+            "climbed / cover",
+            "climbed / covered",
+            "climb / cover",
+            "climbs / covers"
+          ],
+          "answer": 1,
+          "use": "both verbs past"
+        },
+        {
+          "id": "l7-25",
+          "q": "Which sentence is correct?",
+          "choices": [
+            "We didn't watched the show last night.",
+            "We don't watched the show last night.",
+            "We not watched the show last night.",
+            "We didn't watch the show last night."
+          ],
+          "answer": 3,
+          "use": "error spotting"
+        },
+        {
+          "id": "l7-26",
+          "q": "Which sentence has a mistake?",
+          "choices": [
+            "Did you enjoyed the trip?",
+            "We didn't enjoy the trip.",
+            "Did you enjoy the trip?",
+            "You enjoyed the trip."
+          ],
+          "answer": 0,
+          "use": "error spotting"
+        },
+        {
+          "id": "l7-27",
+          "q": "In which word does -ed add an extra syllable (sounds like /id/)?",
+          "choices": [
+            "cleaned",
+            "jumped",
+            "wanted",
+            "played"
+          ],
+          "answer": 2,
+          "use": "-ed pronunciation"
+        },
+        {
+          "id": "l7-28",
+          "q": "In which word does -ed sound like /t/?",
+          "choices": [
+            "needed",
+            "watched",
+            "opened",
+            "played"
+          ],
+          "answer": 1,
+          "use": "-ed pronunciation"
+        }
+      ]
+    },
+    {
+      "id": "l8-past-irregular",
+      "title": "Unit 8 — Past Tense: Irregular Verbs",
+      "description": "Common irregular verbs, went vs gone and saw vs seen, didn't + base form errors, and look-alikes like bought / brought.",
+      "items": [
+        {
+          "id": "l8-01",
+          "q": "What is the past form of \"go\"?",
+          "choices": [
+            "goed",
+            "gone",
+            "wented",
+            "went"
+          ],
+          "answer": 3,
+          "use": "go → went"
+        },
+        {
+          "id": "l8-02",
+          "q": "I ____ a shooting star last night.",
+          "choices": [
+            "saw",
+            "seed",
+            "see",
+            "seen"
+          ],
+          "answer": 0,
+          "use": "see → saw (not seen)"
+        },
+        {
+          "id": "l8-03",
+          "q": "Last summer we ____ to Japan for our vacation.",
+          "choices": [
+            "flied",
+            "flown",
+            "flew",
+            "flyed"
+          ],
+          "answer": 2,
+          "use": "fly → flew"
+        },
+        {
+          "id": "l8-04",
+          "q": "My uncle ____ me a kite from Japan last week.",
+          "choices": [
+            "brung",
+            "brought",
+            "brang",
+            "bringed"
+          ],
+          "answer": 1,
+          "use": "bring → brought"
+        },
+        {
+          "id": "l8-05",
+          "q": "Mom ____ some flower seeds at the market yesterday.",
+          "choices": [
+            "bought",
+            "buyed",
+            "boughten",
+            "buys"
+          ],
+          "answer": 0,
+          "use": "buy → bought"
+        },
+        {
+          "id": "l8-06",
+          "q": "The boy ____ a big fish last weekend.",
+          "choices": [
+            "cought",
+            "caught",
+            "catched",
+            "catches"
+          ],
+          "answer": 1,
+          "use": "catch → caught"
+        },
+        {
+          "id": "l8-07",
+          "q": "I ____ the test was easy, but it wasn't.",
+          "choices": [
+            "thank",
+            "taught",
+            "thought",
+            "thinked"
+          ],
+          "answer": 2,
+          "use": "think → thought"
+        },
+        {
+          "id": "l8-08",
+          "q": "Ms. Lin ____ us a new poem yesterday.",
+          "choices": [
+            "thought",
+            "teaches",
+            "teached",
+            "taught"
+          ],
+          "answer": 3,
+          "use": "teach → taught"
+        },
+        {
+          "id": "l8-09",
+          "q": "The storm ____ just after the airship left the dock.",
+          "choices": [
+            "begins",
+            "began",
+            "beginned",
+            "begun"
+          ],
+          "answer": 1,
+          "use": "begin → began"
+        },
+        {
+          "id": "l8-10",
+          "q": "We ____ in the lake yesterday afternoon.",
+          "choices": [
+            "swimmed",
+            "swum",
+            "swam",
+            "swim"
+          ],
+          "answer": 2,
+          "use": "swim → swam"
+        },
+        {
+          "id": "l8-11",
+          "q": "Mary ____ a letter to her uncle last night.",
+          "choices": [
+            "wrote",
+            "writes",
+            "written",
+            "writed"
+          ],
+          "answer": 0,
+          "use": "write → wrote"
+        },
+        {
+          "id": "l8-12",
+          "q": "Dickon ____ his pony to the garden yesterday.",
+          "choices": [
+            "rides",
+            "ridden",
+            "rided",
+            "rode"
+          ],
+          "answer": 3,
+          "use": "ride → rode"
+        },
+        {
+          "id": "l8-13",
+          "q": "Colin ____ much stronger after a week in the garden last spring.",
+          "choices": [
+            "feeled",
+            "felt",
+            "feels",
+            "fell"
+          ],
+          "answer": 1,
+          "use": "feel → felt"
+        },
+        {
+          "id": "l8-14",
+          "q": "The airship ____ the city at dawn yesterday.",
+          "choices": [
+            "leaves",
+            "leaved",
+            "lefted",
+            "left"
+          ],
+          "answer": 3,
+          "use": "leave → left"
+        },
+        {
+          "id": "l8-15",
+          "q": "Mary ____ the key under her pillow last night.",
+          "choices": [
+            "hid",
+            "hides",
+            "hided",
+            "hidden"
+          ],
+          "answer": 0,
+          "use": "hide → hid"
+        },
+        {
+          "id": "l8-16",
+          "q": "The whole airship ____ during the storm last night.",
+          "choices": [
+            "shakes",
+            "shaken",
+            "shook",
+            "shaked"
+          ],
+          "answer": 2,
+          "use": "shake → shook"
+        },
+        {
+          "id": "l8-17",
+          "q": "The roses ____ quickly last spring.",
+          "choices": [
+            "grew",
+            "grown",
+            "growed",
+            "grows"
+          ],
+          "answer": 0,
+          "use": "grow → grew"
+        },
+        {
+          "id": "l8-18",
+          "q": "He ____ the ball over the garden wall yesterday.",
+          "choices": [
+            "thrown",
+            "through",
+            "throwed",
+            "threw"
+          ],
+          "answer": 3,
+          "use": "throw → threw"
+        },
+        {
+          "id": "l8-19",
+          "q": "\"Where's Ben?\" \"He ____ to the library an hour ago.\"",
+          "choices": [
+            "gone",
+            "goed",
+            "went",
+            "going"
+          ],
+          "answer": 2,
+          "use": "went vs gone"
+        },
+        {
+          "id": "l8-20",
+          "q": "We didn't ____ to the park yesterday.",
+          "choices": [
+            "goes",
+            "go",
+            "went",
+            "gone"
+          ],
+          "answer": 1,
+          "use": "didn't + base"
+        },
+        {
+          "id": "l8-21",
+          "q": "Did you ____ the airship from your window last night?",
+          "choices": [
+            "seen",
+            "sees",
+            "saw",
+            "see"
+          ],
+          "answer": 3,
+          "use": "Did + base"
+        },
+        {
+          "id": "l8-22",
+          "q": "Which sentence is correct?",
+          "choices": [
+            "She didn't taken the bus.",
+            "She not took the bus.",
+            "She didn't take the bus.",
+            "She didn't took the bus."
+          ],
+          "answer": 2,
+          "use": "error spotting"
+        },
+        {
+          "id": "l8-23",
+          "q": "Which sentence has a mistake?",
+          "choices": [
+            "I seen the movie yesterday.",
+            "I didn't see the movie yesterday.",
+            "I saw the movie yesterday.",
+            "Did you see the movie yesterday?"
+          ],
+          "answer": 0,
+          "use": "saw vs seen"
+        },
+        {
+          "id": "l8-24",
+          "q": "Which sentence has a mistake?",
+          "choices": [
+            "Mary went into the garden.",
+            "Mary didn't went into the garden.",
+            "Did Mary go into the garden?",
+            "Mary didn't go into the garden."
+          ],
+          "answer": 1,
+          "use": "didn't + base"
+        },
+        {
+          "id": "l8-25",
+          "q": "Mary ____ the door and ____ into the garden.",
+          "choices": [
+            "open / stepped",
+            "opend / stepped",
+            "opened / steped",
+            "opened / stepped"
+          ],
+          "answer": 3,
+          "use": "regular -ed"
+        },
+        {
+          "id": "l8-26",
+          "q": "Last night I ____ a strange noise and ____ under my blanket.",
+          "choices": [
+            "heared / hid",
+            "heard / hid",
+            "heard / hided",
+            "hear / hide"
+          ],
+          "answer": 1,
+          "use": "hear → heard, hide → hid"
+        },
+        {
+          "id": "l8-27",
+          "q": "Which verb has a REGULAR past form?",
+          "choices": [
+            "teach",
+            "bring",
+            "seize",
+            "catch"
+          ],
+          "answer": 2,
+          "use": "seize → seized"
+        },
+        {
+          "id": "l8-28",
+          "q": "Which pair is NOT correct?",
+          "choices": [
+            "shake → shaked",
+            "fly → flew",
+            "seize → seized",
+            "throw → threw"
+          ],
+          "answer": 0,
+          "use": "irregular check"
+        },
+        {
+          "id": "l8-29",
+          "q": "The poet ____ a poem that never ended, and we ____ the refrain again and again.",
+          "choices": [
+            "written / sang",
+            "writed / singed",
+            "wrote / sung",
+            "wrote / sang"
+          ],
+          "answer": 3,
+          "use": "write → wrote, sing → sang"
+        },
+        {
+          "id": "l8-30",
+          "q": "Who ____ you how to ride a bike?",
+          "choices": [
+            "teached",
+            "taught",
+            "teach",
+            "thought"
+          ],
+          "answer": 1,
+          "use": "teach → taught"
+        },
+        {
+          "id": "l8-31",
+          "q": "We ____ our lunch to the garden and ____ under a big tree.",
+          "choices": [
+            "taked / sat",
+            "took / sitted",
+            "took / sat",
+            "take / sat"
+          ],
+          "answer": 2,
+          "use": "take → took, sit → sat"
+        },
+        {
+          "id": "l8-32",
+          "q": "\"Did you buy a new notebook?\" \"Yes, I ____ one yesterday.\"",
+          "choices": [
+            "bought",
+            "brought",
+            "did bought",
+            "buyed"
+          ],
+          "answer": 0,
+          "use": "buy vs bring"
+        }
+      ]
+    },
+    {
+      "id": "u9-future",
+      "title": "Unit 9 — Future: Will / Be Going To",
+      "description": "Will vs be going to (plans, evidence, offers, promises, quick decisions), form, won't and isn't going to, questions, short answers, will be, and hidden subjects.",
+      "items": [
+        {
+          "id": "f9-01",
+          "q": "Look at those dark clouds! It ____ rain soon.",
+          "choices": [
+            "is raining",
+            "was going to",
+            "rains",
+            "is going to"
+          ],
+          "answer": 3,
+          "use": "evidence clue"
+        },
+        {
+          "id": "f9-02",
+          "q": "The waves are getting bigger and the boat is full of water. Oh no, it ____!",
+          "choices": [
+            "sinks",
+            "is going to sink",
+            "is going to sinks",
+            "sank"
+          ],
+          "answer": 1,
+          "use": "evidence clue"
+        },
+        {
+          "id": "f9-03",
+          "q": "\"This box of emergency supplies is too heavy for me.\" \"Wait! I ____ carry it for you.\"",
+          "choices": [
+            "was",
+            "did",
+            "am going to",
+            "will"
+          ],
+          "answer": 3,
+          "use": "offer"
+        },
+        {
+          "id": "f9-04",
+          "q": "We ____ visit the volcano museum on Saturday. Dad bought the tickets last week.",
+          "choices": [
+            "are go to",
+            "are going to",
+            "going to",
+            "is going to"
+          ],
+          "answer": 1,
+          "use": "plan"
+        },
+        {
+          "id": "f9-05",
+          "q": "\"Which flashlight do you want, the red one or the yellow one?\" \"Hmm... I ____ the yellow one.\"",
+          "choices": [
+            "'m going take",
+            "took",
+            "taking",
+            "'ll take"
+          ],
+          "answer": 3,
+          "use": "quick decision"
+        },
+        {
+          "id": "f9-06",
+          "q": "I promise I ____ forget to charge the radio tonight.",
+          "choices": [
+            "won't",
+            "didn't",
+            "don't",
+            "not will"
+          ],
+          "answer": 0,
+          "use": "promise"
+        },
+        {
+          "id": "f9-07",
+          "q": "One of the scientists ____ study the volcano again next month.",
+          "choices": [
+            "are going to",
+            "going to",
+            "is going to",
+            "are go to"
+          ],
+          "answer": 2,
+          "use": "hidden subject"
+        },
+        {
+          "id": "f9-08",
+          "q": "Each of the families ____ get a bottle of water and a blanket at the shelter tonight.",
+          "choices": [
+            "are going to",
+            "is going to",
+            "going to",
+            "be going to"
+          ],
+          "answer": 1,
+          "use": "hidden subject"
+        },
+        {
+          "id": "f9-09",
+          "q": "Everyone in our class ____ bring a flashlight for the safety drill tomorrow.",
+          "choices": [
+            "is going to",
+            "is going",
+            "going to",
+            "are going to"
+          ],
+          "answer": 0,
+          "use": "hidden subject"
+        },
+        {
+          "id": "f9-10",
+          "q": "The storm ____ the coast by Friday night.",
+          "choices": [
+            "will reach",
+            "will reached",
+            "will reaches",
+            "will to reach"
+          ],
+          "answer": 0,
+          "use": "will + verb"
+        },
+        {
+          "id": "f9-11",
+          "q": "Don't worry. The new seawall ____ protect the town from big waves.",
+          "choices": [
+            "will to",
+            "will",
+            "is going",
+            "wills"
+          ],
+          "answer": 1,
+          "use": "will + verb"
+        },
+        {
+          "id": "f9-12",
+          "q": "Kevin ____ go to the beach this weekend. A hurricane is coming.",
+          "choices": [
+            "isn't going to",
+            "doesn't going to",
+            "won't to",
+            "aren't going to"
+          ],
+          "answer": 0,
+          "use": "negative"
+        },
+        {
+          "id": "f9-13",
+          "q": "Don't worry. The earthquake drill ____ take long.",
+          "choices": [
+            "won't",
+            "isn't",
+            "willn't",
+            "doesn't will"
+          ],
+          "answer": 0,
+          "use": "negative"
+        },
+        {
+          "id": "f9-14",
+          "q": "____ the hurricane hit our city tomorrow?",
+          "choices": [
+            "Does",
+            "Will",
+            "Is",
+            "Is going to"
+          ],
+          "answer": 1,
+          "use": "question"
+        },
+        {
+          "id": "f9-15",
+          "q": "____ your parents going to buy a first-aid kit?",
+          "choices": [
+            "Are",
+            "Is",
+            "Do",
+            "Will"
+          ],
+          "answer": 0,
+          "use": "question"
+        },
+        {
+          "id": "f9-16",
+          "q": "\"Is Mia going to join the safety club?\" \"Yes, ____.\"",
+          "choices": [
+            "she does",
+            "she is",
+            "she's",
+            "she going"
+          ],
+          "answer": 1,
+          "use": "short answer"
+        },
+        {
+          "id": "f9-17",
+          "q": "\"Will the shelter be open all night?\" \"No, ____.\"",
+          "choices": [
+            "it doesn't",
+            "it won't",
+            "it willn't",
+            "it not will"
+          ],
+          "answer": 1,
+          "use": "short answer"
+        },
+        {
+          "id": "f9-18",
+          "q": "After the storm, the sky ____ clear tomorrow.",
+          "choices": [
+            "will be",
+            "is being",
+            "will being",
+            "will is"
+          ],
+          "answer": 0,
+          "use": "will be"
+        },
+        {
+          "id": "f9-19",
+          "q": "Next year my sister ____ eleven years old.",
+          "choices": [
+            "will",
+            "will be",
+            "is going",
+            "is being"
+          ],
+          "answer": 1,
+          "use": "will be"
+        },
+        {
+          "id": "f9-20",
+          "q": "What ____ you going to put in your emergency kit?",
+          "choices": [
+            "do",
+            "will",
+            "is",
+            "are"
+          ],
+          "answer": 3,
+          "use": "wh- question"
+        },
+        {
+          "id": "f9-21",
+          "q": "When ____ the rescue team arrive? We need help soon!",
+          "choices": [
+            "is",
+            "will",
+            "are",
+            "was"
+          ],
+          "answer": 1,
+          "use": "wh- question"
+        },
+        {
+          "id": "f9-22",
+          "q": "Which sentence about the volcano is correct?",
+          "choices": [
+            "The volcano going to erupt soon.",
+            "The volcano is going to erupts soon.",
+            "The volcano is going to erupt soon.",
+            "The volcano will erupts soon."
+          ],
+          "answer": 2,
+          "use": "find the mistake"
+        },
+        {
+          "id": "f9-23",
+          "q": "Which promise is written correctly?",
+          "choices": [
+            "I will calling you after the storm.",
+            "I wills call you after the storm.",
+            "I will to call you after the storm.",
+            "I will call you after the storm."
+          ],
+          "answer": 3,
+          "use": "find the mistake"
+        },
+        {
+          "id": "f9-24",
+          "q": "Which sentence talks about a plan made BEFORE speaking?",
+          "choices": [
+            "\"The phone is ringing.\" \"I'll answer it!\"",
+            "We're going to move in July. We found a house.",
+            "\"I need a pencil.\" \"I'll lend you one.\"",
+            "\"I'm cold.\" \"I'll close the window.\""
+          ],
+          "answer": 1,
+          "use": "plan or quick decision?"
+        },
+        {
+          "id": "f9-25",
+          "q": "Which sentence is a quick decision made AT the moment of speaking?",
+          "choices": [
+            "We are going to visit Japan next summer.",
+            "Look at that smoke! The volcano is going to erupt.",
+            "It's dark in here. I'll turn on the light.",
+            "My aunt is going to have a baby in May."
+          ],
+          "answer": 2,
+          "use": "plan or quick decision?"
+        },
+        {
+          "id": "f9-26",
+          "q": "Make it negative: \"The tsunami will reach the island.\"",
+          "choices": [
+            "The tsunami won't reach the island.",
+            "The tsunami will reach not the island.",
+            "The tsunami won't reaches the island.",
+            "The tsunami doesn't will reach the island."
+          ],
+          "answer": 0,
+          "use": "rewrite"
+        },
+        {
+          "id": "f9-27",
+          "q": "Make it a question: \"They are going to stay at the shelter.\"",
+          "choices": [
+            "Are they going to stayed at the shelter?",
+            "They are going to stay at the shelter?",
+            "Do they going to stay at the shelter?",
+            "Are they going to stay at the shelter?"
+          ],
+          "answer": 3,
+          "use": "rewrite"
+        },
+        {
+          "id": "f9-28",
+          "q": "Anna ____ to the meeting tomorrow because she is sick.",
+          "choices": [
+            "isn't going to comes",
+            "doesn't going to come",
+            "isn't going to come",
+            "not going to come"
+          ],
+          "answer": 2,
+          "use": "negative"
+        },
+        {
+          "id": "f9-29",
+          "q": "There ____ a big storm tonight. The weather report says so.",
+          "choices": [
+            "is going to",
+            "is going to be",
+            "going to be",
+            "are going to be"
+          ],
+          "answer": 1,
+          "use": "there + future"
+        },
+        {
+          "id": "f9-30",
+          "q": "The scientists ____ the volcano last week, and they ____ it again next week.",
+          "choices": [
+            "will check / checked",
+            "checked / will checked",
+            "check / will checked",
+            "checked / will check"
+          ],
+          "answer": 3,
+          "use": "time clues"
+        }
+      ]
+    },
+    {
+      "id": "u10-modals",
+      "title": "Unit 10 — Modal Verbs",
+      "description": "Can / could, may / might, must / mustn't vs don't have to, should for advice, have to / has to, modal + base verb, questions and negatives, in emergency-safety sentences.",
+      "items": [
+        {
+          "id": "m10-01",
+          "q": "Birds ____ fly, but penguins ____.",
+          "choices": [
+            "can / don't can",
+            "cans / can't",
+            "can / can't",
+            "can / can't to"
+          ],
+          "answer": 2,
+          "use": "ability"
+        },
+        {
+          "id": "m10-02",
+          "q": "Which sentence about swimming is correct?",
+          "choices": [
+            "She can swim very fast.",
+            "She can to swim very fast.",
+            "She cans swim very fast.",
+            "She can swims very fast."
+          ],
+          "answer": 0,
+          "use": "modal + base verb"
+        },
+        {
+          "id": "m10-03",
+          "q": "When I was five, I ____ read, but now I can.",
+          "choices": [
+            "can't",
+            "shouldn't",
+            "mustn't",
+            "couldn't"
+          ],
+          "answer": 3,
+          "use": "past ability"
+        },
+        {
+          "id": "m10-04",
+          "q": "____ you help me carry this water, please?",
+          "choices": [
+            "Must",
+            "Could",
+            "Should",
+            "Are"
+          ],
+          "answer": 1,
+          "use": "polite request"
+        },
+        {
+          "id": "m10-05",
+          "q": "\"____ I leave the room, Ms. Lin?\" \"Yes, you may.\"",
+          "choices": [
+            "Should",
+            "May",
+            "Will",
+            "Must"
+          ],
+          "answer": 1,
+          "use": "permission"
+        },
+        {
+          "id": "m10-06",
+          "q": "Take an umbrella. It ____ rain later. The sky looks a little gray.",
+          "choices": [
+            "might",
+            "must",
+            "mustn't",
+            "can't"
+          ],
+          "answer": 0,
+          "use": "possibility"
+        },
+        {
+          "id": "m10-07",
+          "q": "This is the law: everyone ____ leave the beach when the tsunami siren sounds.",
+          "choices": [
+            "must",
+            "might",
+            "can",
+            "may"
+          ],
+          "answer": 0,
+          "use": "rule"
+        },
+        {
+          "id": "m10-08",
+          "q": "You ____ use the elevator during an earthquake. It is against the safety rules.",
+          "choices": [
+            "must",
+            "mustn't",
+            "may",
+            "don't have to"
+          ],
+          "answer": 1,
+          "use": "rule"
+        },
+        {
+          "id": "m10-09",
+          "q": "Tomorrow is a holiday, so we ____ wake up early.",
+          "choices": [
+            "has to",
+            "don't have to",
+            "mustn't",
+            "must"
+          ],
+          "answer": 1,
+          "use": "not needed"
+        },
+        {
+          "id": "m10-10",
+          "q": "You look tired. You ____ go to bed early tonight.",
+          "choices": [
+            "should",
+            "shouldn't",
+            "mustn't",
+            "can't"
+          ],
+          "answer": 0,
+          "use": "advice"
+        },
+        {
+          "id": "m10-11",
+          "q": "During a hurricane, you ____ stand near the windows. The glass might break.",
+          "choices": [
+            "shouldn't",
+            "could",
+            "should",
+            "don't have to"
+          ],
+          "answer": 0,
+          "use": "advice"
+        },
+        {
+          "id": "m10-12",
+          "q": "My brother ____ check the flashlight batteries every month. It's his job at home.",
+          "choices": [
+            "have",
+            "have to",
+            "has",
+            "has to"
+          ],
+          "answer": 3,
+          "use": "have to / has to"
+        },
+        {
+          "id": "m10-13",
+          "q": "____ we have to bring our own water to the shelter?",
+          "choices": [
+            "Does",
+            "Do",
+            "Must",
+            "Are"
+          ],
+          "answer": 1,
+          "use": "question"
+        },
+        {
+          "id": "m10-14",
+          "q": "Does she ____ wear a helmet on the field trip?",
+          "choices": [
+            "must",
+            "has to",
+            "have to",
+            "having to"
+          ],
+          "answer": 2,
+          "use": "question"
+        },
+        {
+          "id": "m10-15",
+          "q": "Which sentence about leaving is correct?",
+          "choices": [
+            "He must to leave now.",
+            "He must leave now.",
+            "He must leaving now.",
+            "He musts leave now."
+          ],
+          "answer": 1,
+          "use": "modal + base verb"
+        },
+        {
+          "id": "m10-16",
+          "q": "\"____ your little sister swim yet?\" \"No, she can't.\"",
+          "choices": [
+            "Do",
+            "Can",
+            "Is",
+            "Does"
+          ],
+          "answer": 1,
+          "use": "question"
+        },
+        {
+          "id": "m10-17",
+          "q": "\"Should we call 119 now?\" \"Yes, ____.\"",
+          "choices": [
+            "we should",
+            "we do",
+            "we are",
+            "we should to"
+          ],
+          "answer": 0,
+          "use": "short answer"
+        },
+        {
+          "id": "m10-18",
+          "q": "The road was blocked, so the bus ____ get to the village yesterday.",
+          "choices": [
+            "won't",
+            "can't",
+            "couldn't",
+            "mustn't"
+          ],
+          "answer": 2,
+          "use": "past ability"
+        },
+        {
+          "id": "m10-19",
+          "q": "My grandpa ____ run very fast when he was young.",
+          "choices": [
+            "can",
+            "must",
+            "should",
+            "could"
+          ],
+          "answer": 3,
+          "use": "past ability"
+        },
+        {
+          "id": "m10-20",
+          "q": "The volcano ____ erupt this year, but the scientists aren't sure.",
+          "choices": [
+            "may",
+            "mustn't",
+            "has to",
+            "must"
+          ],
+          "answer": 0,
+          "use": "possibility"
+        },
+        {
+          "id": "m10-21",
+          "q": "It's only a good idea, not a rule: you ____ pack some snacks in your emergency bag.",
+          "choices": [
+            "can't",
+            "mustn't",
+            "must",
+            "should"
+          ],
+          "answer": 3,
+          "use": "advice or rule?"
+        },
+        {
+          "id": "m10-22",
+          "q": "The sign says, \"NO SWIMMING. BIG WAVES.\" You ____ swim here.",
+          "choices": [
+            "must",
+            "don't have to",
+            "might",
+            "mustn't"
+          ],
+          "answer": 3,
+          "use": "advice or rule?"
+        },
+        {
+          "id": "m10-23",
+          "q": "The school rule says students ____ wear name tags on field trips.",
+          "choices": [
+            "have to",
+            "has to",
+            "should to",
+            "don't have to"
+          ],
+          "answer": 0,
+          "use": "rule"
+        },
+        {
+          "id": "m10-24",
+          "q": "You ____ bring a pencil. The teacher will give you one.",
+          "choices": [
+            "must",
+            "doesn't have to",
+            "mustn't",
+            "don't have to"
+          ],
+          "answer": 3,
+          "use": "not needed"
+        },
+        {
+          "id": "m10-25",
+          "q": "Which sentence gives ADVICE, not a rule?",
+          "choices": [
+            "Drivers have to stop at red lights.",
+            "Students must not run in the halls.",
+            "You must wear a seat belt. It's the law.",
+            "You should drink more water."
+          ],
+          "answer": 3,
+          "use": "advice or rule?"
+        },
+        {
+          "id": "m10-26",
+          "q": "Make it negative: \"You should open the door.\"",
+          "choices": [
+            "You don't should open the door.",
+            "You shouldn't open the door.",
+            "You should don't open the door.",
+            "You shouldn't opened the door."
+          ],
+          "answer": 1,
+          "use": "rewrite"
+        },
+        {
+          "id": "m10-27",
+          "q": "Make it a question: \"She can speak Japanese.\"",
+          "choices": [
+            "Does she can speak Japanese?",
+            "Can she speaks Japanese?",
+            "Can she speak Japanese?",
+            "Do she can speak Japanese?"
+          ],
+          "answer": 2,
+          "use": "rewrite"
+        },
+        {
+          "id": "m10-28",
+          "q": "Each of the students ____ bring a form signed by a parent.",
+          "choices": [
+            "must to",
+            "has to",
+            "have to",
+            "have"
+          ],
+          "answer": 1,
+          "use": "hidden subject"
+        },
+        {
+          "id": "m10-29",
+          "q": "Everyone ____ leave the building quickly when the fire alarm rings.",
+          "choices": [
+            "having to",
+            "has to",
+            "have to",
+            "to have"
+          ],
+          "answer": 1,
+          "use": "hidden subject"
+        },
+        {
+          "id": "m10-30",
+          "q": "\"Could I borrow your radio, please?\" \"Sure, you ____.\"",
+          "choices": [
+            "can",
+            "must",
+            "could",
+            "couldn't"
+          ],
+          "answer": 0,
+          "use": "short answer"
+        },
+        {
+          "id": "m10-31",
+          "q": "Kai ____ come to the party. He isn't feeling well, so we aren't sure.",
+          "choices": [
+            "must not",
+            "might not",
+            "can't to",
+            "doesn't have to"
+          ],
+          "answer": 1,
+          "use": "possibility"
+        }
+      ]
+    },
+    {
+      "id": "future-modal-mix",
+      "title": "Time Clue Mix — Past, Present, Future, Modals",
+      "description": "Pick the tense from the time clue (yesterday, right now, every day, next week), plus error spotting and rewriting as negatives and questions across Units 7-10.",
+      "items": [
+        {
+          "id": "x-01",
+          "q": "Yesterday the wind ____ so hard that a tree fell.",
+          "choices": [
+            "blew",
+            "blows",
+            "is blowing",
+            "will blow"
+          ],
+          "answer": 0,
+          "use": "time clue"
+        },
+        {
+          "id": "x-02",
+          "q": "Right now the rescue workers ____ people out of the flooded houses.",
+          "choices": [
+            "help",
+            "will helped",
+            "helped",
+            "are helping"
+          ],
+          "answer": 3,
+          "use": "time clue"
+        },
+        {
+          "id": "x-03",
+          "q": "Next week our class ____ a fire drill.",
+          "choices": [
+            "has had",
+            "is going to have",
+            "had",
+            "having"
+          ],
+          "answer": 1,
+          "use": "time clue"
+        },
+        {
+          "id": "x-04",
+          "q": "My dad ____ the news on TV every day, and he is watching it right now.",
+          "choices": [
+            "is going to watch",
+            "watches",
+            "watched",
+            "will watches"
+          ],
+          "answer": 1,
+          "use": "time clue"
+        },
+        {
+          "id": "x-05",
+          "q": "Two days ago the volcano ____ ash into the sky.",
+          "choices": [
+            "sends",
+            "sent",
+            "is sending",
+            "will send"
+          ],
+          "answer": 1,
+          "use": "time clue"
+        },
+        {
+          "id": "x-06",
+          "q": "Tomorrow the students ____ how to build a model volcano.",
+          "choices": [
+            "will learn",
+            "will learns",
+            "learns",
+            "learned"
+          ],
+          "answer": 0,
+          "use": "time clue"
+        },
+        {
+          "id": "x-07",
+          "q": "Last night we ____ use the lights because the power was out.",
+          "choices": [
+            "can't",
+            "won't",
+            "couldn't",
+            "don't have to"
+          ],
+          "answer": 2,
+          "use": "time clue + modal"
+        },
+        {
+          "id": "x-08",
+          "q": "When I was little, I ____ ride a bike. Now I ride to school every day.",
+          "choices": [
+            "can't",
+            "won't",
+            "mustn't",
+            "couldn't"
+          ],
+          "answer": 3,
+          "use": "time clue + modal"
+        },
+        {
+          "id": "x-09",
+          "q": "Look! The firefighters ____ water on the burning house.",
+          "choices": [
+            "are spraying",
+            "sprayed",
+            "spray",
+            "will spray"
+          ],
+          "answer": 0,
+          "use": "time clue"
+        },
+        {
+          "id": "x-10",
+          "q": "Did you ____ the earthquake last night?",
+          "choices": [
+            "feel",
+            "feels",
+            "felt",
+            "feeling"
+          ],
+          "answer": 0,
+          "use": "did + verb"
+        },
+        {
+          "id": "x-11",
+          "q": "We ____ go to school yesterday because of the typhoon.",
+          "choices": [
+            "don't have to",
+            "doesn't have to",
+            "won't have to",
+            "didn't have to"
+          ],
+          "answer": 3,
+          "use": "time clue + modal"
+        },
+        {
+          "id": "x-12",
+          "q": "Which sentence matches its time clue?",
+          "choices": [
+            "Last week we go to the museum.",
+            "Next week we will visit the museum.",
+            "Yesterday we will go to the museum.",
+            "Tomorrow we went to the museum."
+          ],
+          "answer": 1,
+          "use": "time clue"
+        },
+        {
+          "id": "x-13",
+          "q": "Which sentence is correct?",
+          "choices": [
+            "She didn't went to the beach.",
+            "She not went to the beach.",
+            "She didn't go to the beach.",
+            "She doesn't went to the beach."
+          ],
+          "answer": 2,
+          "use": "find the mistake"
+        },
+        {
+          "id": "x-14",
+          "q": "Make it a question: \"The hurricane destroyed many houses.\"",
+          "choices": [
+            "Did the hurricane destroyed many houses?",
+            "Does the hurricane destroyed many houses?",
+            "Did the hurricane destroy many houses?",
+            "Was the hurricane destroy many houses?"
+          ],
+          "answer": 2,
+          "use": "rewrite"
+        },
+        {
+          "id": "x-15",
+          "q": "Make it negative: \"Tom is going to build a sandcastle.\"",
+          "choices": [
+            "Tom isn't going to built a sandcastle.",
+            "Tom not is going to build a sandcastle.",
+            "Tom doesn't going to build a sandcastle.",
+            "Tom isn't going to build a sandcastle."
+          ],
+          "answer": 3,
+          "use": "rewrite"
+        },
+        {
+          "id": "x-16",
+          "q": "Make it negative: \"The people had to leave their homes.\"",
+          "choices": [
+            "The people didn't have to leave their homes.",
+            "The people didn't had to leave their homes.",
+            "The people don't have to leave their homes.",
+            "The people hadn't to leave their homes."
+          ],
+          "answer": 0,
+          "use": "rewrite"
+        },
+        {
+          "id": "x-17",
+          "q": "Every summer my family ____ to the beach, but next summer we ____ to the mountains.",
+          "choices": [
+            "go / will goes",
+            "goes / went",
+            "went / are going to go",
+            "goes / are going to go"
+          ],
+          "answer": 3,
+          "use": "two time clues"
+        },
+        {
+          "id": "x-18",
+          "q": "Last year Leo ____ swim, but now he ____ swim across the pool.",
+          "choices": [
+            "couldn't / can",
+            "can't / could",
+            "can / can't",
+            "couldn't / could"
+          ],
+          "answer": 0,
+          "use": "two time clues"
+        },
+        {
+          "id": "x-19",
+          "q": "I ____ my homework an hour ago, so now I ____ play outside.",
+          "choices": [
+            "finish / could",
+            "finished / can",
+            "will finish / can",
+            "finished / can to"
+          ],
+          "answer": 1,
+          "use": "two time clues"
+        },
+        {
+          "id": "x-20",
+          "q": "\"____ it rain tomorrow?\" \"The weather report says it ____.\"",
+          "choices": [
+            "Will / will",
+            "Will / does",
+            "Does / will",
+            "Did / will"
+          ],
+          "answer": 0,
+          "use": "question + short answer"
+        },
+        {
+          "id": "x-21",
+          "q": "Right now Grandma ____ soup, and tonight we ____ it together.",
+          "choices": [
+            "is making / are going to ate",
+            "made / are eating",
+            "makes / ate",
+            "is making / are going to eat"
+          ],
+          "answer": 3,
+          "use": "two time clues"
+        },
+        {
+          "id": "x-22",
+          "q": "Find the mistake: \"The scientists will studied the volcano next month.\"",
+          "choices": [
+            "the volcano → a volcano",
+            "next → this",
+            "scientists → scientist",
+            "will studied → will study"
+          ],
+          "answer": 3,
+          "use": "find the mistake"
+        }
+      ]
+    },
+    {
+      "id": "challenge-q2",
+      "title": "Challenge — Find the Mistake and Rewrite",
+      "description": "High-standard error spotting, wh- questions about a part of the sentence, changing tense, and choosing the sentence with the same meaning.",
+      "items": [
+        {
+          "id": "ch2-01",
+          "q": "Find the mistake: \"One of the volcanoes are going to erupt soon.\"",
+          "choices": [
+            "soon → yesterday",
+            "are → is",
+            "volcanoes → volcano",
+            "erupt → erupts"
+          ],
+          "answer": 1,
+          "use": "hidden subject"
+        },
+        {
+          "id": "ch2-02",
+          "q": "Find the mistake: \"My sister can speaks three languages.\"",
+          "choices": [
+            "can → cans",
+            "three → third",
+            "speaks → speak",
+            "languages → language"
+          ],
+          "answer": 2,
+          "use": "modal + base verb"
+        },
+        {
+          "id": "ch2-03",
+          "q": "Find the mistake: \"You must to wear a life jacket on the boat.\"",
+          "choices": [
+            "wear → wearing",
+            "a → the",
+            "must to → must",
+            "boat → boats"
+          ],
+          "answer": 2,
+          "use": "modal + base verb"
+        },
+        {
+          "id": "ch2-04",
+          "q": "Find the mistake: \"Did the storm knocked down the old tree last night?\"",
+          "choices": [
+            "down → over",
+            "last night → next night",
+            "knocked → knock",
+            "Did → Does"
+          ],
+          "answer": 2,
+          "use": "did + verb"
+        },
+        {
+          "id": "ch2-05",
+          "q": "Find the mistake: \"Each of the families have to leave before the hurricane arrives.\"",
+          "choices": [
+            "leave → left",
+            "arrives → will arrive",
+            "families → family",
+            "have → has"
+          ],
+          "answer": 3,
+          "use": "hidden subject"
+        },
+        {
+          "id": "ch2-06",
+          "q": "Find the mistake: \"We didn't could see the mountain because of the smoke.\"",
+          "choices": [
+            "see → saw",
+            "smoke → smokes",
+            "didn't could → couldn't",
+            "because of → because"
+          ],
+          "answer": 2,
+          "use": "past ability"
+        },
+        {
+          "id": "ch2-07",
+          "q": "Find the mistake: \"Tomorrow the weather is going to being sunny.\"",
+          "choices": [
+            "is → are",
+            "Tomorrow → Yesterday",
+            "sunny → sun",
+            "being → be"
+          ],
+          "answer": 3,
+          "use": "going to + verb"
+        },
+        {
+          "id": "ch2-08",
+          "q": "Find the mistake: \"Yesterday the volcano erupts and covered the town in ash.\"",
+          "choices": [
+            "erupts → erupted",
+            "covered → covers",
+            "town → towns",
+            "ash → ashes"
+          ],
+          "answer": 0,
+          "use": "time clue"
+        },
+        {
+          "id": "ch2-09",
+          "q": "Find the mistake: \"You don't have to touch the power lines after the storm. They are very dangerous.\"",
+          "choices": [
+            "after → before",
+            "touch → touching",
+            "don't have to → mustn't",
+            "are → is"
+          ],
+          "answer": 2,
+          "use": "meaning"
+        },
+        {
+          "id": "ch2-10",
+          "q": "Find the mistake: \"Everyone in my family are going to help clean the beach on Saturday.\"",
+          "choices": [
+            "on → in",
+            "are → is",
+            "clean → cleaning",
+            "help → helps"
+          ],
+          "answer": 1,
+          "use": "hidden subject"
+        },
+        {
+          "id": "ch2-11",
+          "q": "Ask about the part in [brackets]: \"The rescue team will arrive [at noon].\"",
+          "choices": [
+            "When does the rescue team will arrive?",
+            "When will the rescue team arrive?",
+            "When the rescue team will arrive?",
+            "When will the rescue team arrives?"
+          ],
+          "answer": 1,
+          "use": "wh- question"
+        },
+        {
+          "id": "ch2-12",
+          "q": "Ask about the part in [brackets]: \"[The tsunami] destroyed the bridge.\"",
+          "choices": [
+            "What did destroyed the bridge?",
+            "What destroyed the bridge?",
+            "What did the tsunami destroy?",
+            "What does destroyed the bridge?"
+          ],
+          "answer": 1,
+          "use": "subject question"
+        },
+        {
+          "id": "ch2-13",
+          "q": "Ask about the part in [brackets]: \"Sam has to wear a helmet [because rocks might fall].\"",
+          "choices": [
+            "Why do Sam have to wear a helmet?",
+            "Why Sam has to wear a helmet?",
+            "Why does Sam have to wear a helmet?",
+            "Why does Sam has to wear a helmet?"
+          ],
+          "answer": 2,
+          "use": "wh- question"
+        },
+        {
+          "id": "ch2-14",
+          "q": "Change to the past: \"I can't find my flashlight.\"",
+          "choices": [
+            "I didn't can find my flashlight.",
+            "I can't found my flashlight.",
+            "I couldn't found my flashlight.",
+            "I couldn't find my flashlight."
+          ],
+          "answer": 3,
+          "use": "rewrite"
+        },
+        {
+          "id": "ch2-15",
+          "q": "Change to the future with be going to: \"Lily cleans her room.\"",
+          "choices": [
+            "Lily are going to clean her room.",
+            "Lily is going to cleans her room.",
+            "Lily going to clean her room.",
+            "Lily is going to clean her room."
+          ],
+          "answer": 3,
+          "use": "rewrite"
+        },
+        {
+          "id": "ch2-16",
+          "q": "Change to the past: \"We have to stay inside.\"",
+          "choices": [
+            "We had to stay inside.",
+            "We haved to stay inside.",
+            "We did have to stayed inside.",
+            "We have to stayed inside."
+          ],
+          "answer": 0,
+          "use": "rewrite"
+        },
+        {
+          "id": "ch2-17",
+          "q": "Which sentence has NO mistake?",
+          "choices": [
+            "Each of the boys have to bring a flashlight.",
+            "Did you saw the lightning last night?",
+            "The scientists might studies the lava.",
+            "Nobody is going to swim in the rough sea."
+          ],
+          "answer": 3,
+          "use": "find the mistake"
+        },
+        {
+          "id": "ch2-18",
+          "q": "Which sentence is written correctly?",
+          "choices": [
+            "Are you going to went to the shelter?",
+            "We couldn't sleep because the wind was loud.",
+            "She doesn't has to bring lunch tomorrow.",
+            "The hurricane will hits the island tonight."
+          ],
+          "answer": 1,
+          "use": "find the mistake"
+        },
+        {
+          "id": "ch2-19",
+          "q": "Last night my dog ____ sleep because of the thunder, but I think he ____ sleep well tonight.",
+          "choices": [
+            "couldn't / did",
+            "can't / will",
+            "won't / could",
+            "couldn't / will"
+          ],
+          "answer": 3,
+          "use": "two time clues"
+        },
+        {
+          "id": "ch2-20",
+          "q": "Which sentence means the same as \"It isn't necessary to bring an umbrella\"?",
+          "choices": [
+            "You mustn't bring an umbrella.",
+            "You can't bring an umbrella.",
+            "You don't have to bring an umbrella.",
+            "You shouldn't bring an umbrella."
+          ],
+          "answer": 2,
+          "use": "meaning"
+        },
+        {
+          "id": "ch2-21",
+          "q": "Which sentence means the same as \"It is against the rules to swim here\"?",
+          "choices": [
+            "You mustn't swim here.",
+            "You don't need to swim here.",
+            "You might not swim here.",
+            "You don't have to swim here."
+          ],
+          "answer": 0,
+          "use": "meaning"
+        }
+      ]
+    }
+  ]
+}

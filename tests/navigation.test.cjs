@@ -875,3 +875,88 @@ test('midterm reading: the correct choice is not usually the longest (no length 
   }
   assert.ok(longest / total <= 0.35, `${longest}/${total} correct answers are the longest choice`);
 });
+
+// ---------- Grade 5 Fall Quiz 2 (Module 3) ----------
+const quiz2 = Object.fromEntries(['vocabulary', 'spelling', 'grammar', 'reading', 'listening', 'game'].map(k => [k, JSON.parse(fs.readFileSync(`data/exams/2026-12-quiz2/${k}.json`))]));
+
+function quiz2Harness(day = '2026-12-07') {
+  const h = harness();
+  h.context.quiz2 = quiz2;
+  h.run(`currentExam = { id: '2026-12-quiz2', title: 'Grade 5 2026 Fall Quiz 2', subtitle: 'Module 3', grade: 5, available: true, game: true }; Object.assign(data, quiz2); todayString = () => '${day}';`);
+  return h;
+}
+
+test('Quiz 2 is the current test and uses its own 4 missions and 10 badges', () => {
+  const index = JSON.parse(fs.readFileSync('data/exams.json'));
+  assert.equal(index.currentExamId, '2026-12-quiz2');
+  assert.equal(index.defaultExamId, '2026-04-midterm');
+  const h = quiz2Harness();
+  h.run('renderHome()');
+  const html = h.element('app').innerHTML;
+  assert.equal((html.match(/class="badge locked"/g) || []).length, 10);
+  assert.equal((html.match(/data-mission-topic=/g) || []).length, 4);
+  for (const b of quiz2.game.badges) assert.ok(fs.existsSync(b.image), b.id + ' image');
+});
+
+test('Quiz 2 badge and mission keys point at real activities', () => {
+  const ids = new Set(quiz2.spelling.lists.flatMap(l => [l.id, `${l.id}:type`]).map(id => `spell:${id}`));
+  for (const s of quiz2.grammar.practiceSets) ids.add(`grammar:${s.id}`);
+  for (const b of quiz2.game.badges) for (const k of [...(b.rule.keys || []), ...(b.rule.groups || []).flat()])
+    if (!k.endsWith(':') && !k.startsWith('vocab')) assert.ok(ids.has(k), `${b.id}: ${k}`);
+});
+
+test('Quiz 2 covers every Module 3 word on the teacher list', () => {
+  const vocab = ['alarming','confer','consequence','evacuation','reservoir','victim','widespread','seismograph','destruction','literally','magnitude','maintenance','modified','parallel','prior','radiate','thrust','trigger','lateral','anchored','category','eventually','foundation','mobile','region','surge','track'];
+  const spell = ['alert','appear','burnt','earth','further','nerve','pier','reverse','thirsty','twirl','volunteer','worship','hairstyle','headache','motorcycle','outspoken','part-time','teammate','throughout','up-to-date','uproar','warehouse','well-known','wheelchair','arrive','bargain','common','lawyer','object','pattern','perhaps','scissors','sorrow','subject','suppose','tunnel'];
+  assert.deepEqual(quiz2.vocabulary.words.map(w => w.word).sort(), [...vocab].sort());
+  const dictated = quiz2.spelling.lists.filter(l => !l.sortGame && !l.quiz).flatMap(l => l.words.map(w => w.word));
+  assert.deepEqual(dictated.sort(), [...spell].sort());
+});
+
+test('Quiz 2 authored data is valid', () => {
+  const mcq = (q, where) => {
+    assert.ok(Array.isArray(q.choices) && q.choices.length >= 2, where);
+    assert.ok(Number.isInteger(q.answer) && q.answer >= 0 && q.answer < q.choices.length, where);
+    assert.equal(new Set(q.choices).size, q.choices.length, where + ' duplicate choice');
+  };
+  for (const w of quiz2.vocabulary.words) for (const s of [w.example, ...(w.examples || [])])
+    assert.match(s, new RegExp(`\\b${w.word}\\w*`, 'i'), `${w.word}: ${s}`);
+  for (const set of quiz2.vocabulary.practiceSets || []) {
+    assert.equal(new Set(set.items.map(i => i.q)).size, set.items.length, set.id + ' unique q');
+    set.items.forEach((q, i) => mcq(q, `${set.id}#${i}`));
+  }
+  for (const l of quiz2.spelling.lists) {
+    if (l.quiz) { assert.equal(new Set(l.items.map(i => i.q)).size, l.items.length, l.id); l.items.forEach((q, i) => mcq(q, `${l.id}#${i}`)); }
+    else if (!l.sortGame) for (const w of l.words) assert.ok(w.sentence.toLowerCase().includes(w.word.toLowerCase()), `${l.id}: ${w.word}`);
+  }
+  [...quiz2.grammar.items, ...quiz2.grammar.practiceSets.flatMap(s => s.items)].forEach(q => mcq(q, q.id || q.q));
+  for (const p of quiz2.reading.passages) for (const q of p.questions) {
+    assert.ok(quiz2.reading.skills[q.skill], `${p.id}: ${q.skill}`);
+    if (q.type === 'short') assert.ok(q.sampleAnswer, `${p.id} short answer`);
+    else if (q.choices) mcq(q, `${p.id}: ${q.q}`);
+  }
+  for (const d of quiz2.listening.dialogues) d.questions.forEach((q, i) => mcq(q, `${d.id || d.title}#${i}`));
+});
+
+test('Quiz 2 multiple choice has no length giveaway', () => {
+  const qs = [
+    ...quiz2.reading.passages.flatMap(p => p.questions),
+    ...quiz2.listening.dialogues.flatMap(d => d.questions),
+    ...(quiz2.vocabulary.practiceSets || []).flatMap(s => s.items),
+    ...quiz2.grammar.practiceSets.flatMap(s => s.items),
+  ].filter(q => q.choices && q.choices.length >= 3);
+  let longest = 0;
+  for (const q of qs) {
+    const L = q.choices.map(c => String(c).length), max = Math.max(...L);
+    if (L[q.answer] === max && L.filter(l => l === max).length === 1) longest++;
+  }
+  assert.ok(longest / qs.length <= 0.35, `${longest}/${qs.length} correct answers are the longest choice`);
+});
+
+test('every Quiz 2 topic menu renders', () => {
+  const h = quiz2Harness();
+  for (const fn of ['vocabularyTopic', 'spellingTopic', 'grammarTopic', 'readingTopic', 'listeningTopic']) {
+    h.run(`${fn}()`);
+    assert.ok(h.element('app').innerHTML.length > 200, fn);
+  }
+});

@@ -1,6 +1,6 @@
 {
   "_comment": "currentExamId = the test to feature and open first. defaultExamId is legacy: it only maps pre-namespace progress keys to the April midterm. An exam with \"game\": true loads data/exams/<id>/game.json for its own missions and badges.",
-  "currentExamId": "2026-11-midterm",
+  "currentExamId": "2026-12-quiz2",
   "defaultExamId": "2026-04-midterm",
   "exams": [
     {
@@ -55,7 +55,19 @@
       "date": "2026-11-05",
       "module": 2,
       "weeks": "1-3",
-      "status": "Practice ready (generated; waiting on Module 2 homework)",
+      "status": "Full practice ready (Module 2 homework and review packet)",
+      "available": true,
+      "game": true
+    },
+    {
+      "id": "2026-12-quiz2",
+      "title": "Grade 5 2026 Fall Quiz 2",
+      "subtitle": "HMH Into Reading · Module 3 · Weeks 1-3",
+      "grade": 5,
+      "date": "2026-12-11",
+      "module": 3,
+      "weeks": "1-3",
+      "status": "Practice ready (generated; waiting on Module 3 homework)",
       "available": true,
       "game": true
     }

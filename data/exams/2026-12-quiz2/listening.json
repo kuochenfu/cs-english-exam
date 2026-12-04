@@ -1,0 +1,846 @@
+{
+  "title": "Listening Comprehension",
+  "intro": "Listen to a dialogue, then answer multiple choice questions. Keep track of days, times, numbers, and places, and listen for reasons, feelings, what a phrase means, and what the speakers will do next. These are generated review dialogues on Module 3 topics (volcanoes, earthquakes and tsunamis, hurricanes and floods), because the quiz dialogue is only played in class.",
+  "dialogues": [
+    {
+      "id": "the_emergency_kit",
+      "title": "The Emergency Kit",
+      "lines": [
+        {
+          "speaker": "Dad",
+          "text": "Maya, the news says the hurricane is going to reach our region by Saturday night. We must pack the emergency kit today."
+        },
+        {
+          "speaker": "Maya",
+          "text": "Today? But I promised Jenny I would go to her birthday party at two o'clock."
+        },
+        {
+          "speaker": "Dad",
+          "text": "I know, but this is more important. If the storm causes widespread power outages, we might not have electricity for days."
+        },
+        {
+          "speaker": "Maya",
+          "text": "Okay. What do we need? I already put my flashlight and my comic books in the box."
+        },
+        {
+          "speaker": "Dad",
+          "text": "Comic books are fine, but first we need water. The guide says one gallon for each person, each day, for at least three days."
+        },
+        {
+          "speaker": "Maya",
+          "text": "There are four of us, so that is twelve gallons. We only have five bottles in the garage."
+        },
+        {
+          "speaker": "Dad",
+          "text": "Then I will drive to the store after lunch. You should check the batteries in the flashlight and the radio."
+        },
+        {
+          "speaker": "Maya",
+          "text": "I just tested them. The radio works, but the flashlight is dead. I used it on our camping trip last month and never changed the batteries."
+        },
+        {
+          "speaker": "Dad",
+          "text": "That is a good catch. Add batteries to the shopping list. What about Biscuit's food?"
+        },
+        {
+          "speaker": "Maya",
+          "text": "Oh no, I forgot about Biscuit! A dog cannot go three days without food. I will pack his bowl and two bags of food."
+        },
+        {
+          "speaker": "Dad",
+          "text": "Good thinking. And if the town orders an evacuation, we will drive to Aunt Rosa's house in the hills."
+        },
+        {
+          "speaker": "Maya",
+          "text": "Then I should text Jenny now. I will tell her I can't come, and I will bring her present to school on Monday."
+        },
+        {
+          "speaker": "Dad",
+          "text": "That is very mature of you. Let's finish the kit before lunch, and then we can both relax a little."
+        }
+      ],
+      "questions": [
+        {
+          "q": "When does Dad say the hurricane will reach their region?",
+          "choices": [
+            "By Friday morning",
+            "By Saturday night",
+            "By Sunday afternoon",
+            "By Monday morning"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why does Maya not want to pack the kit today at first?",
+          "choices": [
+            "She wants to read her comic books.",
+            "She thinks the storm will miss them.",
+            "She has to walk Biscuit at two.",
+            "She promised to go to Jenny's party."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "How many gallons of water does the family need?",
+          "choices": [
+            "Twelve",
+            "Five",
+            "Four",
+            "Fifteen"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What problem does Maya find when she checks the supplies?",
+          "choices": [
+            "The radio does not work at all anymore.",
+            "Two of the water bottles are leaking.",
+            "The flashlight batteries are dead.",
+            "Biscuit's big bag of food is empty."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Dad mean when he says, \"That is a good catch\"?",
+          "choices": [
+            "Maya caught something that fell.",
+            "Maya played well in a ball game.",
+            "Maya noticed a problem in time.",
+            "Maya found Biscuit hiding."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where will the family go if the town orders an evacuation?",
+          "choices": [
+            "Aunt Rosa's house",
+            "Jenny's house",
+            "The school gym",
+            "A hotel at the beach"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why does Dad call Maya \"very mature\"?",
+          "choices": [
+            "She remembers to buy Jenny a birthday present.",
+            "She offers to go to the store by herself to shop.",
+            "She packs every one of her comic books in the box.",
+            "She puts her family's safety before the party."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "What will Dad most likely do after lunch?",
+          "choices": [
+            "Drive to Aunt Rosa's house",
+            "Buy water and batteries",
+            "Take Maya to the party",
+            "Test the radio again"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "the_volcano_that_would_not_erupt",
+      "title": "The Volcano That Would Not Erupt",
+      "lines": [
+        {
+          "speaker": "Sam",
+          "text": "Priya, the science fair is on Thursday, and our volcano still won't erupt. I tried it three times yesterday, and nothing happened."
+        },
+        {
+          "speaker": "Priya",
+          "text": "What did you put inside it?"
+        },
+        {
+          "speaker": "Sam",
+          "text": "Baking soda and vinegar, just like the instructions said. But the foam just sat at the bottom."
+        },
+        {
+          "speaker": "Priya",
+          "text": "I think the problem is the opening at the top. You made it so narrow that the foam can't get out."
+        },
+        {
+          "speaker": "Sam",
+          "text": "I made it narrow because a real volcano has a small vent. I wanted it to look accurate."
+        },
+        {
+          "speaker": "Priya",
+          "text": "Accurate is good, but if it doesn't erupt, the judges won't be impressed. We should make the vent wider."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Fine, but then the clay walls might crack. The foundation is only cardboard, and it is already bending."
+        },
+        {
+          "speaker": "Priya",
+          "text": "Then let's build a new base from wood. My grandpa has some old boards in his garage. I will ask him tonight."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Okay. And what about our poster? Mister Kim said we must explain what triggers a real eruption."
+        },
+        {
+          "speaker": "Priya",
+          "text": "I wrote that part last night. Pressure from gas and magma builds up under the ground until the rock can't hold it anymore."
+        },
+        {
+          "speaker": "Sam",
+          "text": "That sounds great. I will add a diagram of the magma chamber. Then people will understand the consequence of all that pressure."
+        },
+        {
+          "speaker": "Priya",
+          "text": "Perfect. Let's meet in the library at lunch tomorrow and test the new vent before we paint it."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Deal. If it works this time, I might even add red food coloring so the lava looks more alarming."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the main problem with the science fair model?",
+          "choices": [
+            "It is too heavy to carry.",
+            "It will not erupt, even after three tries.",
+            "It is painted the wrong color.",
+            "It erupts much too early."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why did Sam make the opening at the top so narrow?",
+          "choices": [
+            "He ran out of clay before he could finish it.",
+            "Mister Kim told him to make the opening small.",
+            "He wanted the foam to stay inside the model.",
+            "He wanted it to look like a real volcano."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "Why is Sam worried about making the vent wider?",
+          "choices": [
+            "The clay walls might crack and fall apart.",
+            "The judges might not like it.",
+            "The foam might spill on the poster.",
+            "Priya's grandpa might be upset."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What will Priya do tonight?",
+          "choices": [
+            "Paint the whole volcano bright red",
+            "Buy more baking soda and vinegar",
+            "Ask her grandpa for some old wooden boards",
+            "Draw the magma chamber for the poster"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "According to Priya, what triggers a real eruption?",
+          "choices": [
+            "Rain soaks deep into the rock for many days.",
+            "The ground under the mountain gets too cold.",
+            "Pressure from gas and magma builds up.",
+            "Strong wind blows down into the open vent."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What will Sam add to the poster?",
+          "choices": [
+            "A diagram of the magma chamber",
+            "A photo of the science fair judges",
+            "A list of all the materials they used",
+            "A map of famous volcanoes in the world"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "When will Sam and Priya test the new vent?",
+          "choices": [
+            "Tonight after dinner",
+            "On Thursday morning",
+            "At three o'clock today",
+            "At lunch tomorrow, in the library"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "What does Sam mean when he wants the lava to look \"more alarming\"?",
+          "choices": [
+            "Louder, like a ringing fire bell",
+            "More frightening, like real danger",
+            "Smaller, neater, and easier to clean",
+            "Cooler and darker, like old rock"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "the_drill_that_went_wrong",
+      "title": "The Drill That Went Wrong",
+      "lines": [
+        {
+          "speaker": "Ben",
+          "text": "Nora, did you hear what Miss Grant said after the earthquake drill? She was not happy with our class."
+        },
+        {
+          "speaker": "Nora",
+          "text": "I heard. When the alarm rang, half of us ran straight to the door instead of getting under our desks."
+        },
+        {
+          "speaker": "Ben",
+          "text": "I was one of them. I panicked. I thought we were supposed to get outside as fast as possible."
+        },
+        {
+          "speaker": "Nora",
+          "text": "That is the most common mistake. During the shaking, things can fall from the shelves, so you must drop, cover, and hold on first."
+        },
+        {
+          "speaker": "Ben",
+          "text": "But the building could fall down, right? Isn't it safer outside?"
+        },
+        {
+          "speaker": "Nora",
+          "text": "Not while the ground is still shaking. Our school was built on a strong foundation, and running is how most people get hurt. We go outside only after the shaking stops."
+        },
+        {
+          "speaker": "Ben",
+          "text": "That makes sense. And then Jake tripped over a backpack in the aisle, and the whole line stopped."
+        },
+        {
+          "speaker": "Nora",
+          "text": "Yes. Miss Grant said bags must stay under our chairs, not in the aisle. The line stopped because someone was careless."
+        },
+        {
+          "speaker": "Ben",
+          "text": "I feel terrible. It was my backpack that he tripped over."
+        },
+        {
+          "speaker": "Nora",
+          "text": "Don't be too hard on yourself. A drill is practice. It is better to make mistakes now than in a real earthquake."
+        },
+        {
+          "speaker": "Ben",
+          "text": "You're right. Miss Grant said we are going to repeat the drill on Wednesday morning."
+        },
+        {
+          "speaker": "Nora",
+          "text": "Then let's both do it perfectly. And maybe you should say sorry to Jake before then."
+        },
+        {
+          "speaker": "Ben",
+          "text": "I will. I'll find him at recess and apologize. Next time, my backpack is going to be under my chair."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What mistake did half of the class make during the drill?",
+          "choices": [
+            "They hid under the desks.",
+            "They ran straight to the classroom door.",
+            "They talked during the alarm.",
+            "They stayed in their seats."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why did Ben run toward the door?",
+          "choices": [
+            "He wanted to find Jake and help him up.",
+            "Miss Grant told the class to run outside.",
+            "He heard something heavy fall off a shelf.",
+            "He thought they should get outside fast."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "According to Nora, what should you do first when the shaking starts?",
+          "choices": [
+            "Drop, cover, and hold on under a desk.",
+            "Run outside as quickly as you can.",
+            "Stand close to a window and wait.",
+            "Grab your backpack and line up."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why is it not safer to run outside while the ground is shaking?",
+          "choices": [
+            "The doors lock by themselves during a drill.",
+            "The playground is too far away from the class.",
+            "Running while it shakes is how most people get hurt.",
+            "Miss Grant would get angry at the whole class."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why did the line stop?",
+          "choices": [
+            "The door would not open.",
+            "Miss Grant blew a whistle.",
+            "Jake tripped over a backpack.",
+            "The alarm rang a second time."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How does Ben feel when he says, \"I feel terrible\"?",
+          "choices": [
+            "Guilty, because it was his bag",
+            "Sick, because he ate too much at lunch",
+            "Angry at Jake for falling in the aisle",
+            "Proud of how fast he reached the door"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Nora mean by \"Don't be too hard on yourself\"?",
+          "choices": [
+            "Don't sit on a hard chair during the drill.",
+            "Don't work too hard on your homework today.",
+            "Don't be mean to Jake when you see him.",
+            "Don't blame yourself too much for a mistake."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "What will Ben most likely do at recess?",
+          "choices": [
+            "Practice the drill alone",
+            "Say sorry to Jake for the backpack",
+            "Talk to Miss Grant",
+            "Look for a new backpack"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "grandma_at_the_coast",
+      "title": "Grandma at the Coast",
+      "lines": [
+        {
+          "speaker": "Grandma",
+          "text": "Lily, it's Grandma. I'm at the beach house, and the radio just announced a tsunami warning for the whole coast."
+        },
+        {
+          "speaker": "Lily",
+          "text": "A tsunami warning? Grandma, are you okay? What happened?"
+        },
+        {
+          "speaker": "Grandma",
+          "text": "There was a big earthquake far out in the ocean about an hour ago. The magnitude was very high, so the officials think it might trigger large waves."
+        },
+        {
+          "speaker": "Lily",
+          "text": "We learned about that in class. The waves can cross the ocean as fast as a jet plane. You have to leave right now!"
+        },
+        {
+          "speaker": "Grandma",
+          "text": "I know, sweetie, but I can't find my car keys. I've looked everywhere in the kitchen."
+        },
+        {
+          "speaker": "Lily",
+          "text": "Grandma, forget the keys. Mister Torres next door has a car. Can you ride with him?"
+        },
+        {
+          "speaker": "Grandma",
+          "text": "That's a good idea. He is already loading his car. But what about my photo albums? I don't want to lose them."
+        },
+        {
+          "speaker": "Lily",
+          "text": "Please don't go back for them. Things can be replaced, but you can't. The surge could flood the whole street."
+        },
+        {
+          "speaker": "Grandma",
+          "text": "You sound just like your mother. All right, I will take only my purse and my medicine."
+        },
+        {
+          "speaker": "Lily",
+          "text": "Where will you go?"
+        },
+        {
+          "speaker": "Grandma",
+          "text": "The evacuation route goes up to the high school on the hill. They are opening the gym as a shelter."
+        },
+        {
+          "speaker": "Lily",
+          "text": "Call me as soon as you get there. I'll keep my phone right next to me until you do."
+        },
+        {
+          "speaker": "Grandma",
+          "text": "I promise. Now let me go, so I can catch Mister Torres before he leaves."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What caused the tsunami warning?",
+          "choices": [
+            "A hurricane moving close to the beach",
+            "An earthquake far out in the ocean",
+            "A volcano erupting on the hill nearby",
+            "Heavy rain falling all over the coast"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why can't Grandma drive herself?",
+          "choices": [
+            "Her car is out of gas.",
+            "The road is already flooded.",
+            "Mister Torres borrowed her car.",
+            "She cannot find her car keys."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "Who will Grandma ride with?",
+          "choices": [
+            "Her neighbor, Mister Torres",
+            "Lily's mother",
+            "A police officer",
+            "Her friend from the shelter"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Lily mean by \"Things can be replaced, but you can't\"?",
+          "choices": [
+            "Grandma should buy some new photo albums later.",
+            "The photo albums are already ruined by water.",
+            "Grandma's safety matters more than her things.",
+            "Grandma should ask Mister Torres to carry them."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "When Grandma says, \"You sound just like your mother,\" what does she mean?",
+          "choices": [
+            "Lily's voice is hard to hear on the phone today.",
+            "Lily's mother is also on the phone and talking.",
+            "Lily is telling her what to do, like Mom does.",
+            "Lily is very worried about her own mother now."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What will Grandma take with her?",
+          "choices": [
+            "Her purse and her medicine",
+            "Her photo albums from the shelf",
+            "Her car keys and her radio",
+            "Some food and water from the kitchen"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where will Grandma go?",
+          "choices": [
+            "To Lily's house in the city",
+            "Back to the beach house for the albums",
+            "To the hospital in the middle of town",
+            "To a shelter at the high school"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "What will Grandma most likely do when she reaches the shelter?",
+          "choices": [
+            "Look for her keys",
+            "Call Lily to say she is safe",
+            "Go back for the albums",
+            "Help Mister Torres unpack"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "tracking_the_storm",
+      "title": "Tracking the Storm",
+      "lines": [
+        {
+          "speaker": "Elena",
+          "text": "Carlos, turn up the TV. The weather reporter is talking about Hurricane Dora again."
+        },
+        {
+          "speaker": "Carlos",
+          "text": "She said Dora is a Category Two storm right now, with winds of about one hundred miles per hour."
+        },
+        {
+          "speaker": "Elena",
+          "text": "Yesterday it was only a tropical storm. It is getting stronger so fast. That's alarming."
+        },
+        {
+          "speaker": "Carlos",
+          "text": "The reporter says it is moving over warm water, and warm water gives a hurricane more energy. She thinks it will become a Category Three by tomorrow morning."
+        },
+        {
+          "speaker": "Elena",
+          "text": "Look at the map. The red line shows the storm's track. Is it heading toward us?"
+        },
+        {
+          "speaker": "Carlos",
+          "text": "Right now it is heading toward the islands in the south. But the cone is very wide, and our town is at the edge of it."
+        },
+        {
+          "speaker": "Elena",
+          "text": "What does the cone mean?"
+        },
+        {
+          "speaker": "Carlos",
+          "text": "It shows all the places where the center of the storm might go. The storm could still turn, so nobody knows the exact path yet."
+        },
+        {
+          "speaker": "Elena",
+          "text": "So we might be safe, or we might not. I hate waiting."
+        },
+        {
+          "speaker": "Carlos",
+          "text": "Me too. But Dad said we shouldn't panic. We should keep watching the updates and be ready to leave if they order an evacuation."
+        },
+        {
+          "speaker": "Elena",
+          "text": "The reporter just said the next update is at six o'clock tonight. Should we tell Dad now?"
+        },
+        {
+          "speaker": "Carlos",
+          "text": "He is still at work, so let's send him a message. I will write down the category and the track, so we can tell him exactly what the reporter said."
+        },
+        {
+          "speaker": "Elena",
+          "text": "Good idea. And I will fill the water bottles, just in case."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What category is Hurricane Dora right now?",
+          "choices": [
+            "Category One",
+            "Category Two",
+            "Category Three",
+            "A tropical storm"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why is the storm getting stronger?",
+          "choices": [
+            "It is getting close to the islands.",
+            "The cone on the map is getting wider.",
+            "It is moving very slowly over the land.",
+            "It is moving over warm water, which gives it energy."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "What does Elena mean when she says, \"That's alarming\"?",
+          "choices": [
+            "The news is worrying.",
+            "The TV is too loud.",
+            "An alarm is ringing.",
+            "The map is confusing."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where is the storm heading right now?",
+          "choices": [
+            "Straight toward their own town",
+            "Toward the mountains far up north",
+            "Toward the islands in the south",
+            "Out into the open ocean to the east"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "According to Carlos, what does the cone on the map show?",
+          "choices": [
+            "Where the storm has already been this week",
+            "How fast the winds are blowing right now",
+            "Where the storm's center might go",
+            "Which towns must leave their homes tonight"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How does Elena feel about waiting for news?",
+          "choices": [
+            "Impatient and uneasy",
+            "Calm and relaxed",
+            "Proud and very excited",
+            "Bored and a little sleepy"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why do they send Dad a message instead of telling him in person?",
+          "choices": [
+            "He is asleep upstairs.",
+            "He told them to text him.",
+            "He is at the store.",
+            "He is still at work."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "What will Carlos most likely do next?",
+          "choices": [
+            "Turn off the TV and go to bed",
+            "Write down what the reporter said",
+            "Fill all of the water bottles",
+            "Pack the car so they can leave now"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "after_the_flood",
+      "title": "After the Flood",
+      "lines": [
+        {
+          "speaker": "Hana",
+          "text": "Jamal, thanks for coming. The river flooded this whole street last week. The water finally went down on Tuesday, but look at all this mud."
+        },
+        {
+          "speaker": "Jamal",
+          "text": "Wow. The mud is almost up to my ankles. Where should we start?"
+        },
+        {
+          "speaker": "Hana",
+          "text": "The leader said we must start with the community library. The flood damage there is widespread, and many of the books are soaked."
+        },
+        {
+          "speaker": "Jamal",
+          "text": "Can we save any of them?"
+        },
+        {
+          "speaker": "Hana",
+          "text": "The books on the top shelves stayed dry, so we will carry those out first. The wet ones are going to be thrown away, because they might grow mold."
+        },
+        {
+          "speaker": "Jamal",
+          "text": "That's sad. My little sister used to borrow picture books there every Saturday."
+        },
+        {
+          "speaker": "Hana",
+          "text": "I know. But the librarian says they will eventually get new books from donations. It just might take a few months."
+        },
+        {
+          "speaker": "Jamal",
+          "text": "Oh no, I forgot my gloves. I left them in my dad's car, and he already drove away."
+        },
+        {
+          "speaker": "Hana",
+          "text": "You can't touch the mud without gloves. Flood water can carry germs and chemicals. Go to the white tent, and they will give you a pair."
+        },
+        {
+          "speaker": "Jamal",
+          "text": "Okay. Should I get a mask, too? It smells terrible in here."
+        },
+        {
+          "speaker": "Hana",
+          "text": "Yes, get a mask. And bring two bottles of water. We are going to work until noon, and it is hot today."
+        },
+        {
+          "speaker": "Jamal",
+          "text": "Got it. I'll be right back. By the way, I'm going to ask my class to collect books for the library. Maybe we can donate fifty."
+        },
+        {
+          "speaker": "Hana",
+          "text": "That's a wonderful idea. The librarian will be thrilled."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where will the volunteers start working?",
+          "choices": [
+            "At Jamal's house on the street",
+            "At the community library",
+            "At the bank of the river",
+            "At the white tent near the road"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Which books will they carry out first?",
+          "choices": [
+            "The wet picture books for children",
+            "The heavy books lying on the floor",
+            "The newest books in the whole library",
+            "The dry books on the top shelves"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "Why will the wet books be thrown away?",
+          "choices": [
+            "They might grow mold if they are kept.",
+            "Nobody reads them anymore.",
+            "They are too heavy to carry.",
+            "The librarian does not want them."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What problem does Jamal have when he arrives?",
+          "choices": [
+            "He lost his mask.",
+            "He is late for work.",
+            "He forgot his gloves.",
+            "His boots are full of water."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why does Hana say Jamal cannot touch the mud without gloves?",
+          "choices": [
+            "The mud is too hot to touch.",
+            "The leader will be angry.",
+            "Flood water can carry germs.",
+            "His hands will get cold."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does \"eventually\" mean in \"they will eventually get new books\"?",
+          "choices": [
+            "After some time",
+            "Right away, today",
+            "Never again",
+            "Every single Saturday"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How long will the volunteers work today?",
+          "choices": [
+            "Until dark",
+            "Until Tuesday",
+            "Until two o'clock",
+            "Until noon"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "How does Jamal plan to help the library in the future?",
+          "choices": [
+            "He will build new shelves.",
+            "His class will collect books.",
+            "He will dry the wet books.",
+            "He will work there on Saturdays."
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ]
+}

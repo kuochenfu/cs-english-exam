@@ -1,0 +1,1846 @@
+{
+  "skills": {
+    "authors_purpose": "Author's Purpose",
+    "text_structure": "Text Structure",
+    "figurative_language": "Figurative Language",
+    "main_idea": "Central Idea",
+    "content_area_words": "Content-Area Words",
+    "evidence": "Text Evidence",
+    "vocab_context": "Vocabulary in Context"
+  },
+  "anchorChartsIntro": "Start with the five Quiz 2 focus skills: Author's Purpose, Text Structure, Figurative Language, Central Idea, and Content-Area Words. Each chart has a how-to guide, five worked examples, and a quick check; the first four also have a poster. Text Evidence and Vocabulary in Context follow as supporting skills. These are original study guides that supplement your classroom charts.",
+  "anchorCharts": [
+    {
+      "skill": "authors_purpose",
+      "name": "Author's Purpose",
+      "group": "Quiz 2 focus",
+      "body": "The <b>author's purpose</b> is the main reason a text was written. Most texts <b>persuade</b>, <b>inform</b>, or <b>entertain</b> (P.I.E.); some also <b>explain</b> how or why, or <b>describe</b> so you can picture something. Look at the whole text, not one sentence, and ask: <i>What does the author want me to think, know, or feel?</i>",
+      "guide": [
+        {
+          "label": "Persuade · 說服",
+          "text": "Convince the reader to believe or do something. Clues: an opinion, reasons, evidence, words like should, must, best, never."
+        },
+        {
+          "label": "Inform · 告知",
+          "text": "Teach facts about a real topic. Clues: facts, numbers, dates, headings, diagrams, captions."
+        },
+        {
+          "label": "Entertain · 娛樂",
+          "text": "Tell a story or share something fun or exciting. Clues: characters, a problem, dialogue, humor, suspense. Stories, plays, and most poems."
+        },
+        {
+          "label": "Explain · 說明",
+          "text": "Show how something works or why it happens, often in steps or cause-and-effect order. A special kind of informing."
+        },
+        {
+          "label": "Describe · 描寫",
+          "text": "Help the reader picture a person, place, or thing with sensory details (see, hear, smell, touch, taste)."
+        }
+      ],
+      "steps": [
+        "Preview: genre, title, headings, pictures. A play or poem is usually written to entertain; an article usually informs.",
+        "Read and collect clues: opinions and reasons, facts and numbers, or characters and events.",
+        "Name ONE main purpose and support it with two details from the text.",
+        "Ask what else the author does: an article can also persuade at the end; a story can also teach a lesson."
+      ],
+      "tip": "A text can have more than one purpose. Choose the MAIN one. A persuasive text still uses facts, and a story with a few facts is still mainly written to entertain.",
+      "ex": [
+        "<i>“Every class should plant a spring garden. Gardens teach science, give us fresh food, and make the school beautiful. Ask your principal today!”</i><br><b>Persuade.</b> An opinion (“should”), three reasons, and a call to action (“Ask your principal today!”).",
+        "<i>“A seed needs three things to germinate: water, air, and the right temperature. When water soaks through the seed coat, the tiny plant inside begins to grow.”</i><br><b>Inform / explain.</b> Facts about a real process, told in cause-and-effect order, with no opinion.",
+        "<i>“The airship dropped twenty feet in one second. Kate grabbed the rail and laughed. ‘Is that all you’ve got, storm?’”</i><br><b>Entertain.</b> A character, a dangerous problem, dialogue, and suspense.",
+        "<i>“The old garden was a tangle of gray branches, damp brown leaves, and vines that clung to the walls like cold fingers.”</i><br><b>Describe.</b> Sight and touch details and a simile help you picture the setting; nothing is argued or taught.",
+        "<i>An article tells how airships were invented, gives dates and inventors, then ends: “We should build airships again because they use less fuel than planes.”</i><br><b>Main purpose: inform; second purpose: persuade.</b> Most of the text gives facts; only the ending gives an opinion with a reason."
+      ],
+      "check": {
+        "question": "“Three Ways to Keep Your Seedlings Alive: First, water the soil when the top feels dry. Next, place the pot in a sunny window. Finally, turn the pot every day so the stems grow straight.” What is the author’s main purpose?",
+        "answer": "To explain / inform: it teaches how to care for seedlings in steps (first, next, finally). There is no story and no opinion to argue."
+      },
+      "image": "assets/2026-11-midterm/anchor-charts/authors_purpose-illustrated.webp",
+      "imageAlt": "Illustrated Author's Purpose study poster with visual examples and key reading strategies. The complete explanation and practice follow below.",
+      "imageLayout": "poster"
+    },
+    {
+      "skill": "text_structure",
+      "name": "Text Structure",
+      "group": "Quiz 2 focus",
+      "body": "<b>Text structure</b> is the way an author organizes information. Nonfiction often uses one of five structures. Signal words are clues, but the real test is <i>how the ideas connect</i>. Stories, plays, and poems have structures too: <b>chapters</b>, <b>scenes</b>, and <b>stanzas</b> fit together to build the whole work (RL.5.5).",
+      "guide": [
+        {
+          "label": "Description",
+          "text": "A topic and its details or features. Signal words: for example, such as, including, also, in addition."
+        },
+        {
+          "label": "Sequence / Chronological",
+          "text": "Events or steps in time order. Signal words: first, next, then, after, finally, dates and times."
+        },
+        {
+          "label": "Compare & Contrast",
+          "text": "How two things are alike and different. Signal words: both, similarly, like, however, but, unlike, on the other hand."
+        },
+        {
+          "label": "Cause & Effect",
+          "text": "Why something happens (cause) and what happens as a result (effect). Signal words: because, so, as a result, therefore, since."
+        },
+        {
+          "label": "Problem & Solution",
+          "text": "A problem is described, then one or more ways to solve it. Signal words: problem, challenge, solve, solution, one answer is."
+        },
+        {
+          "label": "Chapters · Scenes · Stanzas",
+          "text": "Literary structure: chapters build a novel, scenes build a play, stanzas build a poem. Each part adds something: a new event, a change in setting, or a new idea."
+        }
+      ],
+      "steps": [
+        "Find the topic. Then ask: what is the author mostly doing with it?",
+        "Circle signal words, but check that they match the whole passage, not just one sentence.",
+        "Sketch a quick organizer: a web, a timeline, a Venn diagram, cause → effect arrows, or problem → solution boxes.",
+        "Explain WHY the author chose that structure: it helps the reader follow steps, compare, or understand a result."
+      ],
+      "tip": "One “because” does not make a whole passage cause and effect. Choose the structure that organizes MOST of the text.",
+      "ex": [
+        "<i>“First, soak the bean seeds overnight. Next, plant them two centimeters deep. After about a week, a curled shoot pushes up through the soil.”</i><br><b>Sequence.</b> Steps in time order: first, next, after about a week.",
+        "<i>“Both airships and airplanes carry passengers. However, an airship floats because it is filled with a light gas, while an airplane needs wings and speed to stay up.”</i><br><b>Compare & contrast.</b> “Both” shows a likeness; “however” and “while” show differences.",
+        "<i>“Because the spring rains came late, the soil stayed dry. As a result, many seeds did not sprout until May.”</i><br><b>Cause & effect.</b> Late rain (cause) → dry soil → late sprouting (effects).",
+        "<i>“Rabbits kept eating the school’s lettuce. The students solved the problem by building a fence of chicken wire around the beds.”</i><br><b>Problem & solution.</b> A problem (rabbits) is followed by how it was fixed (a fence).",
+        "<i>A play has three scenes: Scene 1, Mary finds a locked garden; Scene 2, she discovers the key; Scene 3, the garden blooms.</i><br><b>Scenes as structure.</b> Each scene moves the plot forward: problem → discovery → resolution (RL.5.5)."
+      ],
+      "check": {
+        "question": "“Hot-air balloons and airships both float because they are lighter than the air around them. Unlike a balloon, however, an airship has engines and can be steered.” Which structure is this?",
+        "answer": "Compare and contrast: “both” shows how they are alike, and “unlike” and “however” show how they are different."
+      },
+      "image": "assets/2026-11-midterm/anchor-charts/text_structure-illustrated.webp",
+      "imageAlt": "Illustrated Text Structure study poster with visual examples and key reading strategies. The complete explanation and practice follow below.",
+      "imageLayout": "poster"
+    },
+    {
+      "skill": "figurative_language",
+      "name": "Figurative Language",
+      "group": "Quiz 2 focus",
+      "body": "<b>Figurative language</b> uses words in an unusual way to create a picture or feeling. The words do NOT mean exactly what they say (that would be <i>literal</i>). For each example: <b>name it → explain what it really means → tell why the author used it</b> (RL.5.4, L.5.5).",
+      "guide": [
+        {
+          "label": "Simile",
+          "text": "Compares two unlike things using like or as. “The airship floated like a silver whale.”"
+        },
+        {
+          "label": "Metaphor",
+          "text": "Compares by saying one thing IS another, without like or as. “The garden was a sleeping giant.”"
+        },
+        {
+          "label": "Personification",
+          "text": "Gives human actions or feelings to an animal, object, or idea. “The wind tugged at my sleeve.”"
+        },
+        {
+          "label": "Hyperbole",
+          "text": "A huge exaggeration for effect, not meant to be believed. “I’ve told you a million times!”"
+        },
+        {
+          "label": "Idiom",
+          "text": "A saying whose meaning can’t be figured out from the words. “Break a leg!” means “Good luck!”"
+        },
+        {
+          "label": "Sound devices",
+          "text": "Alliteration repeats beginning sounds (“silent, silver sky”). Onomatopoeia names a sound (buzz, creak, whoosh)."
+        }
+      ],
+      "steps": [
+        "Notice a phrase that can’t be literally true.",
+        "Name the type: look for like/as (simile), is/was (metaphor), human actions (personification), exaggeration (hyperbole), or a saying (idiom).",
+        "Explain the real meaning in plain words.",
+        "Explain the effect: what does it make you picture or feel?"
+      ],
+      "tip": "Not every “like” is a simile: “I like apples” compares nothing. A simile compares two DIFFERENT kinds of things: “Her voice was like a bell.”",
+      "ex": [
+        "<i>“The clouds swallowed the airship whole.”</i><br><b>Personification / metaphor.</b> Clouds can’t swallow; it means the ship disappeared completely into thick clouds. It makes the clouds seem huge and dangerous.",
+        "<i>“The tendrils clung to the wall like tiny green hands.”</i><br><b>Simile</b> (uses like). The curly stems hold on tightly, the way small hands would grip.",
+        "<i>“Colin’s room was a prison.”</i><br><b>Metaphor.</b> The room is not a real prison; it shows that Colin feels trapped and lonely there.",
+        "<i>“This suitcase weighs a ton!”</i><br><b>Hyperbole.</b> It doesn’t really weigh 1,000 kg; the speaker means it is very heavy and shows how tired he is.",
+        "<i>“Mom said I was skating on thin ice when I came home late.”</i><br><b>Idiom.</b> “Skating on thin ice” means being close to getting in trouble; it has nothing to do with real ice."
+      ],
+      "check": {
+        "question": "“The old floorboards groaned as we tiptoed through the silent house.” Name the figurative language and explain its effect.",
+        "answer": "Personification: floorboards can’t groan like a person, so the creaking sounds tired and spooky. It builds a nervous, mysterious mood."
+      },
+      "image": "assets/2026-11-midterm/anchor-charts/figurative_language-illustrated.webp",
+      "imageAlt": "Illustrated Figurative Language study poster with visual examples and key reading strategies. The complete explanation and practice follow below.",
+      "imageLayout": "poster"
+    },
+    {
+      "skill": "main_idea",
+      "name": "Central Idea",
+      "group": "Quiz 2 focus",
+      "body": "The <b>central idea</b> (also called the <b>main idea</b>) is the most important point the author wants you to understand about the topic. The <b>topic</b> is a word or two (<i>owls</i>). The main idea is a <b>full sentence</b> about the topic (<i>Owls have special features that help them hunt at night.</i>). <b>Key details</b> are the facts and examples that hold it up, like legs under a tabletop. A longer text can have two or more main ideas, and a good summary tells the main ideas with the key details, not every fact (RI.5.2).",
+      "guide": [
+        {
+          "label": "Topic",
+          "text": "Who or what the text is about, in a word or two: owls, honeybees, Bessie Coleman."
+        },
+        {
+          "label": "Main idea",
+          "text": "A complete sentence that tells the most important point about the topic. It covers MOST of the text, not one part."
+        },
+        {
+          "label": "Key details",
+          "text": "Facts, examples, numbers, and quotes that support the main idea. Each one is true, but each one is only a piece."
+        },
+        {
+          "label": "Stated or implied",
+          "text": "Stated: one sentence says it (often a topic sentence or the thesis). Implied: no sentence says it, so you put the details together and write it yourself."
+        },
+        {
+          "label": "Summary",
+          "text": "A short retelling in your own words: the main idea plus the most important details, in order, with no opinions."
+        }
+      ],
+      "steps": [
+        "Read the introduction. Look for the thesis statement: the sentence that tells what the whole text will prove or explain.",
+        "Read the topic sentence of each paragraph. It is often the first sentence and tells that paragraph's main idea.",
+        "Look for key words or phrases that repeat or are emphasized throughout the text.",
+        "Read the conclusion. The central idea is often summed up or restated at the end.",
+        "Test your sentence: does every important detail support it? If a detail does not fit, your idea is too small. If it could describe almost any text, it is too big."
+      ],
+      "tip": "A choice can be TRUE and appear in the text and still be wrong. A single fact is a detail. The main idea is the one choice that covers MOST of the text.",
+      "ex": [
+        "<i>Topic:</i> owls. <i>Main idea:</i> “Owls have special features that help them hunt at night.” <i>Key details:</i> big eyes see in the dark; soft feathers fly silently; sharp ears hear tiny sounds.<br><b>Topic vs. main idea.</b> “Owls” is only the topic. The main idea is a full sentence, and all three details support it.",
+        "<i>“Sea otters use tools. They float on their backs and crack shells with rocks. Some otters even keep a favorite rock in a pocket of loose skin under their arm.”</i><br><b>Stated at the start.</b> The first sentence is the topic sentence. The other two sentences are details that prove it.",
+        "<i>“Weeds covered the paths. The gate hung from one hinge. Nobody had watered the roses in weeks. The old garden badly needed someone to care for it.”</i><br><b>Stated at the end.</b> The last sentence sums up the details, like a conclusion does.",
+        "<i>“Kites rose over the field. Families spread blankets on the grass. A band played near the lake while children lined up for ice cream.”</i><br><b>Implied.</b> No sentence says it, so put the details together: <i>The park was full of people enjoying a festival.</i>",
+        "<i>An article explains that city trees give shade, clean the air, and soften traffic noise.</i><br><b>Too small:</b> “Trees give shade.” (one detail) · <b>Too big:</b> “Plants are important.” (could be any text) · <b>Just right:</b> “Planting trees makes city streets cooler, cleaner, and quieter.”"
+      ],
+      "check": {
+        "question": "“Camels are built for life in the desert. Their wide feet keep them from sinking into sand. Long, thick eyelashes block blowing dust. A camel can also go many days without drinking.” What is the main idea, and which strategy finds it fastest?",
+        "answer": "Camels have body features that help them live in the desert. The first sentence is the topic sentence (strategy 2), and every other sentence is a key detail that supports it."
+      },
+      "image": "assets/2026-11-midterm/anchor-charts/main_idea-illustrated.webp",
+      "imageAlt": "Illustrated Central (Main) Idea poster: an owl sits on a table whose top holds the main idea and whose three legs hold the key details, with four ways to find the main idea below. The complete explanation and practice follow below.",
+      "imageLayout": "poster"
+    },
+    {
+      "skill": "content_area_words",
+      "name": "Content-Area Words",
+      "group": "Quiz 2 focus",
+      "body": "<b>Content-area words</b> are the special words of a subject, like <i>magma</i>, <i>seismograph</i>, and <i>storm surge</i> in science. Authors of informational texts know these words are new to you, so they almost always leave help nearby: a definition in the sentence, bold print, a glossary, a diagram, or word parts you already know. Your job is to <b>find that help before you guess</b> (RI.5.4).",
+      "guide": [
+        {
+          "label": "Definition in the sentence",
+          "text": "Signal words: <i>is called</i>, <i>means</i>, <i>is</i>, <i>which is</i>, <i>known as</i>, or a definition set off by commas, dashes, or parentheses right after the word."
+        },
+        {
+          "label": "Renaming with or",
+          "text": "\"lateral, or sideways, motion\": the word after <i>or</i> renames the hard word."
+        },
+        {
+          "label": "Text features",
+          "text": "Bold or italic words point to a glossary. Headings tell the section's topic. Diagrams, labels, and captions define words with pictures."
+        },
+        {
+          "label": "Word parts (roots)",
+          "text": "<i>seismo-</i> shake · <i>geo-</i> earth · <i>magni-</i> great, large · <i>-graph</i> write, record · <i>-logy</i> study of · <i>-meter</i> measure · <i>radi-</i> ray, spreading from a center · <i>tele-</i> far."
+        },
+        {
+          "label": "Examples and comparisons",
+          "text": "<i>such as</i>, <i>for example</i>, <i>like</i>, and contrast words (<i>but</i>, <i>unlike</i>) show what a word is, or what it is not."
+        }
+      ],
+      "steps": [
+        "Stop at the new word. Is it bold, italic, or in a heading or caption?",
+        "Read the whole sentence and the next one. Look for a definition signal: is called, means, or, commas, dashes, parentheses.",
+        "Check the text features: glossary, diagram labels, captions, and the section heading.",
+        "Break the word into parts. Use roots you know (seismo + graph = shake + write).",
+        "Put your meaning back into the sentence. If it makes sense there, you have it."
+      ],
+      "tip": "Test questions about a word's meaning are answered by THIS text. A choice can be a real meaning of the word and still be wrong because it does not fit this sentence (confer can mean \"give an award,\" but scientists who \"confer by radio\" are talking together).",
+      "ex": [
+        "<i>\"Melted rock underground is called <b>magma</b>.\"</i><br><b>Definition signal.</b> <i>is called</i> tells you the sentence defines the word: magma is melted rock underground. When it reaches the surface, the same rock is called lava.",
+        "<i>\"Seismic waves shove the ground back and forth, and this lateral, or sideways, motion shakes the building.\"</i><br><b>Renaming with or.</b> The commas and <i>or</i> tell you lateral means sideways.",
+        "<i>seismograph</i> = <i>seismo-</i> (shake) + <i>-graph</i> (write). <i>geology</i> = <i>geo-</i> (earth) + <i>-logy</i> (study of).<br><b>Word parts.</b> A seismograph is an instrument that records shaking; geology is the study of the earth. The same roots unlock <i>seismology</i>, <i>geography</i>, and <i>photograph</i>.",
+        "<i>\"The earthquake's <b>magnitude</b> was 7.1.\"</i><br><b>Root + context.</b> <i>magni-</i> means great, as in <i>magnify</i>. With the number in the sentence, magnitude means how great, or how strong, the earthquake was.",
+        "<i>A diagram of a hurricane has a label on its calm center: <b>eye</b>. The caption says: \"The strongest winds blow in the eyewall, the ring of clouds around the eye.\"</i><br><b>Text features.</b> The label and the caption define both words, so read them before you guess."
+      ],
+      "check": {
+        "question": "\"Scientists watched the tiltmeter, a tool that measures tiny changes in the slope of the ground, for signs that magma was rising.\" What does tiltmeter mean, and which two clues tell you?",
+        "answer": "A tiltmeter is a tool that measures small changes in how the ground slopes. Clue 1: the definition set off by a comma right after the word (\"a tool that measures...\"). Clue 2: the word parts tilt + -meter (measure)."
+      }
+    },
+    {
+      "skill": "evidence",
+      "name": "Text Evidence",
+      "group": "Supporting skill",
+      "body": "Text evidence is a specific detail from the text that supports an answer. You can quote exactly or paraphrase accurately.",
+      "guide": [
+        {
+          "label": "Answer",
+          "text": "Make a clear statement that answers the question."
+        },
+        {
+          "label": "Evidence",
+          "text": "Choose a relevant action, fact, line, or stage direction. Name the paragraph, scene, or stanza when helpful."
+        },
+        {
+          "label": "Explain",
+          "text": "Show how the detail supports your answer: “This shows … because …”."
+        }
+      ],
+      "steps": [
+        "Underline the important words in the question.",
+        "Return to the text and choose the strongest matching detail.",
+        "Connect the evidence to your answer in your own words."
+      ],
+      "tip": "In “Which sentence best supports…” questions, several choices may be true. Pick the one that PROVES the idea in the question, not just one that is about the same topic.",
+      "ex": [
+        "Answer: Grandma Ines has changed. Evidence: “I have been sitting still for far too long. Bring me that packet of seeds.” Explanation: she was always in her chair, and now she joins the work.",
+        "To show that dormancy protects a seed, use “the next hard frost would kill the tender young plant,” not a sentence that only defines dormancy."
+      ],
+      "check": {
+        "question": "Question: Is Captain Osei calm? Text: “The captain did not panic. ‘Every hand I have is holding this ship steady,’ he said.” Write an answer with evidence.",
+        "answer": "Yes, Captain Osei is calm. The text says he “did not panic,” and he explains the situation clearly instead of shouting, even in a storm."
+      },
+      "image": "assets/2026-11-midterm/anchor-charts/evidence-illustrated.webp",
+      "imageAlt": "Illustrated Text Evidence study poster with visual examples and key reading strategies. The complete explanation and practice follow below.",
+      "imageLayout": "poster"
+    },
+    {
+      "skill": "vocab_context",
+      "name": "Vocabulary in Context",
+      "group": "Supporting skill",
+      "body": "Use nearby words, sentences, and events to infer the meaning of an unfamiliar word. Then test that meaning in the sentence.",
+      "guide": [
+        {
+          "label": "Definition or restatement",
+          "text": "“A seed begins to grow, or germinate…” The words after “or” give the meaning."
+        },
+        {
+          "label": "Example",
+          "text": "“A plant without enough nitrogen often develops pale yellow leaves.” The example explains deficiency as a lack."
+        },
+        {
+          "label": "Contrast",
+          "text": "“The vines are matted on top, but look underneath.” The contrast hints at a thick, tangled surface."
+        },
+        {
+          "label": "Situation",
+          "text": "Nell grips the rail at the first post before moving on. Her actions explain hesitated: paused because she was unsure or afraid."
+        }
+      ],
+      "steps": [
+        "Read before and after the unfamiliar word.",
+        "Find a clue and suggest a meaning that fits the context.",
+        "Substitute your meaning and reread; check word parts if useful."
+      ],
+      "tip": "Choose the meaning used in THIS text. “Project” can mean a school assignment or to throw a light or voice outward.",
+      "ex": [
+        "In How a Seed Wakes Up, seeds planted too densely “crowd one another.” The clue shows densely means packed closely together.",
+        "“A seed begins to grow… only when conditions are favorable” and then lists what it needs. Favorable means helpful or just right."
+      ],
+      "check": {
+        "question": "“The kitten was restless; it paced, pawed at the door, and would not settle on its blanket.” What does restless mean, and what is the clue?",
+        "answer": "Restless means unable to stay still or relax. Pacing, pawing, and refusing to settle all show it cannot rest."
+      },
+      "image": "assets/2026-11-midterm/anchor-charts/vocab_context-illustrated.webp",
+      "imageAlt": "Illustrated Vocabulary in Context study poster with visual examples and key reading strategies. The complete explanation and practice follow below.",
+      "imageLayout": "poster"
+    }
+  ],
+  "passages": [
+    {
+      "id": "q2_mountains_of_fire",
+      "title": "Mountains of Fire: How Volcanoes Form",
+      "skills": [
+        "content_area_words",
+        "main_idea",
+        "text_structure",
+        "authors_purpose",
+        "figurative_language",
+        "vocab_context",
+        "evidence"
+      ],
+      "body": "An informational article. Paragraphs are numbered.\n\n<b>Mountains of Fire: How Volcanoes Form</b>\n\n1 Most mountains grow so slowly that no one alive could ever watch them change. A volcano is different. In a single afternoon, a volcano can blast ash high into the sky, send rivers of melted rock down its sides, and add a new layer of rock to its slopes. To understand how this happens, we have to travel deep underground.\n\n<b>Earth's Moving Puzzle</b>\n2 Earth's outer shell is not one solid piece. It is broken into giant slabs of rock called <b>tectonic plates</b>. The plates fit together like the pieces of a puzzle, but unlike puzzle pieces, they never stop moving. They creep only a few centimeters a year, about as fast as your fingernails grow. Below the plates lies the <b>mantle</b>, a thick layer of hot rock that can flow very slowly.\n\n3 Most volcanoes form where plates meet. In some places, two plates pull apart, and melted rock rises to fill the gap. In other places, one plate is thrust beneath another and sinks into the hot mantle. As the sinking plate heats up, it releases water, and the water helps the rock above it melt.\n\n<b>From Magma to Lava</b>\n4 Melted rock underground is called <b>magma</b>. Because magma is lighter than the solid rock around it, it rises, the way a bubble of air rises through honey. Often it collects in a <b>magma chamber</b>, an underground reservoir that may lie several kilometers below the surface. Magma also contains dissolved gases, like the bubbles hidden in a bottle of soda. As more magma pushes in, the pressure in the chamber builds.\n\n5 Eventually, the pressure becomes too great. The magma forces its way up through cracks and bursts out of an opening called a <b>vent</b>. Once magma reaches the surface, scientists call it <b>lava</b>. Thin, runny lava may pour out gently. Thick, sticky lava traps gas, and when that gas finally escapes, the eruption can be explosive. Over many eruptions, layers of lava and ash pile up and build the cone-shaped mountain we picture when we hear the word <i>volcano</i>.\n\n<b>The Ring of Fire</b>\n6 If you mark the world's active volcanoes on a map, many of them form a giant horseshoe around the edges of the Pacific Ocean. This region is called the <b>Ring of Fire</b>. It stretches from New Zealand up through Indonesia, the Philippines, Taiwan, and Japan, across to Alaska, and down the west coasts of North and South America. Along the ring, plates crash, scrape, and sink beneath one another, so the region has most of the world's active volcanoes and earthquakes.\n\n7 Not every volcano sits at the edge of a plate, though. The islands of Hawaii lie in the middle of the Pacific Plate, above a <b>hot spot</b>, a place where unusually hot rock rises from deep in the mantle.\n\n8 Volcanoes can bring terrible destruction, but they also build. Over millions of years, eruptions have created whole islands, and volcanic ash slowly breaks down into some of the richest farming soil on Earth. A volcano is not just a mountain that explodes. It is a window into the restless planet beneath our feet.",
+      "questions": [
+        {
+          "q": "True or False: Tectonic plates stay in one place once they have formed.",
+          "choices": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "skill": "evidence"
+        },
+        {
+          "q": "True or False: Melted rock is called lava only after it reaches Earth's surface.",
+          "choices": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "skill": "content_area_words"
+        },
+        {
+          "q": "In paragraph 4, the magma chamber is called \"an underground reservoir.\" What does reservoir mean in this sentence?",
+          "choices": [
+            "a lake built by people to store drinking water for a nearby city",
+            "an opening in the ground where melted rock escapes",
+            "a place where a large supply of something collects",
+            "a crack that lets gases leak slowly out of the rock"
+          ],
+          "answer": 2,
+          "skill": "vocab_context"
+        },
+        {
+          "q": "Which text feature does the author use to point out content-area words such as magma, vent, and lava?",
+          "choices": [
+            "Bold print on each key term in the sentence that defines it",
+            "Numbered paragraphs that show the order in which a volcano erupts",
+            "Headings that list every science word used in that section",
+            "Italic print that marks words borrowed from another language"
+          ],
+          "answer": 0,
+          "skill": "content_area_words"
+        },
+        {
+          "q": "The word tectonic comes from a Greek word meaning \"builder.\" Why does this root fit the term tectonic plates?",
+          "choices": [
+            "Early scientists built the plates when they first mapped the Pacific Ocean.",
+            "The plates are made of building stones that people once cut from the sides of volcanoes.",
+            "The plates stay perfectly still, like the walls of a well-built stone house.",
+            "As the plates move, they build and reshape Earth's surface, including volcanoes."
+          ],
+          "answer": 3,
+          "skill": "content_area_words"
+        },
+        {
+          "q": "How is the section \"From Magma to Lava\" (paragraphs 4 and 5) mainly organized?",
+          "choices": [
+            "Compare and contrast: it shows how a magma chamber differs from a soda bottle",
+            "Sequence: it follows magma as it rises, collects, builds pressure, and erupts",
+            "Problem and solution: it explains how scientists keep pressure from building",
+            "Description: it lists the colors and temperatures of different kinds of lava"
+          ],
+          "answer": 1,
+          "skill": "text_structure"
+        },
+        {
+          "q": "Paragraph 5 begins with the signal word Eventually. What does this word tell the reader?",
+          "choices": [
+            "The eruption happens at the same moment that the magma first forms.",
+            "The author is about to compare two different kinds of volcanoes.",
+            "The pressure builds for a period of time before the eruption happens.",
+            "The next sentence will give an example of a hot spot like Hawaii."
+          ],
+          "answer": 2,
+          "skill": "text_structure"
+        },
+        {
+          "q": "Paragraph 4 says magma contains gases \"like the bubbles hidden in a bottle of soda.\" Why does the author use this simile?",
+          "choices": [
+            "To help readers picture how gas trapped in magma can build pressure and burst out",
+            "To show readers that magma tastes sweet and fizzy, just like a cold soda from a store",
+            "To explain that magma chambers are shaped like tall, narrow bottles made of glass",
+            "To prove that soda bottles can explode if they are left outside in the hot sun"
+          ],
+          "answer": 0,
+          "skill": "figurative_language"
+        },
+        {
+          "q": "Which sentence best explains why the Ring of Fire has so many volcanoes?",
+          "choices": [
+            "\"It stretches from New Zealand up through Indonesia, the Philippines, Taiwan, and Japan, across to Alaska, and down the west coasts of North and South America.\"",
+            "\"If you mark the world's active volcanoes on a map, many of them form a giant horseshoe around the edges of the Pacific Ocean.\"",
+            "\"The islands of Hawaii lie in the middle of the Pacific Plate, above a hot spot, a place where unusually hot rock rises from deep in the mantle.\"",
+            "\"Along the ring, plates crash, scrape, and sink beneath one another, so the region has most of the world's active volcanoes and earthquakes.\""
+          ],
+          "answer": 3,
+          "skill": "evidence"
+        },
+        {
+          "q": "Why does the author include paragraph 7 about Hawaii?",
+          "choices": [
+            "To persuade readers that Hawaii is the best place in the world to study lava",
+            "To show an exception: some volcanoes form over hot spots, not where plates meet",
+            "To prove that Hawaii is one of the most important parts of the Ring of Fire",
+            "To explain why volcanoes in Hawaii erupt more explosively than volcanoes along the Ring of Fire"
+          ],
+          "answer": 1,
+          "skill": "authors_purpose"
+        },
+        {
+          "q": "What is the central idea of the article?",
+          "choices": [
+            "The Ring of Fire is a horseshoe-shaped region around the Pacific Ocean where many volcanoes and earthquakes occur.",
+            "Volcanic ash breaks down into rich soil, so farmers in many countries choose to live close to active volcanoes.",
+            "Volcanoes form when magma, made mostly where Earth's moving plates meet, rises, builds pressure, and erupts.",
+            "Tectonic plates creep only a few centimeters each year, which is about as fast as a person's fingernails grow."
+          ],
+          "answer": 2,
+          "skill": "main_idea"
+        },
+        {
+          "q": "What is the main idea of paragraph 8?",
+          "choices": [
+            "Volcanoes cause harm, but they also create new land and fertile soil.",
+            "Eruptions have created new islands over millions of years.",
+            "Volcanic ash makes the richest soil for farming anywhere on Earth.",
+            "Volcanoes are dangerous mountains that everyone should stay away from."
+          ],
+          "answer": 0,
+          "skill": "main_idea"
+        },
+        {
+          "q": "Explain how magma travels from deep underground to an eruption. Use at least three details from paragraphs 4 and 5.",
+          "type": "short",
+          "sampleAnswer": "Magma is lighter than the solid rock around it, so it rises and collects in a magma chamber several kilometers underground. More magma pushes in, and the gases inside it make the pressure build. Eventually the pressure is too great, so the magma forces its way up through cracks and bursts out of a vent, where it is called lava.",
+          "skill": "evidence"
+        }
+      ]
+    },
+    {
+      "id": "q2_reading_the_shakes",
+      "title": "Reading the Shakes: How Seismographs Measure Earthquakes",
+      "skills": [
+        "content_area_words",
+        "main_idea",
+        "text_structure",
+        "figurative_language",
+        "vocab_context",
+        "authors_purpose",
+        "evidence"
+      ],
+      "body": "An informational article. Paragraphs are numbered.\n\n<b>Reading the Shakes: How Seismographs Measure Earthquakes</b>\n\n1 Right now, somewhere on Earth, the ground is shaking. Most earthquakes are so small that no person feels them, but they do not go unnoticed. Thousands of instruments called <b>seismographs</b> are listening to the planet day and night. The word comes from two Greek roots: <i>seismo-</i>, meaning \"shake,\" and <i>-graph</i>, meaning \"write.\" A seismograph is literally a \"shake writer.\"\n\n<b>What Causes the Shaking?</b>\n2 Earth's tectonic plates are always pushing and pulling against one another. Along a crack in the rock called a <b>fault</b>, the rocks on each side can lock together while stress slowly builds up, sometimes for hundreds of years. When the rock finally slips, the stored energy is released all at once. Waves of energy, called <b>seismic waves</b>, radiate outward from that spot in every direction, like ripples spreading across a pond after you toss in a stone.\n\n<b>How a Seismograph Works</b>\n3 Early seismographs used a simple idea. A heavy weight hung from a frame, and a pen was attached to the weight. Beneath the pen, a drum wrapped in paper turned slowly. When the ground shook, the frame and the drum shook with it, but the heavy weight tended to stay still. Because the pen stayed still while the paper moved, the pen drew a line. On a calm day, the line was nearly straight. During an earthquake, it jumped into a jagged zigzag. This record is called a <b>seismogram</b>.\n\n4 Modern seismographs work on the same idea, but they use electronic sensors instead of pens. They send their measurements to computers in seconds, so scientists can study an earthquake almost as soon as it happens.\n\n<b>Finding the Earthquake</b>\n5 Seismic waves do not all travel at the same speed. The fastest waves, called <b>P waves</b>, arrive first. Slower <b>S waves</b> arrive later. The farther a station is from the earthquake, the bigger the gap in time between the two. By measuring this gap at three or more stations, scientists can pinpoint where the earthquake began, much as you can find a spot on a map where three circles cross.\n\n<b>Measuring Size</b>\n6 Seismograms also help scientists find an earthquake's <b>magnitude</b>, a number that tells how much energy it released. In 1935, Charles Richter and Beno Gutenberg created a famous scale for this. On their scale, each step up by one whole number meant ground shaking about ten times larger. Today, scientists usually use a newer scale called the moment magnitude scale, which measures the largest earthquakes more accurately. The numbers are similar on both scales, so a magnitude 7 earthquake is still far stronger than a magnitude 5. On the newer scale, each whole step means roughly 32 times more energy.\n\n7 Seismographs cannot stop an earthquake, and they cannot yet tell us exactly when the next one will strike. But every zigzag they record teaches scientists more about the restless ground beneath us, and that knowledge helps communities prepare.",
+      "questions": [
+        {
+          "q": "True or False: Seismographs can tell scientists exactly when the next earthquake will strike.",
+          "choices": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "skill": "evidence"
+        },
+        {
+          "q": "The root seismo- means \"shake,\" and the root -logy means \"study of.\" Which word means \"the study of earthquakes\"?",
+          "choices": [
+            "geology",
+            "seismograph",
+            "geography",
+            "seismology"
+          ],
+          "answer": 3,
+          "skill": "content_area_words"
+        },
+        {
+          "q": "Based on paragraph 3, what is a seismogram?",
+          "choices": [
+            "the heavy weight that hangs from the frame of a seismograph",
+            "the zigzag record of ground shaking drawn by a seismograph",
+            "the crack in the rock where plates lock together and then slip",
+            "the fastest kind of seismic wave that arrives at a station"
+          ],
+          "answer": 1,
+          "skill": "content_area_words"
+        },
+        {
+          "q": "\"A seismograph is literally a 'shake writer.'\" What does literally mean in this sentence?",
+          "choices": [
+            "in a way that exaggerates to make a point stronger",
+            "in a way that is hard for most people to believe",
+            "according to the exact meaning of its word parts",
+            "as a funny nickname that scientists made up long ago"
+          ],
+          "answer": 2,
+          "skill": "vocab_context"
+        },
+        {
+          "q": "Paragraph 2 says seismic waves \"radiate outward from that spot in every direction, like ripples spreading across a pond.\" What does this simile help readers understand?",
+          "choices": [
+            "Energy spreads out in all directions from the place where the rock slipped.",
+            "Earthquakes happen most often near ponds, lakes, and other bodies of water.",
+            "Seismic waves are made of water that flows in rivers under the ground.",
+            "Seismic waves always move slowly and gently, so they cause very little harm."
+          ],
+          "answer": 0,
+          "skill": "figurative_language"
+        },
+        {
+          "q": "Paragraph 1 says seismographs \"are listening to the planet day and night.\" What does this personification suggest?",
+          "choices": [
+            "Seismographs record the sounds that people make when they stand nearby.",
+            "Seismographs need a person to sit beside them and listen every night.",
+            "Seismographs only work at night, when the planet is quiet and still.",
+            "Seismographs are always on, sensing even tiny movements of the ground."
+          ],
+          "answer": 3,
+          "skill": "figurative_language"
+        },
+        {
+          "q": "How is paragraph 2 mainly organized?",
+          "choices": [
+            "Compare and contrast: it shows how P waves and S waves are alike and how they are different",
+            "Cause and effect: stress builds until rock slips, which sends out seismic waves",
+            "Problem and solution: it explains how to keep faults from locking together",
+            "Sequence: it lists the steps a scientist follows to build a seismograph"
+          ],
+          "answer": 1,
+          "skill": "text_structure"
+        },
+        {
+          "q": "In the section \"Finding the Earthquake,\" what is the most important difference between P waves and S waves?",
+          "choices": [
+            "P waves come from volcanoes, but S waves come from faults.",
+            "P waves are drawn by pens, but S waves are recorded by computers.",
+            "P waves travel faster, so they reach a station before S waves.",
+            "P waves shake the ground, but S waves cause no movement at all."
+          ],
+          "answer": 2,
+          "skill": "text_structure"
+        },
+        {
+          "q": "Which sentence best supports the idea that modern seismographs help scientists respond faster than early ones did?",
+          "choices": [
+            "\"They send their measurements to computers in seconds, so scientists can study an earthquake almost as soon as it happens.\"",
+            "\"Modern seismographs work on the same idea, but they use electronic sensors instead of pens.\"",
+            "\"When the ground shook, the frame and the drum shook with it, but the heavy weight tended to stay still.\"",
+            "\"By measuring this gap at three or more stations, scientists can pinpoint where the earthquake began, much as you can find a spot on a map where three circles cross.\""
+          ],
+          "answer": 0,
+          "skill": "evidence"
+        },
+        {
+          "q": "What is the main idea of the section \"Measuring Size\"?",
+          "choices": [
+            "Charles Richter built the first seismograph in 1935 with help from Beno Gutenberg.",
+            "The moment magnitude scale is used today because the old Richter scale was always completely wrong.",
+            "A magnitude 7 earthquake shakes the ground much harder than a magnitude 5 earthquake.",
+            "Scientists use seismograms and magnitude scales to tell how much energy a quake released."
+          ],
+          "answer": 3,
+          "skill": "main_idea"
+        },
+        {
+          "q": "What is the central idea of the article?",
+          "choices": [
+            "Early seismographs used heavy weights, pens, and turning paper drums to draw zigzag lines during earthquakes.",
+            "Seismographs record ground shaking, which helps scientists locate earthquakes, measure them, and prepare.",
+            "Earthquakes happen when rocks lock together along a fault and then suddenly slip after stress builds up.",
+            "Charles Richter and Beno Gutenberg created a famous scale in 1935 to compare the sizes of earthquakes."
+          ],
+          "answer": 1,
+          "skill": "main_idea"
+        },
+        {
+          "q": "Why does the author end the article with paragraph 7?",
+          "choices": [
+            "To persuade readers to buy a seismograph and keep it running at home",
+            "To tell a story about a scientist who predicted an earthquake on the exact day",
+            "To admit what seismographs cannot do and explain why their records still matter",
+            "To compare seismographs with the tools that are used to measure storms and floods"
+          ],
+          "answer": 2,
+          "skill": "authors_purpose"
+        },
+        {
+          "q": "Explain how an early seismograph recorded an earthquake. Use at least two details from paragraph 3.",
+          "type": "short",
+          "sampleAnswer": "An early seismograph had a heavy weight with a pen hanging from a frame, and a paper drum turned under the pen. When the ground shook, the frame and drum shook too, but the heavy weight stayed still. So the still pen drew a zigzag line on the moving paper, called a seismogram. On a calm day the line was nearly straight.",
+          "skill": "evidence"
+        }
+      ]
+    },
+    {
+      "id": "q2_racing_the_wave",
+      "title": "Racing the Wave: How Tsunami Warnings Work",
+      "skills": [
+        "content_area_words",
+        "main_idea",
+        "text_structure",
+        "vocab_context",
+        "figurative_language",
+        "authors_purpose",
+        "evidence"
+      ],
+      "body": "An informational article. Paragraphs are numbered.\n\n<b>Racing the Wave: How Tsunami Warnings Work</b>\n\n1 On an ordinary morning at the beach, the sea suddenly pulls back, much farther than any low tide. Fish flop on the wet sand. Curious people walk out to look. This is one of nature's most alarming signals. It can mean that a <b>tsunami</b>, a series of powerful ocean waves, is on its way.\n\n<b>What Triggers a Tsunami?</b>\n2 Most tsunamis are triggered by large earthquakes under the sea floor. When one side of a fault is suddenly thrust upward, it shoves an enormous amount of water up with it. Gravity pulls the water back down, and waves spread out from the spot. Underwater landslides and volcanic eruptions can also cause tsunamis, but earthquakes cause most of them.\n\n3 In the deep ocean, a tsunami does not look dangerous. Its waves may be less than a meter tall, and a ship might not even notice one passing beneath it. Yet the waves race along about as fast as a jet plane. As they reach shallow water near the coast, they slow down, and the water piles up into walls that can be taller than a house. A tsunami is also not just one wave. Several waves can arrive over hours, and the first one is not always the biggest.\n\n<b>Listening for Danger</b>\n4 Because a tsunami can take many hours to cross an ocean, scientists have time to warn people far away, if they act quickly. Warning centers, such as the Pacific Tsunami Warning Center in Hawaii, watch seismograph readings from around the world. When a strong undersea earthquake strikes, computers report its location and magnitude within minutes.\n\n5 But an earthquake alone does not prove that a tsunami has formed. To confirm one, scientists use special buoys. Far out at sea, a sensor resting on the ocean floor measures the weight of the water above it. When a tsunami passes, the water above grows slightly deeper, and the sensor notices the change. It sends a signal to a buoy floating on the surface, and the buoy relays the message by satellite to the warning center.\n\n<b>From Warning to Safety</b>\n6 Once a threat is confirmed, the warning center alerts officials in the region. Sirens wail, phones buzz with alerts, and radio and TV stations interrupt their programs. Communities near the coast begin an evacuation, moving people to high ground or far inland.\n\n7 Technology is only half the answer, though. People near the shore may not have time to wait for an official message, because a tsunami from a nearby earthquake can arrive in minutes. That is why schools in many coastal towns practice a simple rule: if the ground shakes hard or the sea suddenly pulls back, head for high ground right away. After a terrible tsunami struck the Indian Ocean in 2004, countries around that ocean built a new warning system, and they also taught many people the natural warning signs.\n\n8 A tsunami cannot be stopped. But with fast science and well-prepared people, the warning can outrun the wave.",
+      "questions": [
+        {
+          "q": "True or False: In the deep ocean, tsunami waves are usually taller than a house.",
+          "choices": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "skill": "evidence"
+        },
+        {
+          "q": "True or False: The first wave of a tsunami is not always the biggest one.",
+          "choices": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "skill": "evidence"
+        },
+        {
+          "q": "In paragraph 1, the sea pulling back is called \"one of nature's most alarming signals.\" What does alarming mean?",
+          "choices": [
+            "causing fear or worry that danger is near",
+            "making a loud ringing sound, like a clock",
+            "happening slowly over many, many years",
+            "beautiful and pleasant for people to watch"
+          ],
+          "answer": 0,
+          "skill": "vocab_context"
+        },
+        {
+          "q": "In paragraph 2, scientists say an earthquake \"triggered\" a tsunami. What does triggered mean?",
+          "choices": [
+            "measured the size of",
+            "stopped before it formed",
+            "warned people about",
+            "caused to begin"
+          ],
+          "answer": 3,
+          "skill": "content_area_words"
+        },
+        {
+          "q": "Which clue in paragraph 5 best helps a reader understand what a buoy is?",
+          "choices": [
+            "\"resting on the ocean floor\"",
+            "\"floating on the surface\"",
+            "\"by satellite to the warning center\"",
+            "\"does not prove that a tsunami has formed\""
+          ],
+          "answer": 1,
+          "skill": "content_area_words"
+        },
+        {
+          "q": "Which word or phrase in paragraph 4 signals a cause-and-effect relationship?",
+          "choices": [
+            "such as",
+            "around the world",
+            "Because",
+            "within minutes"
+          ],
+          "answer": 2,
+          "skill": "text_structure"
+        },
+        {
+          "q": "How is the article mainly organized?",
+          "choices": [
+            "In order, from what triggers a tsunami, to how it is detected, to how people get safe",
+            "As a comparison of tsunamis in the Pacific Ocean and tsunamis in the Indian Ocean",
+            "As a list of reasons that tsunamis are more dangerous than hurricanes and tornadoes",
+            "As a description of one tsunami that struck the beaches of Hawaii in a single morning"
+          ],
+          "answer": 0,
+          "skill": "text_structure"
+        },
+        {
+          "q": "Paragraph 3 says the water \"piles up into walls.\" What does this metaphor mean?",
+          "choices": [
+            "People build stone walls along the beach to stop the water.",
+            "The water knocks down the walls of houses near the shore.",
+            "The water freezes into hard ice when it reaches the coast.",
+            "The water rises into tall, steep waves that look solid."
+          ],
+          "answer": 3,
+          "skill": "figurative_language"
+        },
+        {
+          "q": "The article ends, \"the warning can outrun the wave.\" What does the author mean?",
+          "choices": [
+            "Warning centers send fast runners to the beach to race the waves to shore.",
+            "Warnings can reach people before the waves do, giving them time to escape.",
+            "Tsunami waves grow tired and slow down before they ever reach the coast.",
+            "A warning makes a tsunami smaller, so the wave moves more slowly than before."
+          ],
+          "answer": 1,
+          "skill": "figurative_language"
+        },
+        {
+          "q": "Which sentence best explains why people near the shore should not wait for an official warning?",
+          "choices": [
+            "\"Because a tsunami can take many hours to cross an ocean, scientists have time to warn people far away, if they act quickly.\"",
+            "\"After a terrible tsunami struck the Indian Ocean in 2004, countries around that ocean built a new warning system, and they also taught many people the natural warning signs.\"",
+            "\"People near the shore may not have time to wait for an official message, because a tsunami from a nearby earthquake can arrive in minutes.\"",
+            "\"Sirens wail, phones buzz with alerts, and radio and TV stations interrupt their programs.\""
+          ],
+          "answer": 2,
+          "skill": "evidence"
+        },
+        {
+          "q": "Why does the author begin the article with a scene of the sea pulling back at a beach?",
+          "choices": [
+            "To grab readers' interest and introduce one natural warning sign of a tsunami",
+            "To persuade readers to collect fish from the sand when the tide is very low",
+            "To explain how warning centers use buoys to measure the depth of the water far out at sea",
+            "To show that tsunamis only happen at beaches where many people are visiting"
+          ],
+          "answer": 0,
+          "skill": "authors_purpose"
+        },
+        {
+          "q": "What is the central idea of the article?",
+          "choices": [
+            "Most tsunamis are triggered by large, sudden earthquakes that happen deep under the sea floor.",
+            "Tsunami buoys send messages by satellite to warning centers such as the one in Hawaii.",
+            "A terrible tsunami in 2004 led countries to build a warning system in the Indian Ocean.",
+            "Fast warning systems and well-prepared people work together to save lives from tsunamis."
+          ],
+          "answer": 3,
+          "skill": "main_idea"
+        },
+        {
+          "q": "Describe what happens between a strong undersea earthquake and people reaching high ground. Use at least three details from the article.",
+          "type": "short",
+          "sampleAnswer": "First, seismographs detect the earthquake, and computers report where it was and its magnitude within minutes. Next, a sensor on the ocean floor notices that the water above it has grown deeper and sends a signal to a buoy, which relays it by satellite to the warning center. Then the center alerts officials, sirens and phone alerts go off, and communities evacuate to high ground or inland.",
+          "skill": "evidence"
+        }
+      ]
+    },
+    {
+      "id": "q2_life_of_a_hurricane",
+      "title": "The Life of a Hurricane",
+      "skills": [
+        "content_area_words",
+        "main_idea",
+        "text_structure",
+        "figurative_language",
+        "vocab_context",
+        "authors_purpose",
+        "evidence"
+      ],
+      "body": "An informational article. Paragraphs are numbered.\n\n<b>The Life of a Hurricane</b>\n\n1 From space, a hurricane looks like a giant pinwheel of white clouds turning slowly over the blue ocean. Up close, it is one of the most powerful storms on Earth. Its winds can tear roofs from houses, and its rain can flood whole cities. In the western Pacific Ocean, near Taiwan and Japan, the same kind of storm is called a <b>typhoon</b>. Yet every one of these storms begins with something calm: warm water.\n\n<b>Fuel from the Sea</b>\n2 Hurricanes form over tropical oceans where the surface water is at least about 26°C (80°F). The warm water heats the air above it, and the warm, moist air rises. As it rises, it cools, and its water vapor turns into towering clouds. This change releases heat, which makes the air rise even faster. The rising air leaves behind an area of low pressure near the sea, so more warm, moist air rushes in to take its place. The cycle repeats again and again. Warm water is the storm's fuel.\n\n3 Because Earth is spinning, the rushing air does not flow straight in. It curves, and the whole storm begins to turn. North of the equator, hurricanes spin counterclockwise.\n\n<b>Growing Up: Stages of a Storm</b>\n4 Scientists name the stages of a growing storm by its wind speed. A cluster of thunderstorms with light winds is a <b>tropical disturbance</b>. When its winds begin to circle around a center, it becomes a <b>tropical depression</b>. When its steady winds reach 39 miles per hour (63 km/h), it becomes a <b>tropical storm</b> and is given a name. Finally, at 74 miles per hour (119 km/h), it becomes a <b>hurricane</b>.\n\n5 A grown hurricane has a strange heart. At its center is the <b>eye</b>, an area of light winds and sometimes even blue sky. Around the eye is a ring of tall clouds called the <b>eyewall</b>, where the strongest winds roar.\n\n<b>Sorting Storms by Strength</b>\n6 To describe a hurricane's strength, forecasters use the Saffir-Simpson Hurricane Wind Scale. It sorts hurricanes into five categories based on their steady wind speed. A Category 1 storm has winds of 74 to 95 miles per hour and can damage roofs and snap tree branches. A Category 5 storm has winds of 157 miles per hour or more and can destroy well-built homes. Storms of Category 3 or higher are called major hurricanes.\n\n7 The scale has one important limit: it measures only wind. A \"weak\" Category 1 storm that moves slowly can still drop enough rain to cause widespread flooding, and any hurricane can push dangerous ocean water onto land. Forecasters warn that people should never judge a storm by its category alone.\n\n<b>The End of the Storm</b>\n8 A hurricane cannot live without warm water. When it moves over land or cooler seas, it loses its fuel, and it eventually weakens. Meanwhile, satellites and special airplanes track every hurricane, so forecasters can warn people in its path days ahead.",
+      "questions": [
+        {
+          "q": "True or False: The Saffir-Simpson scale measures how much rain a hurricane drops.",
+          "choices": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "skill": "evidence"
+        },
+        {
+          "q": "True or False: A storm is given a name when its steady winds reach 39 miles per hour.",
+          "choices": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "skill": "evidence"
+        },
+        {
+          "q": "Which heading would best help a reader find the stages a growing storm goes through on its way to becoming a hurricane?",
+          "choices": [
+            "\"Fuel from the Sea\"",
+            "\"Growing Up: Stages of a Storm\"",
+            "\"Sorting Storms by Strength\"",
+            "\"The End of the Storm\""
+          ],
+          "answer": 1,
+          "skill": "content_area_words"
+        },
+        {
+          "q": "Based on paragraph 5, what is the eyewall?",
+          "choices": [
+            "the calm center of a hurricane, where the sky may be blue",
+            "the warm ocean water that gives a hurricane its energy",
+            "the ring of tall clouds around the eye, with the strongest winds",
+            "the satellites and airplanes that track a hurricane's path"
+          ],
+          "answer": 2,
+          "skill": "content_area_words"
+        },
+        {
+          "q": "In paragraph 6, the scale \"sorts hurricanes into five categories.\" What does category mean?",
+          "choices": [
+            "a group of things sorted by a shared feature",
+            "a warning telling people to leave their homes",
+            "a machine that measures how fast wind blows",
+            "the name that is given to a tropical storm"
+          ],
+          "answer": 0,
+          "skill": "content_area_words"
+        },
+        {
+          "q": "How is paragraph 2 mainly organized?",
+          "choices": [
+            "Compare and contrast: warm tropical oceans are compared with cold seas near the poles",
+            "Problem and solution: forecasters find ways to keep warm, moist air from rising",
+            "Description: it tells how a hurricane's clouds look to astronauts watching from space",
+            "Cause and effect: warm water heats air, which rises and pulls in more air in a cycle"
+          ],
+          "answer": 3,
+          "skill": "text_structure"
+        },
+        {
+          "q": "\"A grown hurricane has a strange heart.\" What does the author mean by heart?",
+          "choices": [
+            "a feeling of kindness that some storms seem to show",
+            "the center of the storm, which is calm, unlike the rest",
+            "the place in the ocean where the storm first formed",
+            "the strongest winds, which beat like a drumming pulse"
+          ],
+          "answer": 1,
+          "skill": "figurative_language"
+        },
+        {
+          "q": "Paragraph 1 says a hurricane \"looks like a giant pinwheel\" from space. What does this simile help readers picture?",
+          "choices": [
+            "It is a small, harmless storm, like a child's toy.",
+            "It is light enough for the wind to blow it away.",
+            "Its clouds spiral around a center as the storm turns.",
+            "It moves across the sea in a perfectly straight line."
+          ],
+          "answer": 2,
+          "skill": "figurative_language"
+        },
+        {
+          "q": "Which detail best supports the warning that people \"should never judge a storm by its category alone\"?",
+          "choices": [
+            "A slow Category 1 storm can still drop enough rain to cause widespread flooding.",
+            "Storms that reach Category 3 or higher on the scale are called major hurricanes.",
+            "A Category 5 storm, with winds of 157 miles per hour or more, can destroy homes.",
+            "The scale sorts hurricanes into five categories based on their steady wind speed."
+          ],
+          "answer": 0,
+          "skill": "evidence"
+        },
+        {
+          "q": "In paragraph 7, what does widespread mean in \"widespread flooding\"?",
+          "choices": [
+            "lasting only a short time",
+            "happening deep underground",
+            "caused only by seawater",
+            "covering a large area"
+          ],
+          "answer": 3,
+          "skill": "vocab_context"
+        },
+        {
+          "q": "Why does the author include paragraph 7?",
+          "choices": [
+            "To persuade forecasters to stop using the Saffir-Simpson scale",
+            "To warn that a storm's category does not show every danger it brings",
+            "To explain why Category 1 storms are more dangerous than Category 5",
+            "To describe what the eye of a hurricane looks like from an airplane"
+          ],
+          "answer": 1,
+          "skill": "authors_purpose"
+        },
+        {
+          "q": "What is the central idea of the article?",
+          "choices": [
+            "The eye of a hurricane is calm, but the eyewall around it has the storm's strongest winds.",
+            "Storms near Taiwan and Japan are called typhoons, but storms near America are hurricanes.",
+            "Hurricanes grow from warm ocean water through stages, and forecasters rate and track them.",
+            "A Category 5 hurricane has winds of 157 miles per hour or more and can destroy homes."
+          ],
+          "answer": 2,
+          "skill": "main_idea"
+        },
+        {
+          "q": "Explain why a hurricane weakens when it moves over land. Use details from paragraphs 2 and 8.",
+          "type": "short",
+          "sampleAnswer": "A hurricane gets its energy from warm ocean water. The warm water heats the air, the moist air rises and forms clouds, and more air rushes in, so warm water is the storm's fuel. Over land there is no warm water, so the hurricane loses its fuel and eventually weakens.",
+          "skill": "evidence"
+        }
+      ]
+    },
+    {
+      "id": "q2_when_the_sea_comes_ashore",
+      "title": "When the Sea Comes Ashore: Storm Surge",
+      "skills": [
+        "content_area_words",
+        "main_idea",
+        "text_structure",
+        "vocab_context",
+        "figurative_language",
+        "authors_purpose",
+        "evidence"
+      ],
+      "body": "A cause-and-effect article. Paragraphs are numbered.\n\n<b>When the Sea Comes Ashore: Storm Surge</b>\n\n1 When people think of hurricanes, they usually picture howling winds. But for people who live along the coast, the greatest danger often comes from the sea itself. It is called <b>storm surge</b>: an abnormal rise of seawater pushed onto land by a storm. In many hurricanes, storm surge has caused more deaths than the wind.\n\n<b>Why the Water Rises</b>\n2 The main cause of storm surge is wind. As a hurricane's powerful winds blow toward the shore for hours, they push the ocean's surface water ahead of them. The water has nowhere to go but up and onto the land. Low air pressure at the center of the storm also lets the sea bulge upward a little, adding to the rise.\n\n3 Several conditions can make a surge even higher. A shallow, gently sloping sea floor near the coast is one. In deep water, some of the pushed water can flow away underneath, but over a shallow sea floor it has no room to escape, so it piles up. Timing matters too. If a surge arrives at high tide, the two add together. Finally, a larger, slower storm pushes water for a longer time across a wider area.\n\n<b>What the Surge Does</b>\n4 As a result of these forces, the sea can rise several meters in just a few hours and rush far inland. Moving water is extremely heavy. Even water that is only knee-deep can knock an adult off their feet, and deeper water can sweep cars away. Waves riding on top of the surge batter buildings, crack foundations, and wash away roads and bridges. Because seawater is salty, it can also ruin farmland and pollute supplies of fresh water.\n\n5 The consequences can last long after the storm. Once the water drains away, it often leaves behind mud, broken trees, and damaged homes that take months or years to repair.\n\n<b>Staying Safe</b>\n6 Because storm surge is so dangerous, many coastal communities draw maps of <b>evacuation zones</b>, the areas that could flood and should be emptied first. Forecasters in some countries now issue special storm surge warnings that show how high the water may rise. Safety experts sum up the plan in a few words: \"Run from water, hide from wind.\" In other words, if you live where the surge could reach, leave before the storm arrives. If you live safely inland, shelter in a strong building away from windows.\n\n7 A hurricane's wind may be the loudest part of the storm, but its surge is often the deadliest. Understanding why the sea rises can help families make the decision that saves lives: getting out of the water's way.",
+      "questions": [
+        {
+          "q": "True or False: Low air pressure is the main cause of storm surge.",
+          "choices": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "skill": "evidence"
+        },
+        {
+          "q": "True or False: A surge that arrives at high tide rises higher than it would at low tide.",
+          "choices": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "skill": "evidence"
+        },
+        {
+          "q": "Which words from paragraph 1 define the content-area term storm surge?",
+          "choices": [
+            "\"an abnormal rise of seawater pushed onto land by a storm\"",
+            "\"for people who live along the coast, the greatest danger often comes from the sea itself\"",
+            "\"In many hurricanes, storm surge has caused more deaths than the wind\"",
+            "\"When people think of hurricanes, they usually picture howling winds\""
+          ],
+          "answer": 0,
+          "skill": "content_area_words"
+        },
+        {
+          "q": "Based on paragraph 6, what are evacuation zones?",
+          "choices": [
+            "strong buildings where people hide from the wind",
+            "maps that show how fast a hurricane is moving",
+            "parts of the ocean where hurricanes first form",
+            "areas that could flood and should be emptied first"
+          ],
+          "answer": 3,
+          "skill": "content_area_words"
+        },
+        {
+          "q": "\"The consequences can last long after the storm.\" What does consequences mean?",
+          "choices": [
+            "warnings given before an event",
+            "results that follow an event",
+            "reasons that an event happens",
+            "people who are hurt by an event"
+          ],
+          "answer": 1,
+          "skill": "vocab_context"
+        },
+        {
+          "q": "How is the section \"Why the Water Rises\" mainly organized?",
+          "choices": [
+            "Sequence: it lists the steps a family should follow to evacuate before a storm",
+            "Compare and contrast: it compares a hurricane's wind with an earthquake's shaking",
+            "Cause and effect: it explains what makes the sea rise and what makes it rise higher",
+            "Problem and solution: it describes how engineers build tall walls to hold back the sea"
+          ],
+          "answer": 2,
+          "skill": "text_structure"
+        },
+        {
+          "q": "Which phrase in paragraph 4 signals that the paragraph will describe effects?",
+          "choices": [
+            "\"As a result of\"",
+            "\"Even water that\"",
+            "\"only knee-deep\"",
+            "\"riding on top of\""
+          ],
+          "answer": 0,
+          "skill": "text_structure"
+        },
+        {
+          "q": "According to paragraph 3, why does a shallow sea floor make a surge higher?",
+          "choices": [
+            "Shallow water is warmer, so it gives the storm more fuel to grow.",
+            "Shallow water has more waves, and the waves slow the storm down.",
+            "The sea floor pushes the water back out toward the deeper ocean.",
+            "The pushed water has no room to escape underneath, so it piles up."
+          ],
+          "answer": 3,
+          "skill": "evidence"
+        },
+        {
+          "q": "Paragraph 4 says \"Waves riding on top of the surge batter buildings.\" What do these words suggest?",
+          "choices": [
+            "The waves carry surfers and small boats safely over the buildings.",
+            "The waves are carried in on the high water and pound buildings hard.",
+            "The waves gently wash the buildings clean once the storm has passed.",
+            "The waves stay far out at sea and never reach the buildings on land."
+          ],
+          "answer": 1,
+          "skill": "figurative_language"
+        },
+        {
+          "q": "Why does the author include the saying \"Run from water, hide from wind\"?",
+          "choices": [
+            "To show that wind is more dangerous than water in every storm",
+            "To entertain readers with a funny rhyme about bad weather",
+            "To give readers a short, easy-to-remember safety rule",
+            "To explain how forecasters measure the height of a surge"
+          ],
+          "answer": 2,
+          "skill": "authors_purpose"
+        },
+        {
+          "q": "What is the author's main purpose for writing this article?",
+          "choices": [
+            "To inform readers about what causes storm surge, what it does, and how to stay safe",
+            "To entertain readers with the story of a family who escaped a rising sea",
+            "To persuade readers to move away from the coast and live far inland",
+            "To compare storm surges with the tsunamis that are caused by earthquakes under the sea floor"
+          ],
+          "answer": 0,
+          "skill": "authors_purpose"
+        },
+        {
+          "q": "What is the central idea of the article?",
+          "choices": [
+            "Seawater that floods farmland can ruin the crops there and pollute supplies of fresh drinking water.",
+            "Forecasters in some countries now issue special warnings that show how high the water may rise.",
+            "A surge that arrives at high tide adds to the tide, so the water rises even higher on the land.",
+            "Storm surge, caused mostly by wind pushing the sea ashore, is often a hurricane's deadliest danger."
+          ],
+          "answer": 3,
+          "skill": "main_idea"
+        },
+        {
+          "q": "Explain two conditions that can make a storm surge higher, and tell why each one matters. Use details from the article.",
+          "type": "short",
+          "sampleAnswer": "One condition is a shallow, gently sloping sea floor. The pushed water cannot flow away underneath, so it piles up higher. Another condition is a surge arriving at high tide, because the tide and the surge add together. A larger, slower storm also matters because it pushes water for a longer time over a wider area.",
+          "skill": "evidence"
+        }
+      ]
+    },
+    {
+      "id": "q2_buildings_that_bend",
+      "title": "Buildings That Bend but Don't Break",
+      "skills": [
+        "content_area_words",
+        "main_idea",
+        "text_structure",
+        "figurative_language",
+        "vocab_context",
+        "authors_purpose",
+        "evidence"
+      ],
+      "body": "A problem-and-solution article. Paragraphs are numbered.\n\n<b>Buildings That Bend but Don't Break</b>\n\n1 \"Earthquakes don't hurt people; buildings do.\" Engineers often repeat this saying. During a strong earthquake, the shaking ground itself rarely injures anyone. The real danger comes when walls crack, ceilings fall, and buildings collapse. So engineers have asked an important question: how can we build homes, schools, and towers that stay standing when the ground shakes?\n\n<b>The Problem: Shaking Sideways</b>\n2 Most buildings are designed to hold up weight that pushes straight down, like the weight of floors, furniture, and people. An earthquake adds a different kind of force. Seismic waves shove the ground back and forth, and this lateral, or sideways, motion shakes the building from below. A stiff, heavy building made of brick or stone cannot bend, so it cracks. Tall buildings can also sway farther and farther with each shake, like a playground swing pushed at just the right moment.\n\n<b>Solution 1: A Strong Foundation</b>\n3 Safety begins at the bottom. A building's <b>foundation</b> is the base that connects it to the ground. Soft, wet soil can shake like jelly in an earthquake, so engineers drive long steel or concrete columns called <b>piles</b> deep into the earth until they reach firmer layers. The building is anchored to these piles, so it stays in place instead of sinking or tipping over.\n\n<b>Solution 2: Base Isolation</b>\n4 Some of the cleverest buildings are barely attached to the ground at all. In a system called <b>base isolation</b>, the building rests on thick pads made of layers of rubber and steel. When the ground moves sideways, the flexible pads bend and soak up much of the motion, so the building above moves far less than the ground beneath it. It is a little like standing on a skateboard: if someone yanks the floor under you back and forth, the wheels roll, and you stay mostly still. Hospitals and emergency centers often use base isolation because they must keep working after a disaster.\n\n<b>Solution 3: Bracing and Balancing</b>\n5 Engineers also strengthen buildings from the inside. Steel braces shaped like the letter X keep walls from leaning, and thick concrete walls help resist sideways pushes. Some skyscrapers have a giant weight near the top that swings against the building's sway and calms it. Taipei 101 in Taiwan has one of the most famous: a steel ball that weighs more than 600 metric tons, hanging inside the tower like a huge pendulum.\n\n<b>Older Buildings</b>\n6 Many cities still have buildings constructed prior to modern safety rules. Rather than tear them all down, engineers can <b>retrofit</b> them, which means modifying them with new features such as braces or stronger foundations. Regular maintenance matters too, since rusted steel and cracked concrete are weaker.\n\n7 No building can be completely earthquake-proof. But by combining strong foundations, flexible bases, and smart bracing, engineers can help buildings bend instead of break and keep the people inside safe.",
+      "questions": [
+        {
+          "q": "True or False: Base isolation pads are made only of rubber.",
+          "choices": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "skill": "evidence"
+        },
+        {
+          "q": "True or False: Taipei 101 has a heavy steel ball that helps calm the tower's sway.",
+          "choices": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "skill": "evidence"
+        },
+        {
+          "q": "In paragraph 2, what does lateral mean, and which clue shows it?",
+          "choices": [
+            "downward; the phrase \"pushes straight down\" shows it",
+            "sideways; the words \"or sideways\" right after it show it",
+            "deep; the phrase \"deep into the earth\" in paragraph 3 shows it",
+            "heavy; the phrase \"stiff, heavy building\" later in the paragraph shows it"
+          ],
+          "answer": 1,
+          "skill": "content_area_words"
+        },
+        {
+          "q": "Based on paragraph 6, what does it mean to retrofit a building?",
+          "choices": [
+            "to tear down an old building and put up a new one",
+            "to inspect a new building before people move in",
+            "to add new safety features to an older building",
+            "to measure how far a tall building sways in wind"
+          ],
+          "answer": 2,
+          "skill": "content_area_words"
+        },
+        {
+          "q": "\"The building is anchored to these piles.\" What does anchored mean?",
+          "choices": [
+            "firmly attached so it cannot easily move",
+            "built to float just above the ground",
+            "painted to keep the steel from rusting",
+            "allowed to sway freely back and forth"
+          ],
+          "answer": 0,
+          "skill": "vocab_context"
+        },
+        {
+          "q": "How is the article mainly organized?",
+          "choices": [
+            "Sequence: it tells, in order, how one skyscraper in Taiwan was planned and built",
+            "Compare and contrast: it compares buildings made of brick with buildings made of wood and stone",
+            "Cause and effect: it explains why earthquakes happen more often in some regions",
+            "Problem and solution: it explains how earthquakes harm buildings and ways to prevent it"
+          ],
+          "answer": 3,
+          "skill": "text_structure"
+        },
+        {
+          "q": "What is the most likely reason the author uses the headings \"Solution 1,\" \"Solution 2,\" and \"Solution 3\"?",
+          "choices": [
+            "To show the exact order in which engineers invented each of the solutions over time",
+            "To make clear that each section explains a different way to solve the problem",
+            "To rank the solutions from the most expensive to the least expensive",
+            "To show that each solution works in only one country, such as Taiwan"
+          ],
+          "answer": 1,
+          "skill": "text_structure"
+        },
+        {
+          "q": "In paragraph 4, the author compares a base-isolated building to a person standing on a skateboard. How are the two alike?",
+          "choices": [
+            "Both roll quickly to a safer place as soon as the ground begins to shake.",
+            "Both must be pushed at just the right moment to keep them from falling over.",
+            "Something underneath moves with the ground, so what is on top stays mostly still.",
+            "Both are held so firmly to the ground that they cannot move in any direction."
+          ],
+          "answer": 2,
+          "skill": "figurative_language"
+        },
+        {
+          "q": "The saying in paragraph 1, \"Earthquakes don't hurt people; buildings do,\" is not completely literal. What point does it make?",
+          "choices": [
+            "Most earthquake injuries come from buildings that fail, not the shaking.",
+            "Buildings attack the people inside them on purpose whenever the ground begins to shake.",
+            "Earthquakes are harmless, so people do not need to prepare for them.",
+            "Engineers cause earthquakes when they build towers that are too tall."
+          ],
+          "answer": 0,
+          "skill": "figurative_language"
+        },
+        {
+          "q": "Which sentence best supports the idea that base isolation helps a community after an earthquake?",
+          "choices": [
+            "\"Some of the cleverest buildings are barely attached to the ground at all.\"",
+            "\"When the ground moves sideways, the flexible pads bend and soak up much of the motion, so the building above moves far less than the ground beneath it.\"",
+            "\"In a system called base isolation, the building rests on thick pads made of layers of rubber and steel.\"",
+            "\"Hospitals and emergency centers often use base isolation because they must keep working after a disaster.\""
+          ],
+          "answer": 3,
+          "skill": "evidence"
+        },
+        {
+          "q": "What is the author's main purpose for writing this article?",
+          "choices": [
+            "To persuade readers to move to a city with newer, safer buildings",
+            "To explain how engineers design buildings that can survive earthquakes",
+            "To entertain readers with a story about a skyscraper in Taiwan",
+            "To compare the earthquakes in Taiwan with the earthquakes in other places"
+          ],
+          "answer": 1,
+          "skill": "authors_purpose"
+        },
+        {
+          "q": "What is the central idea of the article?",
+          "choices": [
+            "Taipei 101 has a steel ball of more than 600 metric tons that swings inside the tower like a pendulum.",
+            "Brick and stone buildings are stiff and heavy, so they crack when the ground shakes from side to side.",
+            "Engineers protect people by giving buildings strong foundations, flexible bases, and strong bracing.",
+            "Hospitals and emergency centers often use base isolation so they can keep working after a disaster."
+          ],
+          "answer": 2,
+          "skill": "main_idea"
+        },
+        {
+          "q": "Choose two solutions from the article. Explain how each one helps a building survive an earthquake.",
+          "type": "short",
+          "sampleAnswer": "One solution is a strong foundation. Engineers drive long piles deep into the earth until they reach firmer layers, and the building is anchored to them, so it does not sink or tip over in shaking soft soil. Another is base isolation. The building rests on pads of rubber and steel that bend and soak up the sideways motion, so the building moves much less than the ground.",
+          "skill": "evidence"
+        }
+      ]
+    },
+    {
+      "id": "q2_two_spinning_storms",
+      "title": "Two Spinning Storms: Hurricanes and Tornadoes",
+      "skills": [
+        "text_structure",
+        "content_area_words",
+        "main_idea",
+        "figurative_language",
+        "authors_purpose",
+        "evidence"
+      ],
+      "body": "A compare-and-contrast article. Paragraphs are numbered.\n\n<b>Two Spinning Storms: Hurricanes and Tornadoes</b>\n\n1 Hurricanes and tornadoes are both spinning storms with dangerous winds, and both can leave a path of destruction behind them. Because of this, people sometimes mix them up. But if you could watch each one from a safe distance, you would discover that they are very different storms.\n\n<b>Where They Form</b>\n2 Hurricanes form over warm tropical oceans. They draw their energy from warm, moist air rising off the sea, and they weaken soon after they move over land. Tornadoes, on the other hand, almost always form over land. Most grow out of powerful thunderstorms, when winds blowing at different speeds and in different directions set the air spinning. A spinning column of air then stretches down from the storm cloud until it touches the ground. Tornadoes happen in many parts of the world, but the central United States has more of them than anywhere else.\n\n<b>Size and Lifespan</b>\n3 The biggest difference is size. A hurricane is enormous. Its clouds can stretch hundreds of kilometers across, and a large one could cover all of Taiwan at once. A tornado is tiny by comparison. Most are no more than a few hundred meters wide, narrow enough that one house can be destroyed while the house across the street is barely touched.\n\n4 The two storms also last for very different lengths of time. A hurricane can churn for days, sometimes more than a week, and travel thousands of kilometers. Most tornadoes last only a few minutes, although a rare one may stay on the ground for an hour or more.\n\n<b>Wind and Warnings</b>\n5 A hurricane's winds blow at least 74 miles per hour, and forecasters rate its strength from Category 1 to 5 by measuring wind speed. The strongest tornadoes spin even faster, with winds that can top 200 miles per hour. Tornadoes are rated on a different scale, the Enhanced Fujita (EF) Scale, from EF0 to EF5. Because a tornado's winds are so hard to measure directly, scientists usually assign the rating after they study the damage it left behind.\n\n6 Warnings are different, too. Because a hurricane moves slowly and can be tracked by satellites for days, forecasters can warn people days ahead, giving them time to evacuate from areas near the coast. A tornado forms quickly, so a warning often comes only minutes before it strikes. When a tornado warning sounds, people should go at once to a small room without windows on the lowest floor of a sturdy building.\n\n<b>A Surprising Connection</b>\n7 The two storms are not complete strangers. When a hurricane moves onto land, its thunderstorms sometimes produce tornadoes.\n\n8 In the world of storms, a hurricane is a marathon runner and a tornado is a sprinter. Knowing the difference helps people choose the right way to stay safe.",
+      "questions": [
+        {
+          "q": "True or False: Tornadoes almost always form over land.",
+          "choices": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "skill": "evidence"
+        },
+        {
+          "q": "True or False: Forecasters can usually warn people about a tornado several days ahead.",
+          "choices": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "skill": "evidence"
+        },
+        {
+          "q": "How is this article mainly organized?",
+          "choices": [
+            "Compare and contrast: it shows how hurricanes and tornadoes are alike and different",
+            "Sequence: it follows one hurricane from the day it forms until it fades away",
+            "Problem and solution: it explains how scientists are learning to stop spinning storms",
+            "Description: it describes the damage that one tornado caused in the United States"
+          ],
+          "answer": 0,
+          "skill": "text_structure"
+        },
+        {
+          "q": "Which phrase in paragraph 2 signals a contrast?",
+          "choices": [
+            "\"Most grow out of\"",
+            "\"then stretches down\"",
+            "\"in many parts of\"",
+            "\"on the other hand\""
+          ],
+          "answer": 3,
+          "skill": "text_structure"
+        },
+        {
+          "q": "According to the article, how are hurricanes and tornadoes alike?",
+          "choices": [
+            "Both form over warm tropical oceans.",
+            "Both are spinning storms with dangerous winds.",
+            "Both usually last for several days.",
+            "Both are rated on the Enhanced Fujita Scale."
+          ],
+          "answer": 1,
+          "skill": "text_structure"
+        },
+        {
+          "q": "Based on paragraph 5, how is a tornado usually given its rating on the EF Scale?",
+          "choices": [
+            "by measuring the ocean temperature beneath it",
+            "by counting the minutes it stayed on the ground",
+            "by studying the damage it left behind",
+            "by measuring its width with weather satellites"
+          ],
+          "answer": 2,
+          "skill": "content_area_words"
+        },
+        {
+          "q": "The heading \"Size and Lifespan\" tells what the section is about. Based on paragraph 4, what does lifespan mean?",
+          "choices": [
+            "how long something lasts from beginning to end",
+            "how wide something is from one side to the other",
+            "how fast something spins around its center",
+            "how far something travels across the land"
+          ],
+          "answer": 0,
+          "skill": "content_area_words"
+        },
+        {
+          "q": "\"In the world of storms, a hurricane is a marathon runner and a tornado is a sprinter.\" What does this metaphor mean?",
+          "choices": [
+            "A hurricane always moves across the land faster than a tornado can.",
+            "A tornado always follows a hurricane, the way a runner follows a leader.",
+            "Hurricanes and tornadoes race each other to see which storm is stronger.",
+            "A hurricane lasts long and goes far, but a tornado is short and intense."
+          ],
+          "answer": 3,
+          "skill": "figurative_language"
+        },
+        {
+          "q": "\"The two storms are not complete strangers.\" What does the author mean?",
+          "choices": [
+            "People have never seen the two kinds of storms at the same time.",
+            "The two kinds of storms are connected because one can produce the other.",
+            "Hurricanes and tornadoes always appear together in the same place.",
+            "Scientists cannot tell the two kinds of storms apart from each other."
+          ],
+          "answer": 1,
+          "skill": "figurative_language"
+        },
+        {
+          "q": "Which sentence best explains why people get more warning time for a hurricane than for a tornado?",
+          "choices": [
+            "\"A hurricane's winds blow at least 74 miles per hour, and forecasters rate its strength from Category 1 to 5 by measuring wind speed.\"",
+            "\"A hurricane can churn for days, sometimes more than a week, and travel thousands of kilometers.\"",
+            "\"Because a hurricane moves slowly and can be tracked by satellites for days, forecasters can warn people days ahead, giving them time to evacuate from areas near the coast.\"",
+            "\"When a hurricane moves onto land, its thunderstorms sometimes produce tornadoes.\""
+          ],
+          "answer": 2,
+          "skill": "evidence"
+        },
+        {
+          "q": "Why does the author include the safety advice in paragraph 6?",
+          "choices": [
+            "To show that the differences between the storms change how people should stay safe",
+            "To persuade readers to move far away from the places where tornadoes are most common",
+            "To explain how scientists use satellites to find tornadoes before they form",
+            "To entertain readers with an exciting story about hiding from a tornado"
+          ],
+          "answer": 0,
+          "skill": "authors_purpose"
+        },
+        {
+          "q": "What is the central idea of the article?",
+          "choices": [
+            "The central United States has more tornadoes than any other place in the world.",
+            "A large hurricane can stretch hundreds of kilometers across and could cover all of Taiwan at one time.",
+            "Tornadoes are rated on the EF Scale after scientists study the damage they left behind.",
+            "Hurricanes and tornadoes both spin, but they differ in where they form, size, length, and warnings."
+          ],
+          "answer": 3,
+          "skill": "main_idea"
+        },
+        {
+          "q": "Explain two differences between hurricanes and tornadoes. Use details from two different sections of the article.",
+          "type": "short",
+          "sampleAnswer": "First, they form in different places: hurricanes form over warm tropical oceans, but tornadoes almost always form over land from thunderstorms. Second, they are very different sizes: a hurricane can be hundreds of kilometers across, while most tornadoes are only a few hundred meters wide. Also, hurricanes can be tracked for days, but tornado warnings often come only minutes ahead.",
+          "skill": "evidence"
+        }
+      ]
+    },
+    {
+      "id": "q2_krafft_volcano_chasers",
+      "title": "Katia and Maurice Krafft: The Volcano Chasers",
+      "skills": [
+        "text_structure",
+        "content_area_words",
+        "main_idea",
+        "figurative_language",
+        "vocab_context",
+        "authors_purpose",
+        "evidence"
+      ],
+      "body": "A biography. Paragraphs are numbered.\n\n<b>Katia and Maurice Krafft: The Volcano Chasers</b>\n\n1 Most people run away from an erupting volcano. Katia and Maurice Krafft ran toward them. For about twenty years, this French couple of volcanologists traveled the world to watch, photograph, and film eruptions up close. Their pictures thrilled audiences, but their greatest gift was a lesson that saved lives.\n\n<b>Two Volcano Lovers</b>\n2 Katia was born in 1942 and Maurice in 1946, both in the Alsace region of eastern France. Each became fascinated by volcanoes while still young. They met as students at the University of Strasbourg and married in 1970. Soon they set off together to study volcanoes wherever the earth was erupting.\n\n<b>Life at the Edge</b>\n3 For the Kraffts, an erupting volcano was a magnet that pulled them across oceans. They visited eruptions on several continents, often getting closer than almost anyone else dared. Katia became known for her photographs, and Maurice for his films. Together they wrote books, gave talks, and made movies that showed people what an eruption really looks like: glowing fountains, rivers of lava, and boiling clouds of ash.\n\n<b>A Tragedy Changes Their Mission</b>\n4 In November 1985, a volcano called Nevado del Ruiz erupted in Colombia. The eruption melted snow and ice on the mountain's top, and the water mixed with ash and rock to form fast-moving mudflows. Hours later, the mudflows buried the town of Armero, far down the valley. More than 20,000 people died. Scientists had warned that the volcano was dangerous, but the warnings did not lead to an evacuation in time.\n\n5 The disaster changed the Kraffts. They decided that their films could do more than amaze people; they could teach them. Working with an international group of scientists, they helped make a video that showed, clearly and frighteningly, what volcanic dangers look like. The idea was simple: if officials and villagers could see the danger with their own eyes, they would be more likely to take warnings seriously.\n\n<b>The Last Eruption</b>\n6 In June 1991, the Kraffts traveled to Mount Unzen in Japan to film its eruption. On June 3, a <b>pyroclastic flow</b>, a fast avalanche of hot gas, ash, and rock, rushed down the mountain and swept over the place where they were standing. The Kraffts were among more than forty people who were killed that day.\n\n<b>A Lasting Legacy</b>\n7 Their work did not end with them. That same spring, another volcano, Mount Pinatubo in the Philippines, was showing signs that it would erupt. The Kraffts' video was shown to officials and people living near the mountain. Many people who watched it understood the danger and agreed to leave. On June 15, 1991, just twelve days after the Kraffts died, Pinatubo erupted in one of the largest eruptions of the twentieth century. Because so many people had already evacuated, many thousands of lives were saved.\n\n8 Today, the Kraffts' photographs and films are still used to teach people about volcanoes. Their story shows that understanding danger is the first step toward escaping it.",
+      "questions": [
+        {
+          "q": "True or False: The Kraffts died during the eruption of Mount Pinatubo.",
+          "choices": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "skill": "evidence"
+        },
+        {
+          "q": "True or False: The mudflows that buried Armero formed when melted snow and ice mixed with ash and rock.",
+          "choices": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "skill": "evidence"
+        },
+        {
+          "q": "How is this biography mainly organized?",
+          "choices": [
+            "As a comparison of Katia's life in science and Maurice's life in films",
+            "In time order, from the Kraffts' early lives to the effects of their work",
+            "As a list of reasons why volcanoes in Japan are more dangerous than others",
+            "As a problem and solution about how to stop mudflows from reaching towns"
+          ],
+          "answer": 1,
+          "skill": "text_structure"
+        },
+        {
+          "q": "What effect did the Armero disaster have on the Kraffts?",
+          "choices": [
+            "They stopped filming eruptions and began studying earthquakes instead.",
+            "They moved to Colombia to build walls that would stop future mudflows.",
+            "They decided to use their films to teach people about volcanic dangers.",
+            "They decided to stay far from volcanoes for the rest of their careers."
+          ],
+          "answer": 2,
+          "skill": "text_structure"
+        },
+        {
+          "q": "Based on paragraph 6, what is a pyroclastic flow?",
+          "choices": [
+            "a fast avalanche of hot gas, ash, and rock",
+            "a slow river of glowing lava from a vent",
+            "a mudflow made of melted snow and ash",
+            "a cloud of steam that rises from a crater"
+          ],
+          "answer": 0,
+          "skill": "content_area_words"
+        },
+        {
+          "q": "The suffix -ologist means \"a person who studies.\" Based on its parts and the passage, what is a volcanologist?",
+          "choices": [
+            "a photographer who films eruptions for movies",
+            "an official who orders people to evacuate",
+            "a tool that measures heat inside a volcano",
+            "a scientist who studies volcanoes"
+          ],
+          "answer": 3,
+          "skill": "content_area_words"
+        },
+        {
+          "q": "Paragraph 7 has the heading \"A Lasting Legacy.\" Based on the paragraph, what does legacy mean?",
+          "choices": [
+            "a dangerous trip taken to a faraway place",
+            "something valuable left behind for others",
+            "a prize given to the best scientist of the year",
+            "a warning sign that a volcano will erupt soon"
+          ],
+          "answer": 1,
+          "skill": "vocab_context"
+        },
+        {
+          "q": "\"For the Kraffts, an erupting volcano was a magnet that pulled them across oceans.\" What does this metaphor show?",
+          "choices": [
+            "Volcanoes contain metal that pulled on the Kraffts' camera equipment.",
+            "The Kraffts used magnets to measure how strong each eruption was.",
+            "The Kraffts felt a strong pull to travel to wherever volcanoes erupted.",
+            "Volcanoes pushed the Kraffts' boats across the ocean by their force."
+          ],
+          "answer": 2,
+          "skill": "figurative_language"
+        },
+        {
+          "q": "Which sentence best supports the idea that the Kraffts' video helped save lives?",
+          "choices": [
+            "\"Many people who watched it understood the danger and agreed to leave.\"",
+            "\"Working with an international group of scientists, they helped make a video that showed, clearly and frighteningly, what volcanic dangers look like.\"",
+            "\"Today, the Kraffts' photographs and films are still used to teach people about volcanoes.\"",
+            "\"Together they wrote books, gave talks, and made movies that showed people what an eruption really looks like: glowing fountains, rivers of lava, and boiling clouds of ash.\""
+          ],
+          "answer": 0,
+          "skill": "evidence"
+        },
+        {
+          "q": "Why does the author include the details about Armero in paragraph 4?",
+          "choices": [
+            "To persuade readers never to travel to Colombia because of its volcanoes",
+            "To compare the eruption in Colombia with the later eruption in Japan",
+            "To show that the Kraffts were the first people to warn Armero of danger",
+            "To explain the event that led the Kraffts to use their films to warn people"
+          ],
+          "answer": 3,
+          "skill": "authors_purpose"
+        },
+        {
+          "q": "What is the central idea of the biography?",
+          "choices": [
+            "Katia became known for her photographs of eruptions, and Maurice became known for his films of them.",
+            "The Kraffts risked their lives filming volcanoes, and their work taught people to escape danger.",
+            "Mount Pinatubo erupted in 1991 in one of the largest eruptions of the twentieth century.",
+            "The Kraffts met as students in Strasbourg, France, and married in the year 1970."
+          ],
+          "answer": 1,
+          "skill": "main_idea"
+        },
+        {
+          "q": "Which choice is the best summary of paragraphs 4 and 5?",
+          "choices": [
+            "Nevado del Ruiz erupted in November 1985, and its fast-moving mudflows buried a town called Armero far down the valley.",
+            "The Kraffts helped make a video for officials and villagers, showing clearly and frighteningly what volcanic dangers look like.",
+            "After unheeded warnings let mudflows bury Armero, the Kraffts began using their films to teach about volcanic danger.",
+            "Scientists warned that Nevado del Ruiz in Colombia was dangerous, but the warnings did not lead to an evacuation in time."
+          ],
+          "answer": 2,
+          "skill": "main_idea"
+        },
+        {
+          "q": "How did the Kraffts' work help save lives even after they died? Use at least two details from the passage.",
+          "type": "short",
+          "sampleAnswer": "After the Armero disaster, the Kraffts helped make a video showing what volcanic dangers look like. After they died at Mount Unzen, the video was shown to officials and people near Mount Pinatubo. Many people understood the danger and agreed to leave, so when Pinatubo erupted twelve days after the Kraffts died, many thousands of lives were saved.",
+          "skill": "evidence"
+        }
+      ]
+    },
+    {
+      "id": "q2_night_before_mara",
+      "title": "The Night Before Hurricane Mara",
+      "skills": [
+        "figurative_language",
+        "text_structure",
+        "vocab_context",
+        "authors_purpose",
+        "main_idea",
+        "evidence"
+      ],
+      "body": "A realistic story. Paragraphs are numbered.\n\n<b>The Night Before Hurricane Mara</b>\n\n1 By Tuesday morning, the sky over Palm Key had turned the color of an old bruise, and the palm trees were bowing to the wind like tired dancers. On TV, a forecaster pointed at a red swirl the size of a dinner plate. \"Hurricane Mara has strengthened to a Category 4,\" she said. \"Residents of Zone A must evacuate by six o'clock tonight.\"\n\n2 Our house was in Zone A, three blocks from the beach.\n\n3 Mom switched off the TV and became a general. \"Nina, pack your go-bag. Teo, find Biscuit's leash. Dad, start on the windows.\" Within minutes, our house was a beehive. Dad and Teo hammered boards over the windows, and I stuffed clothes, a flashlight, and my water bottle into my backpack.\n\n4 Only Grandpa didn't move. He sat in his chair on the porch with his arms folded. \"I've ridden out a dozen storms in this house,\" he said. \"This old place is anchored to the ground like a rock. I'm not going anywhere.\"\n\n5 Mom sighed. Once Grandpa dug in his heels, a hundred horses couldn't pull him out of that chair.\n\n6 Then I remembered the poster in our science classroom: <i>Run from water, hide from wind.</i> I found the storm surge map on Mom's phone and sat down next to him. \"Grandpa, look. The wind isn't the biggest problem here. The surge could push the ocean right up our street, higher than the porch. Boards can't stop water.\"\n\n7 He studied the map for a long time. A gust rattled the screen door, as if the storm itself were knocking to come in. Finally, Grandpa let out a long breath. \"When did my granddaughter get so smart?\" He stood up slowly. \"Get my photo albums, then. And my heart pills.\"\n\n8 By four o'clock, the five of us and Biscuit were squeezed into the car. The highway out of town was a parking lot. Red taillights stretched ahead of us for miles, a glowing necklace across the dark. It took us six hours to drive what usually took two, but eventually we pulled into Aunt Rosa's driveway, a hundred miles inland.\n\n9 That night the wind howled around Aunt Rosa's house, but it was far weaker than on the coast. I lay awake listening, thinking about our kitchen, my bedroom, and the swing on our porch.\n\n10 Three days later, we drove home. A brown line ran across the walls of our living room, as high as my shoulders, where the seawater had stopped. The couch was ruined, and the porch swing was gone. Grandpa ran his hand along the brown line without a word. Then he turned and pulled me into a hug so tight I could barely breathe.\n\n11 \"Chairs can be replaced,\" he said quietly. \"Granddaughters can't.\"",
+      "questions": [
+        {
+          "q": "True or False: Grandpa agreed to leave as soon as Mom told everyone to pack.",
+          "choices": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "skill": "evidence"
+        },
+        {
+          "q": "True or False: When the family came home, the seawater had left a line on the living-room walls.",
+          "choices": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "skill": "evidence"
+        },
+        {
+          "q": "\"Once Grandpa dug in his heels, a hundred horses couldn't pull him out of that chair.\" What does this sentence show about Grandpa?",
+          "choices": [
+            "He was very stubborn once he had made up his mind.",
+            "He had hurt his feet and could not stand up from his chair.",
+            "He was too tired to move after boarding up the windows.",
+            "He was afraid the horses on the street would hurt him."
+          ],
+          "answer": 0,
+          "skill": "figurative_language"
+        },
+        {
+          "q": "Which sentence from the story contains personification?",
+          "choices": [
+            "\"The highway out of town was a parking lot.\"",
+            "\"Mom switched off the TV and became a general.\"",
+            "\"It took us six hours to drive what usually took two, but eventually we pulled into Aunt Rosa's driveway, a hundred miles inland.\"",
+            "\"A gust rattled the screen door, as if the storm itself were knocking to come in.\""
+          ],
+          "answer": 3,
+          "skill": "figurative_language"
+        },
+        {
+          "q": "\"Within minutes, our house was a beehive.\" What does this metaphor mean?",
+          "choices": [
+            "Bees had built a nest inside one of the house's walls.",
+            "Everyone in the house was busy and moving quickly.",
+            "The family was arguing loudly about whether to leave.",
+            "The house was small, sticky, and smelled like honey."
+          ],
+          "answer": 1,
+          "skill": "figurative_language"
+        },
+        {
+          "q": "\"The highway out of town was a parking lot.\" What does the author want readers to understand?",
+          "choices": [
+            "The family stopped to park and rest on the way to Aunt Rosa's house.",
+            "The highway had been closed so that cars could park on it during the storm.",
+            "Traffic was so heavy that the cars could barely move along the road.",
+            "Most families left their cars on the highway and walked the rest of the way."
+          ],
+          "answer": 2,
+          "skill": "figurative_language"
+        },
+        {
+          "q": "In paragraph 8, what does eventually mean in \"eventually we pulled into Aunt Rosa's driveway\"?",
+          "choices": [
+            "after a long time",
+            "right away",
+            "by accident",
+            "for a short while"
+          ],
+          "answer": 0,
+          "skill": "vocab_context"
+        },
+        {
+          "q": "What problem does Nina solve, and how does she solve it?",
+          "choices": [
+            "The windows are not covered, so Nina helps Dad hammer up boards.",
+            "Biscuit is lost, so Nina searches the neighborhood with his leash.",
+            "The highway is crowded, so Nina finds a shorter road on the map.",
+            "Grandpa refuses to leave, so Nina shows him the storm surge map."
+          ],
+          "answer": 3,
+          "skill": "text_structure"
+        },
+        {
+          "q": "Which detail best shows that Nina's warning about the surge was correct?",
+          "choices": [
+            "\"That night the wind howled around Aunt Rosa's house, but it was far weaker than on the coast.\"",
+            "\"A brown line ran across the walls of our living room, as high as my shoulders, where the seawater had stopped.\"",
+            "\"Dad and Teo hammered boards over the windows, and I stuffed clothes, a flashlight, and my water bottle into my backpack.\"",
+            "\"Red taillights stretched ahead of us for miles, a glowing necklace across the dark.\""
+          ],
+          "answer": 1,
+          "skill": "evidence"
+        },
+        {
+          "q": "Why does the author begin the story with the forecaster's announcement on TV?",
+          "choices": [
+            "To teach readers exactly how forecasters measure a hurricane's winds",
+            "To persuade readers that TV news is more useful than news on a phone",
+            "To set up the problem: the family must leave before a deadline",
+            "To show that Nina's family lives far from the beach, in a safe area"
+          ],
+          "answer": 2,
+          "skill": "authors_purpose"
+        },
+        {
+          "q": "Which choice is the best summary of the story?",
+          "choices": [
+            "As Hurricane Mara nears, Nina convinces her stubborn grandfather to evacuate, and the flooded house later proves leaving was right.",
+            "Nina's family boards up the windows and packs their bags, then waits out Hurricane Mara together inside their house near the beach.",
+            "Grandpa has lived through a dozen storms in his house, so he teaches Nina how to stay safe by hiding from the wind indoors.",
+            "The family drives for six hours to Aunt Rosa's house, listens to the wind all night, and comes home to find the porch swing gone."
+          ],
+          "answer": 0,
+          "skill": "main_idea"
+        },
+        {
+          "q": "At the end, Grandpa says, \"Chairs can be replaced. Granddaughters can't.\" What central message does this show?",
+          "choices": [
+            "Old furniture should always be replaced after a big storm.",
+            "Grandchildren should listen to their grandparents' advice.",
+            "Families should move inland so their houses never flood.",
+            "Things can be replaced, but the people we love cannot."
+          ],
+          "answer": 3,
+          "skill": "main_idea"
+        },
+        {
+          "q": "How does Grandpa change from the beginning of the story to the end? Use at least two details from the story.",
+          "type": "short",
+          "sampleAnswer": "At first Grandpa refuses to leave. He sits on the porch with his arms folded and says he has ridden out a dozen storms and is not going anywhere. After Nina shows him the storm surge map, he agrees to go. At the end, after he sees the flood line, he hugs Nina and says chairs can be replaced but granddaughters can't, which shows he now knows leaving was right and cares more about his family than his house.",
+          "skill": "evidence"
+        }
+      ]
+    },
+    {
+      "id": "q2_two_views_eruption",
+      "title": "Two Views of an Eruption: A Field Journal and a Poem",
+      "skills": [
+        "figurative_language",
+        "content_area_words",
+        "vocab_context",
+        "text_structure",
+        "authors_purpose",
+        "main_idea",
+        "evidence"
+      ],
+      "body": "A paired reading: a descriptive field journal and a poem. Read both texts.\n\n<b>Text 1: Night Watch on the Ridge</b>\n<i>Entries from a volcano scientist's field journal</i>\n\n9:40 p.m. From our camp on the ridge, five kilometers from the crater, the volcano looks like a black tent pitched against the stars. For three days, the seismograph in our tent has scribbled small, nervous lines. Tonight the lines are no longer small.\n\n10:15 p.m. The first burst comes without warning. A fountain of orange lava leaps from the crater, higher than a twenty-story building, and falls back in glowing drops. A moment later the sound arrives: a deep boom that I feel in my chest before I hear it with my ears.\n\n10:30 p.m. A river of lava spills over the crater's lip and creeps down the eastern slope. Where it touches the forest, trees burst into flame like matches. Through my binoculars, I watch waves of heat shimmer above the flow. Heat radiates from the lava in every direction, so nothing can survive close to it.\n\n11:50 p.m. The fountain has died down, but the mountain is not finished. Every few minutes it coughs up a cloud of ash that hides the stars. We record each burst, check the gas readings, and confer by radio with the team in town. The roads below are already closed. No one lives on the eastern slope, so tonight the lava threatens only trees.\n\nI have watched many eruptions, but each one makes me feel very small, and very lucky to see Earth building itself.\n\n<b>Text 2: The Giant Wakes</b>\n\nFor a hundred years the giant slept,\na blanket of green pulled up to his chin;\nthe village grew in his long, cool shadow,\nand children forgot the fire within.\n\nThen deep in his belly a grumble began,\na rumble that rattled the cups on the shelves.\nThe ground gave a shiver, the wells gave a sigh,\nand the birds left the forest all by themselves.\n\nAt midnight he woke with a thunderous roar\nand flung his red jewels high into the night;\nhis breath was a storm of ash and stone,\nhis tears were rivers of molten light.\n\nThe village was empty. The people had gone,\nfor they'd listened at last when the mountain spoke.\nThey watched from the hills as the giant raged,\nthen slowly lay down in a blanket of smoke.",
+      "questions": [
+        {
+          "q": "True or False: In Text 1, people live on the eastern slope where the lava is flowing.",
+          "choices": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "skill": "evidence"
+        },
+        {
+          "q": "True or False: In Text 2, the village was empty when the giant woke.",
+          "choices": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "skill": "evidence"
+        },
+        {
+          "q": "In Text 2, what does the giant's \"blanket of green\" most likely stand for?",
+          "choices": [
+            "a quilt that the villagers made to keep the giant warm",
+            "the forest and plants that cover the volcano's slopes",
+            "the green lava that flows out of the volcano's crater",
+            "the smoke that covers the mountain after it erupts"
+          ],
+          "answer": 1,
+          "skill": "figurative_language"
+        },
+        {
+          "q": "In Text 2, what is described by the line \"his tears were rivers of molten light\"?",
+          "choices": [
+            "rain falling on the village after the eruption",
+            "the villagers crying as they left their homes",
+            "lava flowing down the sides of the mountain",
+            "sunlight shining on the streams near the village"
+          ],
+          "answer": 2,
+          "skill": "figurative_language"
+        },
+        {
+          "q": "In Text 1, the seismograph \"has scribbled small, nervous lines.\" What does this personification suggest?",
+          "choices": [
+            "The seismograph recorded small, uneven shaking that hinted at danger.",
+            "The scientists were so nervous that their handwriting was shaky.",
+            "The seismograph was broken and drew lines that made no sense.",
+            "The seismograph was afraid of the volcano and wanted to escape."
+          ],
+          "answer": 0,
+          "skill": "figurative_language"
+        },
+        {
+          "q": "In Text 1, the scientists \"confer by radio with the team in town.\" What does confer mean here?",
+          "choices": [
+            "give an award or a prize",
+            "argue loudly with one another",
+            "turn on a warning siren",
+            "talk together and share ideas"
+          ],
+          "answer": 3,
+          "skill": "vocab_context"
+        },
+        {
+          "q": "In Text 1, \"Heat radiates from the lava in every direction.\" The root radi- means \"ray\" or \"spoke of a wheel.\" What does radiates mean?",
+          "choices": [
+            "collects in one place and stays",
+            "spreads outward from a center",
+            "changes into light and sound",
+            "cools down quickly and disappears"
+          ],
+          "answer": 1,
+          "skill": "content_area_words"
+        },
+        {
+          "q": "How is Text 1 organized?",
+          "choices": [
+            "As a comparison of two different volcanoes erupting on the same night",
+            "As a problem and solution about how scientists stopped a lava flow",
+            "In time order, with each journal entry marked by the time it was written",
+            "As a list of reasons why volcanoes are most likely to erupt at night"
+          ],
+          "answer": 2,
+          "skill": "text_structure"
+        },
+        {
+          "q": "How is the structure of Text 2 different from the structure of Text 1?",
+          "choices": [
+            "Text 2 is written in rhyming stanzas, but Text 1 uses timed entries.",
+            "Text 2 uses numbered paragraphs, but Text 1 is written in stanzas.",
+            "Text 2 has no beginning or end, but Text 1 has a clear conclusion.",
+            "Text 2 tells events in time order, but Text 1 tells them backward."
+          ],
+          "answer": 0,
+          "skill": "text_structure"
+        },
+        {
+          "q": "How are the authors' purposes for the two texts different?",
+          "choices": [
+            "Text 1 mainly persuades readers to become volcano scientists; Text 2 mainly explains how lava forms underground.",
+            "Text 1 mainly entertains with a made-up giant; Text 2 mainly gives facts about seismographs.",
+            "Both texts mainly persuade people who live near volcanoes to move somewhere safer.",
+            "Text 1 mainly records a scientist's observations; Text 2 mainly helps readers feel the eruption's power."
+          ],
+          "answer": 3,
+          "skill": "authors_purpose"
+        },
+        {
+          "q": "Which idea do both texts share?",
+          "choices": [
+            "Volcanoes erupt only at midnight, when nearby villages are fast asleep.",
+            "An eruption is powerful, and people stay safe by heeding signs and keeping away.",
+            "Scientists can always tell the exact hour that a volcano is going to erupt.",
+            "Lava flows are slow, so it is safe to watch an eruption from close to the crater."
+          ],
+          "answer": 1,
+          "skill": "main_idea"
+        },
+        {
+          "q": "Which line from Text 2 best shows that the villagers paid attention to warning signs?",
+          "choices": [
+            "\"and children forgot the fire within.\"",
+            "\"the village grew in his long, cool shadow,\"",
+            "\"for they'd listened at last when the mountain spoke.\"",
+            "\"They watched from the hills as the giant raged,\""
+          ],
+          "answer": 2,
+          "skill": "evidence"
+        },
+        {
+          "q": "Both texts describe the lava. Choose one detail about lava from each text and explain what each detail helps you picture.",
+          "type": "short",
+          "sampleAnswer": "In Text 1, \"A fountain of orange lava leaps from the crater, higher than a twenty-story building\" helps me picture lava shooting very high into the air. In Text 2, \"his tears were rivers of molten light\" helps me picture glowing, melted lava running down the mountain's sides the way tears run down a face.",
+          "skill": "evidence"
+        }
+      ]
+    }
+  ]
+}
