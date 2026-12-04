@@ -65,7 +65,7 @@ The TTS uses the browser's `speechSynthesis`, which uses OS voices. macOS defaul
 
 ## Grade 5 Fall Quiz 2 (2026-12-11)
 
-`2026-12-quiz2` is the current test (`currentExamId`): Module 3 Weeks 1-3 (volcanoes, earthquakes and tsunamis, hurricanes). Words come from the second page of the semester list (`raw/202609/IMG_5996.JPG`, Weeks 12-14); the notice is `raw/202612/Grade5_2026_Fall_Semester_Quiz2.JPG`. Everything is generated because no Module 3 homework, KISI pages, or anchor charts have arrived; reading passages are original `q2_*` texts, since the test uses unseen passages. Grammar Units 7-8 reuse the midterm's My Next Grammar sets; Units 9-10 (`u9-future`, `u10-modals`) are new. Badges reuse the midterm art. Plan and missing materials: `content/2026-12-quiz2/study_plan.md`.
+`2026-12-quiz2` is the current test (`currentExamId`): Module 3 Weeks 1-3 (volcanoes, earthquakes and tsunamis, hurricanes). Words come from the second page of the semester list (`raw/202609/IMG_5996.JPG`, Weeks 12-14); the notice is `raw/202612/Grade5_2026_Fall_Semester_Quiz2.JPG`. Everything is generated because no Module 3 homework, KISI pages, or anchor charts have arrived; reading passages are original `q2_*` texts, since the test uses unseen passages. Grammar Units 7-8 reuse the midterm's My Next Grammar sets; Units 9-10 (`u9-future`, `u10-modals`) are new. Badges are painted Module 3 art in `assets/badges/2026-12-quiz2/`. Lessons 9-10 have textbook-exact grammar sets; the book treats will and be going to as the same meaning. Plan and missing materials: `content/2026-12-quiz2/study_plan.md`.
 
 ## Grade 5 Fall Midterm (2026-11-05)
 

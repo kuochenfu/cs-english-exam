@@ -1,5 +1,5 @@
 {
-  "_comment": "Missions and badges for Quiz 2 only. Rules are evaluated by evaluateBadgeRule() in app.js; keys match topic ids exactly or as a prefix followed by ':'. Scores only count full rounds. Badge images reuse the midterm cat & fox art until Module 3 art is drawn.",
+  "_comment": "Missions and badges for Quiz 2 only. Rules are evaluated by evaluateBadgeRule() in app.js; keys match topic ids exactly or as a prefix followed by ':'. Scores only count full rounds. Badge art: assets/badges/2026-12-quiz2/ (prompts in content/2026-12-quiz2/badge-art/prompts.json).",
   "missionHelp": "Four missions a day for Quiz 2 (Friday 12/11): reading, spelling and phonics, Units 7-10 grammar, and a bonus that switches between vocabulary and listening each day. Missions reset every day; badges stay.",
   "missions": [
     {
@@ -55,7 +55,7 @@
       "id": "first_tremor",
       "name": "First Tremor",
       "desc": "Complete your first practice round.",
-      "image": "assets/badges/2026-11-midterm/sky_launch.webp",
+      "image": "assets/badges/2026-12-quiz2/first_tremor.webp",
       "rule": {
         "type": "rounds",
         "count": 1
@@ -65,7 +65,7 @@
       "id": "safe_shelter",
       "name": "Safe Shelter",
       "desc": "Finish all of today's missions.",
-      "image": "assets/badges/2026-11-midterm/garden_key.webp",
+      "image": "assets/badges/2026-12-quiz2/safe_shelter.webp",
       "rule": {
         "type": "todayMissions"
       }
@@ -74,7 +74,7 @@
       "id": "steady_foundation",
       "name": "Steady Foundation",
       "desc": "Finish all of the daily missions on 3 different days.",
-      "image": "assets/badges/2026-11-midterm/spring_bloom.webp",
+      "image": "assets/badges/2026-12-quiz2/steady_foundation.webp",
       "rule": {
         "type": "missionDays",
         "count": 3
@@ -84,7 +84,7 @@
       "id": "word_seismograph",
       "name": "Word Seismograph",
       "desc": "Score 90% or more in 3 different vocabulary modes.",
-      "image": "assets/badges/2026-11-midterm/word_collector.webp",
+      "image": "assets/badges/2026-12-quiz2/word_seismograph.webp",
       "rule": {
         "type": "scores",
         "keys": [
@@ -98,7 +98,7 @@
       "id": "sound_tracker",
       "name": "Sound Tracker",
       "desc": "Get 100% on a phonics sort game or phonics quiz.",
-      "image": "assets/badges/2026-11-midterm/sound_sorter.webp",
+      "image": "assets/badges/2026-12-quiz2/sound_tracker.webp",
       "rule": {
         "type": "scores",
         "min": 100,
@@ -121,7 +121,7 @@
       "id": "dictation_ace",
       "name": "Dictation Ace",
       "desc": "Type every word right on a whole dictation list (100%).",
-      "image": "assets/badges/2026-11-midterm/dictation_ace.webp",
+      "image": "assets/badges/2026-12-quiz2/dictation_ace.webp",
       "rule": {
         "type": "scores",
         "min": 100,
@@ -137,7 +137,7 @@
       "id": "forecaster",
       "name": "Forecaster",
       "desc": "Score 90% or more on a Lesson 9 (future) set and a Lesson 10 (modal verbs) set.",
-      "image": "assets/badges/2026-11-midterm/time_traveler.webp",
+      "image": "assets/badges/2026-12-quiz2/forecaster.webp",
       "rule": {
         "type": "groups",
         "min": 90,
@@ -157,7 +157,7 @@
       "id": "eruption_explorer",
       "name": "Eruption Explorer",
       "desc": "Complete 8 reading passages.",
-      "image": "assets/badges/2026-11-midterm/story_navigator.webp",
+      "image": "assets/badges/2026-12-quiz2/eruption_explorer.webp",
       "rule": {
         "type": "activities",
         "category": "reading",
@@ -168,7 +168,7 @@
       "id": "alert_listener",
       "name": "Alert Listener",
       "desc": "Complete every listening dialogue.",
-      "image": "assets/badges/2026-11-midterm/watchful_listener.webp",
+      "image": "assets/badges/2026-12-quiz2/alert_listener.webp",
       "rule": {
         "type": "activities",
         "category": "listen",
@@ -179,7 +179,7 @@
       "id": "storm_tamer",
       "name": "Storm Tamer",
       "desc": "Clear Boss Review: answer every saved missed question correctly.",
-      "image": "assets/badges/2026-11-midterm/storm_tamer.webp",
+      "image": "assets/badges/2026-12-quiz2/storm_tamer_q2.webp",
       "rule": {
         "type": "bossClear"
       }
