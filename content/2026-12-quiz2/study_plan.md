@@ -71,6 +71,8 @@ For a server-free trial, run `node scripts/create-foxland-preview.cjs`; the
 generated `output/foxland-preview.html` embeds this exam, images, and fonts, and
 uses separate preview storage. It is an optional handoff, not a deployment build.
 
+Interactive follow-up: **Repair FoxBot**, **Evidence Detective**, a persistent mission notebook, and a three-panel branching comic. Authored question bank, evidence key, story, and scoring: `foxland.md`.
+
 ## Missing Reference Material
 
 1. Module 3 HW folder (teacher definitions and homework sentences would replace the self-written ones)

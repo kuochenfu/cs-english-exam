@@ -4,3 +4,6 @@
 .playwright-cli/
 output/playwright/
 output/foxland-preview.html
+
+# Keep generated source art locally; ship the optimized WebP assets.
+generated_images/

@@ -979,6 +979,19 @@ test('offline preview loads the real app, art, and exam without any server reque
     }
     assert.match(h.element('app').innerHTML, /Crew safely home/);
     assert.equal(h.run('ensureExamGame().stars'), 10);
+    h.element('fox-return').onclick();
+    h.element('foxbot-start').onclick();
+    finishFoxbot(h);
+    h.element('fox-interactive-home').onclick();
+    foxClick(h, 'foxRoute', 'radio');
+    h.element('fox-detective-start').onclick();
+    foxClick(h, 'foxCase', 'plates');
+    foxClick(h, 'foxChoice', 1); h.element('fox-interactive-next').onclick();
+    const evidenceIndex = h.run(`foxlandEvidenceParagraphs(data.reading.passages[0]).flatMap(p=>p.sentences||[]).indexOf(foxlandContent().detective[0].evidence)`);
+    foxClick(h, 'foxEvidence', evidenceIndex); h.element('fox-interactive-next').onclick();
+    h.element('fox-interactive-home').onclick();
+    assert.match(h.element('app').innerHTML, /3\/3 panels unlocked/);
+    assert.match(h.element('app').innerHTML, /Three brave taste testers/);
   } finally { fs.rmSync(folder, { recursive: true, force: true }); }
 });
 
@@ -988,6 +1001,203 @@ function quiz2Harness(day = '2026-12-07') {
   h.run(`currentExam = { id: '2026-12-quiz2', title: 'Grade 5 2026 Fall Quiz 2', subtitle: 'Module 3', grade: 5, available: true, game: true }; Object.assign(data, quiz2); todayString = () => '${day}';`);
   return h;
 }
+
+function foxClick(h, key, value) {
+  const button = h.buttons().find(b => b.dataset[key] === String(value));
+  assert.ok(button, `missing ${key}=${value}`);
+  button.onclick();
+}
+
+function finishFoxbot(h) {
+  for (let guard = 0; guard < 20; guard++) {
+    const html = h.element('app').innerHTML;
+    const message = html.match(/MESSAGE (\d+) OF/);
+    if (!message) return;
+    const index = +message[1] - 1;
+    const id = h.run(`foxlandState().interactive.at(-1).answers[${index}].id`);
+    const q = quiz2.game.foxland.foxbot.find(q => q.id === id);
+    if (html.includes('Can FoxBot send')) foxClick(h, 'foxChoice', q.errorIndex === null ? 'good' : 'fix');
+    else if (html.includes('Tap the word')) foxClick(h, 'foxToken', q.errorIndex);
+    else if (html.includes('Choose the replacement')) foxClick(h, 'foxChoice', q.answer);
+    else assert.fail('Unknown FoxBot step');
+    h.element('fox-interactive-next').onclick();
+  }
+  assert.fail('FoxBot did not finish');
+}
+
+test('FoxBot mixes correct messages with repairs and rewards one complete mission without full-set scores', () => {
+  const h = quiz2Harness(); h.run('shuffle = a => a; renderHome()');
+  h.element('foxbot-start').onclick();
+  const ids = h.run('foxlandState().interactive.at(-1).answers.map(a=>a.id)');
+  assert.equal(ids.length, 6);
+  assert.equal(ids.filter(id => quiz2.game.foxland.foxbot.find(q => q.id === id).errorIndex === null).length, 2);
+  finishFoxbot(h);
+  assert.match(h.element('app').innerHTML, /FoxBot is ready for action/);
+  assert.equal(h.run('foxlandState().interactive.at(-1).score.correct'), 14);
+  assert.equal(h.run('foxlandState().interactive.at(-1).score.total'), 14);
+  assert.equal(h.run('ensureExamGame().stars'), 10);
+  assert.equal(h.run('foxlandState().rounds.length'), 1);
+  assert.equal(h.run('Object.keys(progress).length'), 0);
+  assert.equal(h.run('dailyMissionCount().done'), 0);
+  assert.equal(h.run('Object.keys(ensureExamGame().scores).length'), 0);
+  h.element('fox-interactive-next').onclick();
+  assert.equal(h.run('ensureExamGame().stars'), 10);
+  h.element('fox-interactive-home').onclick();
+  assert.match(h.element('app').innerHTML, /1\/3 panels unlocked/);
+});
+
+test('FoxBot keeps wrong first checks, later corrections, and hinted repairs separate', () => {
+  const h = quiz2Harness(); h.run("shuffle = a => a; foxlandInteractive('foxbot')");
+  foxClick(h, 'foxChoice', 'good');
+  assert.match(h.element('app').innerHTML, /That needs another look/);
+  assert.equal(h.run('foxlandState().interactive.at(-1).answers[0].first.judge.ok'), false);
+  assert.equal(h.timers.size, 0);
+  h.element('fox-interactive-hint').onclick();
+  h.element('fox-interactive-retry').onclick();
+  foxClick(h, 'foxChoice', 'fix'); h.element('fox-interactive-next').onclick();
+  foxClick(h, 'foxToken', 0); h.element('fox-interactive-retry').onclick();
+  foxClick(h, 'foxToken', 4); h.element('fox-interactive-next').onclick();
+  h.element('fox-interactive-hint').onclick(); foxClick(h, 'foxChoice', 2);
+  h.element('fox-interactive-next').onclick();
+  h.element('fox-interactive-end').onclick();
+  const result = h.run('foxlandState().interactive.at(-1)');
+  assert.equal(result.score.correct, 0);
+  assert.equal(result.score.total, 3);
+  assert.equal(result.score.hints, 2);
+  assert.equal(result.score.corrected, 2);
+  assert.equal(result.answers[0].first.judge.hinted, false, 'a later hint cannot rewrite the first choice');
+  assert.equal(result.answers[0].first.repair.ok, true);
+  assert.equal(result.answers[0].first.repair.hinted, true);
+  assert.equal(h.run('ensureExamGame().stars'), 0);
+  assert.equal(h.run('foxlandState().rounds.length'), 0);
+  assert.equal(JSON.parse(h.saved.get('cs-english-exam-game'))['2026-12-quiz2'].foxland.interactive.at(-1).score.corrected, 2);
+});
+
+test('leaving an interactive mission disables stale actions and grants no rewards', () => {
+  const h = quiz2Harness(); h.run("shuffle = a => a; foxlandInteractive('foxbot')");
+  const stale = h.buttons().find(b => b.dataset.foxChoice === 'fix').onclick;
+  h.element('home-btn').onclick(); const home = h.element('app').innerHTML;
+  stale(); h.flush();
+  assert.equal(h.element('app').innerHTML, home);
+  assert.equal(h.run('Object.keys(foxlandState().interactive.at(-1).answers[0].first).length'), 0);
+  assert.equal(h.run('ensureExamGame().stars'), 0);
+});
+
+test('Evidence Detective presents the whole article, then requires a supporting sentence before rewarding it', () => {
+  const h = quiz2Harness(); h.run('shuffle = a => a; renderHome()');
+  h.element('fox-detective-start').onclick();
+  assert.equal(h.buttons().filter(b => 'foxCase' in b.dataset).length, 3);
+  foxClick(h, 'foxCase', 'plates');
+  assert.match(h.element('app').innerHTML, /richest farming soil on Earth/);
+  assert.equal(h.buttons().filter(b => 'foxEvidence' in b.dataset).length, 0);
+  foxClick(h, 'foxChoice', 1); h.element('fox-interactive-next').onclick();
+  assert.ok(h.buttons().filter(b => 'foxEvidence' in b.dataset).length > 30);
+  assert.equal(h.run('ensureExamGame().stars'), 0);
+  const c = quiz2.game.foxland.detective[0];
+  h.context.caseData = c;
+  const sentences = h.run('foxlandEvidenceParagraphs(data.reading.passages.find(p=>p.id===caseData.passageId)).flatMap(p=>p.sentences||[])');
+  foxClick(h, 'foxEvidence', sentences.indexOf(c.evidence));
+  h.element('fox-interactive-next').onclick();
+  assert.match(h.element('app').innerHTML, /Case closed/);
+  assert.equal(h.run('foxlandState().interactive.at(-1).score.correct'), 2);
+  assert.equal(h.run('ensureExamGame().stars'), 10);
+  assert.equal(h.run('examReadingLog().attempts.length'), 0, 'guided work does not inflate the reading report');
+  assert.equal(h.run("readProgress('reading:q2_mountains_of_fire')"), null);
+});
+
+test('wrong evidence waits for a correction and hinted evidence cannot become an independent first success', () => {
+  const h = quiz2Harness(); h.run("foxlandInteractive('detective','plates')");
+  foxClick(h, 'foxChoice', 1); h.element('fox-interactive-next').onclick();
+  h.element('fox-interactive-hint').onclick();
+  foxClick(h, 'foxEvidence', 0);
+  assert.match(h.element('app').innerHTML, /That needs another look/);
+  h.element('fox-interactive-retry').onclick();
+  h.context.caseData = quiz2.game.foxland.detective[0];
+  const correct = h.run('foxlandEvidenceParagraphs(data.reading.passages.find(p=>p.id===caseData.passageId)).flatMap(p=>p.sentences||[]).indexOf(caseData.evidence)');
+  foxClick(h, 'foxEvidence', correct); h.element('fox-interactive-next').onclick();
+  const result = h.run('foxlandState().interactive.at(-1)');
+  assert.equal(result.score.correct, 1);
+  assert.equal(result.score.total, 2);
+  assert.equal(result.score.hints, 1);
+  assert.equal(result.score.corrected, 1);
+  assert.equal(result.answers[0].first.evidence.ok, false);
+  assert.equal(result.answers[0].first.evidence.hinted, true);
+});
+
+test('a detective article is not counted as an unseen first try in later full reading practice', () => {
+  const h = quiz2Harness(); h.run("foxlandInteractive('detective','plates'); readPassage(data.reading.passages[0])");
+  const p = quiz2.reading.passages[0];
+  h.context.document.querySelector = sel => {
+    if (sel.startsWith('.qa-block')) return { querySelectorAll: () => [] };
+    const m = sel.match(/input\[name="q(\d+)"\]:checked/);
+    if (m) return { value: String(p.questions[+m[1]].answer) };
+    if (sel.startsWith('textarea')) return { value: 'A detail from the passage.', disabled: false };
+    return null;
+  };
+  h.context.document.createElement = () => ({ style: {}, scrollIntoView() {} });
+  h.element('app').insertBefore = () => {};
+  h.element('submit-all').onclick();
+  assert.equal(h.run('examReadingLog().attempts.length'), 1);
+  assert.equal(h.run('examReadingLog().attempts[0].first'), false);
+  assert.equal(h.run("foxlandHasSeenPassage('q2_reading_the_shakes')"), false);
+  h.run("currentExam.id='2026-11-midterm'");
+  assert.equal(h.run("foxlandHasSeenPassage('q2_mountains_of_fire')"), false, 'exposure is exam scoped');
+});
+
+test('comic panels unlock one by one, endings respond to a saved gear choice, and previews hide locked text', () => {
+  const h = quiz2Harness();
+  const comic = quiz2.game.foxland.comic;
+  let html = h.run('foxlandComicHTML()');
+  assert.equal((html.match(/<img /g) || []).length, 0);
+  assert.ok(!html.includes(comic.panels[0].caption));
+  h.run("recordFoxlandRound({id:'signals'},6,6)");
+  html = h.run('foxlandComicHTML()');
+  assert.equal((html.match(/<img /g) || []).length, 1);
+  assert.ok(!html.includes(comic.panels[1].caption));
+  h.run("recordFoxlandRound({id:'rescue'},6,6); renderHome()");
+  foxClick(h, 'foxRoute', 'radio');
+  h.run("recordFoxlandRound({id:'foxbot'},14,14); renderHome()");
+  assert.ok(h.element('app').innerHTML.includes(comic.routes[0].ending));
+  foxClick(h, 'foxRoute', 'rope');
+  assert.ok(h.element('app').innerHTML.includes(comic.routes[1].ending));
+  assert.equal(JSON.parse(h.saved.get('cs-english-exam-game'))['2026-12-quiz2'].foxland.comicRoute, 'rope');
+  assert.equal((h.run('foxlandComicHTML()').match(/<img /g) || []).length, 3);
+});
+
+test('new authored repairs, evidence, and comic art are valid and match their source text', () => {
+  const h = quiz2Harness();
+  const config = quiz2.game.foxland;
+  assert.equal(new Set(config.foxbot.map(q => q.id)).size, 12);
+  const expected = {
+    'past-go': 'Yesterday, the rescue team went to the village.',
+    'past-carry': 'Last night, FoxBot carried the radio home.',
+    'past-eat': 'Two days ago, we ate lunch at the station.',
+    'future-base': 'Tomorrow, the team will go to the station.',
+    'must-base': 'The crew must leave before noon.',
+    'could-base': 'FoxBot could help the crew yesterday.',
+    'did-base': 'Yesterday, we did not find the map.',
+    'mustnt-base': 'Visitors mustn’t touch the equipment.'
+  };
+  for (const q of config.foxbot) {
+    if (q.errorIndex === null) { assert.equal(q.choices.length, 0); continue; }
+    assert.equal(q.choices.length, 4);
+    assert.equal(new Set(q.choices).size, 4);
+    assert.ok(q.errorIndex >= 0 && q.errorIndex < q.tokens.length);
+    const repaired = [...q.tokens]; repaired[q.errorIndex] = q.choices[q.answer];
+    assert.equal(repaired.join(' '), expected[q.id]);
+  }
+  for (const c of config.detective) {
+    const p = quiz2.reading.passages.find(p => p.id === c.passageId);
+    assert.ok(p.questions[c.questionIndex]?.choices);
+    assert.ok(quiz2.reading.skills[p.questions[c.questionIndex].skill]);
+    h.context.testPassage = p;
+    const paras = h.run('foxlandEvidenceParagraphs(testPassage)');
+    assert.ok(paras.find(p => p.number === c.paragraph)?.sentences.includes(c.evidence), c.id + ' exact source evidence');
+  }
+  assert.equal(config.comic.panels.length, 3);
+  assert.ok(fs.existsSync(config.comic.image));
+  assert.equal(fs.readFileSync(config.comic.image).subarray(8,12).toString(), 'WEBP');
+});
 
 test('Quiz 2 is the current test and uses its own 4 missions and 10 badges', () => {
   const index = JSON.parse(fs.readFileSync('data/exams.json'));
@@ -1088,4 +1298,21 @@ test('Quiz 2 adverb questions offer only adverbs as wrong choices', () => {
     }
   }
   assert.ok(checked >= 6, `only ${checked} adverb questions seen`);
+});
+
+test('Evidence Detective accepts every sentence that proves the answer, and each listed sentence exists', () => {
+  for (const c of quiz2.game.foxland.detective) {
+    const h = quiz2Harness();
+    h.context.caseData = c;
+    const sentences = h.run('foxlandEvidenceParagraphs(data.reading.passages.find(p=>p.id===caseData.passageId)).flatMap(p=>p.sentences||[])');
+    for (const ev of [c.evidence, ...(c.alsoAccept || [])]) {
+      const i = sentences.indexOf(ev);
+      assert.ok(i >= 0, `${c.id}: evidence not found: ${ev}`);
+      h.run(`foxlandInteractive('detective','${c.id}')`);
+      const q = quiz2.reading.passages.find(p => p.id === c.passageId).questions[c.questionIndex];
+      foxClick(h, 'foxChoice', q.answer); h.element('fox-interactive-next').onclick();
+      foxClick(h, 'foxEvidence', i);
+      assert.doesNotMatch(h.element('app').innerHTML, /That needs another look/, `${c.id}: ${ev}`);
+    }
+  }
 });

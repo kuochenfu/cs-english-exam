@@ -184,5 +184,313 @@
         "type": "bossClear"
       }
     }
-  ]
+  ],
+  "foxland": {
+    "foxbot": [
+      {
+        "id": "past-go",
+        "tokens": [
+          "Yesterday,",
+          "the",
+          "rescue",
+          "team",
+          "go",
+          "to",
+          "the",
+          "village."
+        ],
+        "errorIndex": 4,
+        "choices": [
+          "go",
+          "goes",
+          "went",
+          "going"
+        ],
+        "answer": 2,
+        "hint": "Look for the time word at the start. Use the past form of the action.",
+        "explanation": "Yesterday tells us the action is in the past. The past of go is went."
+      },
+      {
+        "id": "past-carry",
+        "tokens": [
+          "Last",
+          "night,",
+          "FoxBot",
+          "carry",
+          "the",
+          "radio",
+          "home."
+        ],
+        "errorIndex": 3,
+        "choices": [
+          "carries",
+          "carried",
+          "carry",
+          "carrying"
+        ],
+        "answer": 1,
+        "hint": "An action last night needs a past-tense verb.",
+        "explanation": "Carry changes y to i before -ed: carried."
+      },
+      {
+        "id": "past-eat",
+        "tokens": [
+          "Two",
+          "days",
+          "ago,",
+          "we",
+          "eat",
+          "lunch",
+          "at",
+          "the",
+          "station."
+        ],
+        "errorIndex": 4,
+        "choices": [
+          "eat",
+          "eats",
+          "eating",
+          "ate"
+        ],
+        "answer": 3,
+        "hint": "Two days ago tells you when this happened.",
+        "explanation": "Eat is irregular: its past form is ate."
+      },
+      {
+        "id": "future-base",
+        "tokens": [
+          "Tomorrow,",
+          "the",
+          "team",
+          "will",
+          "goes",
+          "to",
+          "the",
+          "station."
+        ],
+        "errorIndex": 4,
+        "choices": [
+          "went",
+          "go",
+          "going",
+          "goes"
+        ],
+        "answer": 1,
+        "hint": "Check the form of the verb after will.",
+        "explanation": "Use the base verb after will: will go."
+      },
+      {
+        "id": "must-base",
+        "tokens": [
+          "The",
+          "crew",
+          "must",
+          "leaves",
+          "before",
+          "noon."
+        ],
+        "errorIndex": 3,
+        "choices": [
+          "left",
+          "leaving",
+          "leave",
+          "leaves"
+        ],
+        "answer": 2,
+        "hint": "Check the form of the verb after must.",
+        "explanation": "Use the base verb after must: must leave."
+      },
+      {
+        "id": "could-base",
+        "tokens": [
+          "FoxBot",
+          "could",
+          "helped",
+          "the",
+          "crew",
+          "yesterday."
+        ],
+        "errorIndex": 2,
+        "choices": [
+          "helped",
+          "helps",
+          "helping",
+          "help"
+        ],
+        "answer": 3,
+        "hint": "Could is followed by the base form of a verb.",
+        "explanation": "Could already expresses past ability here. Use could help."
+      },
+      {
+        "id": "did-base",
+        "tokens": [
+          "Yesterday,",
+          "we",
+          "did",
+          "not",
+          "found",
+          "the",
+          "map."
+        ],
+        "errorIndex": 4,
+        "choices": [
+          "find",
+          "found",
+          "finds",
+          "finding"
+        ],
+        "answer": 0,
+        "hint": "Did already marks the past. What verb form follows did not?",
+        "explanation": "Use the base verb after did not: did not find."
+      },
+      {
+        "id": "mustnt-base",
+        "tokens": [
+          "Visitors",
+          "mustn’t",
+          "touches",
+          "the",
+          "equipment."
+        ],
+        "errorIndex": 2,
+        "choices": [
+          "touched",
+          "touch",
+          "touches",
+          "touching"
+        ],
+        "answer": 1,
+        "hint": "Mustn’t is followed by the base form.",
+        "explanation": "Use mustn’t touch to say that touching is not allowed."
+      },
+      {
+        "id": "correct-helped",
+        "tokens": [
+          "Yesterday,",
+          "the",
+          "crew",
+          "helped",
+          "FoxBot."
+        ],
+        "errorIndex": null,
+        "choices": [],
+        "answer": null,
+        "hint": "Check the time clue and the past-tense verb.",
+        "explanation": "Helped is the regular past form, so this sentence is already correct."
+      },
+      {
+        "id": "correct-found",
+        "tokens": [
+          "Last",
+          "night,",
+          "we",
+          "found",
+          "the",
+          "map."
+        ],
+        "errorIndex": null,
+        "choices": [],
+        "answer": null,
+        "hint": "Some past-tense verbs do not end in -ed.",
+        "explanation": "Found is the past of find. The sentence is correct."
+      },
+      {
+        "id": "correct-will",
+        "tokens": [
+          "Tomorrow,",
+          "FoxBot",
+          "will",
+          "carry",
+          "the",
+          "radio."
+        ],
+        "errorIndex": null,
+        "choices": [],
+        "answer": null,
+        "hint": "Check the verb form after will.",
+        "explanation": "Will is followed by the base form carry. No repair is needed."
+      },
+      {
+        "id": "correct-should",
+        "tokens": [
+          "The",
+          "crew",
+          "should",
+          "check",
+          "the",
+          "map."
+        ],
+        "errorIndex": null,
+        "choices": [],
+        "answer": null,
+        "hint": "Check the verb form after should.",
+        "explanation": "Should is followed by the base form check. No repair is needed."
+      }
+    ],
+    "detective": [
+      {
+        "id": "plates",
+        "passageId": "q2_mountains_of_fire",
+        "questionIndex": 0,
+        "evidence": "The plates fit together like the pieces of a puzzle, but unlike puzzle pieces, they never stop moving.",
+        "paragraph": 2,
+        "explanation": "The article shows the plates moving: they never stop moving, creep a few centimeters a year, pull apart, and sink beneath one another. That contradicts stay in one place.",
+        "alsoAccept": [
+          "They creep only a few centimeters a year, about as fast as your fingernails grow.",
+          "In some places, two plates pull apart, and melted rock rises to fill the gap.",
+          "In other places, one plate is thrust beneath another and sinks into the hot mantle.",
+          "Along the ring, plates crash, scrape, and sink beneath one another, so the region has most of the world's active volcanoes and earthquakes."
+        ]
+      },
+      {
+        "id": "predict",
+        "passageId": "q2_reading_the_shakes",
+        "questionIndex": 0,
+        "evidence": "Seismographs cannot stop an earthquake, and they cannot yet tell us exactly when the next one will strike.",
+        "paragraph": 7,
+        "explanation": "The author directly says the instruments cannot tell exactly when the next earthquake will strike."
+      },
+      {
+        "id": "first-wave",
+        "passageId": "q2_racing_the_wave",
+        "questionIndex": 1,
+        "evidence": "Several waves can arrive over hours, and the first one is not always the biggest.",
+        "paragraph": 3,
+        "explanation": "This sentence directly supports the statement about the first wave."
+      }
+    ],
+    "comic": {
+      "title": "The Case of the Soggy Map",
+      "image": "assets/2026-12-quiz2/foxland/rescue-comic.webp",
+      "panels": [
+        {
+          "title": "A very soggy clue",
+          "caption": "FoxBot finds a wet map. “A mystery! Or a very confusing lunch menu.”",
+          "alt": "A fox and robot study a wet map at a peaceful coastal lookout."
+        },
+        {
+          "title": "President, pick the gear!",
+          "caption": "Two paths lead to the hilltop café. Which tool should the crew take?",
+          "alt": "The fox plans a route while the robot holds a rope and radio."
+        },
+        {
+          "title": "The sweetest rescue",
+          "caption": "The café is safe. The real emergency? Three cupcakes need a taste test!",
+          "alt": "A smiling cat welcomes the fox and robot with three cupcakes."
+        }
+      ],
+      "routes": [
+        {
+          "id": "radio",
+          "label": "📻 Take the radio",
+          "ending": "FoxBot radios ahead: “Three brave taste testers are on the way!”"
+        },
+        {
+          "id": "rope",
+          "label": "🪢 Take the rope",
+          "ending": "FoxBot ties the picnic basket shut: “No cupcake left behind!”"
+        }
+      ]
+    }
+  }
 }

@@ -773,6 +773,151 @@ function foxlandState() {
   state.foxland ||= { rounds: [], decor: "flag" };
   return state.foxland;
 }
+function foxlandContent() { return data.game?.foxland || {}; }
+function foxlandInteractiveStats(session) {
+  const first = session.answers.flatMap(a => Object.values(a.first));
+  return { total: first.length, correct: first.filter(f => f.ok && !f.hinted).length,
+    hints: session.answers.reduce((n, a) => n + a.hints.length, 0),
+    corrected: session.answers.reduce((n, a) => n + a.corrected.length, 0) };
+}
+function foxlandNotebookHTML() {
+  const sessions = (foxlandState().interactive || []).filter(s => s.answers.some(a => Object.keys(a.first).length)).slice(-5).reverse();
+  if (!sessions.length) return "";
+  return `<details class="fox-badge-drawer"><summary>📝 My mission notebook</summary><div class="panel"><p class="hint">Your five most recent interactive missions. Hints and corrections stay separate from first choices.</p>${sessions.map(s => {
+    const score = foxlandInteractiveStats(s);
+    return `<article class="fox-attempt-record"><b>${s.kind === "foxbot" ? "🤖 Repair FoxBot" : "🔎 Evidence Detective"}</b><p>${esc(s.at)} · ${s.status === "complete" ? "✓ Completed" : "Not completed"}</p><p>${score.correct}/${score.total} independent first choices · ${score.hints} hints · ${score.corrected} corrections</p></article>`;
+  }).join("")}</div></details>`;
+}
+function foxlandComicHTML() {
+  const comic = foxlandContent().comic;
+  if (!comic) return "";
+  const state = foxlandState();
+  const unlocked = Math.min(3, state.rounds.length);
+  const route = comic.routes.find(r => r.id === state.comicRoute);
+  return `<section class="fox-base" aria-labelledby="fox-comic-title"><span class="fox-eyebrow">YOUR NEXT CHAPTER</span><h3 id="fox-comic-title">📖 ${esc(comic.title)}</h3><p class="hint">${unlocked}/3 panels unlocked. Each completed FoxLand mission reveals one panel.</p>
+    <div class="fox-comic-grid">${comic.panels.map((panel, i) => `<article class="fox-comic-panel"><h4>${i + 1}. ${i < unlocked ? esc(panel.title) : "A mystery awaits…"}</h4>${i < unlocked ? `<div class="fox-comic-frame fox-comic-frame-${i}"><img src="${esc(comic.image)}" alt="${esc(panel.alt)}" width="1280" height="720" loading="lazy"></div><p>${esc(panel.caption)}</p>${i === 2 && route ? `<p class="fox-comic-ending">${esc(route.ending)}</p>` : ""}` : `<div class="fox-comic-lock"><span aria-hidden="true">🔒</span><p>Finish ${i + 1 - unlocked} more mission${i === unlocked ? "" : "s"} to reveal this panel.</p></div>`}</article>`).join("")}</div>
+    ${unlocked >= 2 ? `<fieldset class="fox-comic-routes"><legend>President, choose your crew’s gear!</legend>${comic.routes.map(r => `<button type="button" id="fox-route-${r.id}" class="ghost" data-fox-route="${r.id}" aria-pressed="${r.id === state.comicRoute}">${esc(r.label)}${r.id === state.comicRoute ? " ✓" : ""}</button>`).join("")}<p class="hint">${route ? "Your choice changes the final line. You can try the other ending too." : "Choose a tool to write your own ending."}</p></fieldset>` : ""}</section>`;
+}
+function foxlandDetectiveMenu() {
+  if (!foxlandEnabled()) return renderHome();
+  enterScreen("Evidence Detective", foxlandDetectiveMenu, homeTrail());
+  const cases = foxlandContent().detective || [];
+  renderContent(`<section class="panel"><span class="fox-eyebrow">READ · DECIDE · PROVE IT</span><h2>🔎 Evidence Detective</h2><p>Choose a case. Read the complete article, answer one question, then tap the sentence that proves it.</p><p class="hint">This is guided practice. Your first choices, hints, and corrections have their own record.</p><div class="practice-list">${cases.map(c => {
+    const p = data.reading.passages.find(p => p.id === c.passageId);
+    return `<button data-fox-case="${esc(c.id)}">${esc(p?.title || c.id)}<small class="fox-block-hint">1 article · 1 answer + 1 evidence hunt</small></button>`;
+  }).join("")}</div></section>`);
+  document.querySelectorAll("button[data-fox-case]").forEach(b => { b.onclick = () => foxlandInteractive("detective", b.dataset.foxCase); });
+}
+// Sentence choices stay inside the complete article. Headings stay as headings;
+// authored evidence strings are checked against these same normalized sentences.
+function foxlandEvidenceParagraphs(passage) {
+  return passage.body.split(/\n+/).filter(block => block.trim()).map(block => {
+    const text = plainText(block).replace(/\s+([,.;:!?])/g, "$1");
+    const match = text.match(/^(\d+)\s+([\s\S]+)$/);
+    return match ? { number: +match[1], sentences: match[2].split(/(?<=[.!?])\s+(?=[A-Z“"])/) } : { heading: text };
+  });
+}
+function foxlandHasSeenPassage(id) {
+  return foxlandEnabled() && !!foxlandState().seenPassages?.includes(id);
+}
+function foxlandInteractive(kind, caseId) {
+  if (!foxlandEnabled()) return renderHome();
+  const config = foxlandContent();
+  const isBot = kind === "foxbot";
+  const chosenCase = isBot ? null : config.detective?.find(c => c.id === caseId);
+  const passage = chosenCase ? data.reading.passages.find(p => p.id === chosenCase.passageId) : null;
+  const question = passage?.questions[chosenCase?.questionIndex];
+  const items = isBot ? shuffle([
+    ...shuffle((config.foxbot || []).filter(q => q.errorIndex !== null)).slice(0, 4),
+    ...shuffle((config.foxbot || []).filter(q => q.errorIndex === null)).slice(0, 2)
+  ]) : question ? [chosenCase] : [];
+  if (!items.length) return renderHome();
+  const title = isBot ? "Repair FoxBot" : "Evidence Detective";
+  enterScreen(isBot ? title : passage.title, () => foxlandInteractive(kind, caseId), isBot ? homeTrail() : [...homeTrail(), { title, render: foxlandDetectiveMenu }]);
+  const epoch = screenEpoch;
+  const state = foxlandState();
+  state.interactive ||= [];
+  const session = { kind, at: todayString(), status: "playing", answers: items.map(q => ({ id: q.id, first: {}, hints: [], tries: {}, corrected: [] })) };
+  state.interactive.push(session);
+  if (state.interactive.length > 80) state.interactive.shift();
+  if (passage) {
+    state.seenPassages ||= [];
+    if (!state.seenPassages.includes(passage.id)) state.seenPassages.push(passage.id);
+  }
+  saveGame();
+  let index = 0, stage = isBot ? "judge" : "answer", feedback = null, finished = false;
+  const labels = { judge: "Check", locate: "Find the word", repair: "Repair", answer: "Answer", evidence: "Evidence" };
+  const active = () => !finished && screenEpoch === epoch;
+  function finish(partial = false) {
+    if (!active()) return;
+    finished = true;
+    session.status = partial ? "ended" : "complete";
+    const score = foxlandInteractiveStats(session);
+    session.score = score;
+    saveGame();
+    const reward = !partial && score.total ? recordFoxlandRound({ id: kind }, score.correct, score.total) : "";
+    renderContent(`<section class="panel"><h2>${partial ? "⏸️ Stopped for now" : isBot ? "🤖 FoxBot is ready for action!" : "🔎 Case closed!"}</h2>${reward}<div class="fox-interactive-stats"><p><b>${score.correct}/${score.total}</b> independent first choices</p><p><b>${score.hints}</b> hints used · <b>${score.corrected}</b> corrections completed</p></div><p class="hint">A correction is a win of its own. It never replaces your first-choice record.${partial ? " Finish a whole mission on your next visit to earn stars." : ""}</p><details><summary>See my mission record</summary>${session.answers.map((a, i) => `<article class="fox-attempt-record"><b>${esc(isBot ? items[i].tokens.join(" ") : question.q)}</b><ul>${Object.entries(a.first).map(([key, f]) => `<li>${labels[key]}: ${f.ok ? "✓ correct" : "✗ to review"}${f.hinted ? " · with a hint" : " · without hints"}${a.corrected.includes(key) ? " · corrected later ✓" : ""}</li>`).join("")}</ul></article>`).join("")}</details><button id="fox-interactive-home">🏡 Back to my base</button><button class="ghost" id="fox-interactive-again">${isBot ? "Another FoxBot mission" : "Choose another case"}</button></section>`);
+    $("fox-interactive-home").onclick = renderHome;
+    $("fox-interactive-again").onclick = isBot ? () => foxlandInteractive("foxbot") : foxlandDetectiveMenu;
+  }
+  function hintText() {
+    if (isBot) return stage === "locate" ? "Tap the verb that needs a different form. " + items[index].hint : items[index].hint;
+    return stage === "evidence" ? `Look in paragraph ${chosenCase.paragraph}. Find the sentence that directly supports your answer.` : "Compare every word in the statement with what the article actually says.";
+  }
+  function choose(value, ok) {
+    if (!active() || feedback) return;
+    const record = session.answers[index];
+    record.tries[stage] = (record.tries[stage] || 0) + 1;
+    record.first[stage] ||= { picked: value, ok, hinted: record.hints.includes(stage) };
+    if (ok && !record.first[stage].ok && !record.corrected.includes(stage)) record.corrected.push(stage);
+    saveGame();
+    feedback = { ok, text: ok ? (isBot && (stage === "repair" || items[index].errorIndex === null) ? items[index].explanation : stage === "evidence" ? chosenCase.explanation : "✓ Good detective work. Ready for the next step?") : "That needs another look. You can use a hint, then try again." };
+    render(false);
+    $("fox-interactive-feedback").focus();
+  }
+  function advance() {
+    if (!active() || !feedback?.ok) return;
+    feedback = null;
+    if (isBot && stage === "judge" && items[index].errorIndex !== null) stage = "locate";
+    else if (isBot && stage === "locate") stage = "repair";
+    else if (!isBot && stage === "answer") stage = "evidence";
+    else {
+      index++;
+      if (index >= items.length) return finish();
+      stage = isBot ? "judge" : "answer";
+    }
+    render();
+  }
+  function render(resetPosition = true) {
+    const item = items[index], record = session.answers[index];
+    const locked = !!feedback;
+    let body = "", allSentences = [];
+    if (isBot) {
+      body = `<div class="foxbot-avatar" aria-hidden="true">🤖</div><p class="foxbot-speech">${stage === "locate" ? item.tokens.map((word, i) => `<button class="fox-word-token" data-fox-token="${i}" ${locked ? "disabled" : ""}>${esc(word)}</button>`).join(" ") : item.tokens.map((word, i) => i === item.errorIndex && stage === "repair" ? `<mark>${esc(word)}</mark>` : esc(word)).join(" ")}</p><h3>${stage === "judge" ? "Can FoxBot send this sentence?" : stage === "locate" ? "Tap the word that needs fixing." : "Choose the replacement word."}</h3><div class="choices">${stage === "judge" ? `<button data-fox-choice="good" ${locked ? "disabled" : ""}>✓ Looks good</button><button data-fox-choice="fix" ${locked ? "disabled" : ""}>🔧 Needs a repair</button>` : stage === "repair" ? shuffle([...item.choices.keys()]).map(i => `<button data-fox-choice="${i}" ${locked ? "disabled" : ""}>${esc(item.choices[i])}</button>`).join("") : ""}</div>`;
+    } else {
+      const paragraphs = foxlandEvidenceParagraphs(passage);
+      body = `<h3>${esc(passage.title)}</h3><div class="fox-detective-question"><b>${esc(question.q)}</b><p>${stage === "answer" ? "Read the complete article below, then choose your answer." : `Your answer: ${esc(question.choices[question.answer])}. Now tap the sentence in the article that proves it.`}</p></div><div class="passage fox-detective-passage">${paragraphs.map(p => p.sentences ? `<p><b>${p.number}.</b> ${p.sentences.map(sentence => {
+        const i = allSentences.push(sentence) - 1;
+        return stage === "evidence" ? `<button class="fox-evidence-sentence" data-fox-evidence="${i}" ${locked ? "disabled" : ""}>${esc(sentence)}</button>` : esc(sentence);
+      }).join(" ")}</p>` : `<p class="fox-article-heading">${esc(p.heading)}</p>`).join("")}</div>${stage === "answer" ? `<div class="choices">${shuffle([...question.choices.keys()]).map(i => `<button data-fox-choice="${i}" ${locked ? "disabled" : ""}>${esc(question.choices[i])}</button>`).join("")}</div>` : ""}`;
+    }
+    renderContent(`<section class="panel"><div class="fox-section-head"><span class="fox-eyebrow">${isBot ? `MESSAGE ${index + 1} OF ${items.length}` : "ONE ARTICLE · TWO STEPS"}</span><span class="tag">${labels[stage]}</span></div><h2>${isBot ? "🔧 Repair FoxBot" : "🔎 Evidence Detective"}</h2>${isBot ? `<p class="hint">Some messages are already correct. Check before you repair!</p>` : ""}${body}<div class="fox-interactive-feedback ${feedback ? feedback.ok ? "feedback good" : "feedback bad" : ""}" id="fox-interactive-feedback" tabindex="-1" role="status">${feedback ? `<p>${esc(feedback.text)}</p>${feedback.ok ? `<button id="fox-interactive-next">Next →</button>` : `<button id="fox-interactive-retry">Try again</button>`}` : ""}</div>${record.hints.includes(stage) ? `<p class="fox-stage-hint">💡 ${esc(hintText())}</p>` : !feedback?.ok ? `<button class="ghost small" id="fox-interactive-hint">💡 Give me a hint</button>` : ""}<div><button class="ghost small" id="fox-interactive-end">Stop here · see my record</button></div></section>`, resetPosition);
+    document.querySelectorAll("button[data-fox-choice]").forEach(b => { b.onclick = () => {
+      const value = b.dataset.foxChoice;
+      choose(value, isBot ? stage === "judge" ? value === (item.errorIndex === null ? "good" : "fix") : +value === item.answer : +value === question.answer);
+    }; });
+    document.querySelectorAll("button[data-fox-token]").forEach(b => { b.onclick = () => choose(+b.dataset.foxToken, +b.dataset.foxToken === item.errorIndex); });
+    document.querySelectorAll("button[data-fox-evidence]").forEach(b => { b.onclick = () => choose(+b.dataset.foxEvidence, [chosenCase.evidence, ...(chosenCase.alsoAccept || [])].includes(allSentences[+b.dataset.foxEvidence])); });
+    if (feedback?.ok) $("fox-interactive-next").onclick = advance;
+    else if (feedback) $("fox-interactive-retry").onclick = () => { if (!active() || feedback?.ok) return; feedback = null; render(false); };
+    if (!record.hints.includes(stage) && !feedback?.ok) $("fox-interactive-hint").onclick = () => {
+      if (!active() || feedback?.ok || record.hints.includes(stage)) return;
+      record.hints.push(stage); saveGame(); render(false);
+    };
+    $("fox-interactive-end").onclick = () => finish(true);
+  }
+  render();
+}
 function foxlandQuests() {
   const rounds = foxlandState().rounds;
   const vocabCount = rounds.filter(r => r.id === "signals").length;
@@ -803,7 +948,7 @@ function recordFoxlandRound(quest, correct, total) {
   ensureTodayGame().stars += starsEarned;
   const unlocked = FOXLAND_DECOR.filter(d => d.stars > before && d.stars <= examGame.stars);
   saveGame();
-  return `<div class="fox-reward" role="status"><span class="fox-reward-icon" aria-hidden="true">🦊</span><h3>Mission complete, President Fox Lover!</h3><p>Your crew is back at base. <b>+${starsEarned} stars</b></p>${unlocked.map(d => `<p>${d.icon} New base decoration: <b>${d.name}</b>!</p>`).join("")}<p class="hint">${correct === total ? "Every signal is clear!" : "Your missed questions are saved for another visit."} One mission is a good place to stop.</p></div>`;
+  return `<div class="fox-reward" role="status"><span class="fox-reward-icon" aria-hidden="true">🦊</span><h3>Mission complete, President Fox Lover!</h3><p>Your crew is back at base. <b>+${starsEarned} stars</b></p>${unlocked.map(d => `<p>${d.icon} New base decoration: <b>${d.name}</b>!</p>`).join("")}${state.rounds.length <= 3 && foxlandContent().comic ? `<p>📖 A new comic panel is waiting at your base!</p>` : ""}<p class="hint">${correct === total ? "Every signal is clear!" : "You can revisit your choices in the mission record."} One mission is a good place to stop.</p></div>`;
 }
 function foxlandBaseHTML() {
   const state = foxlandState();
@@ -830,12 +975,22 @@ function renderFoxlandHome(resetPosition = true) {
     <section class="fox-missions" aria-labelledby="fox-missions-title"><div class="fox-section-head"><div><span class="fox-eyebrow">PICK YOUR ADVENTURE</span><h3 id="fox-missions-title">One little mission. Then you decide.</h3></div>${today.length ? `<span class="fox-today">✓ ${today.length} completed today</span>` : ""}</div><p class="fox-section-intro">Six questions, no countdown. Finish one to bring your crew home.</p>
       <div class="fox-mission-grid">${quests.map(q => `<button class="fox-mission-card" data-fox-quest="${q.id}"><span class="fox-mission-icon" aria-hidden="true">${q.icon}</span><span class="fox-eyebrow">${q.place}</span><strong>${q.title}</strong><span>${q.story}</span><span class="fox-mission-meta">${q.count} questions · ${q.topic === "vocab" ? "Vocabulary" : "Grammar"} · +5–10 ⭐</span><span class="fox-mission-go">Let’s go →</span></button>`).join("")}</div>
     </section>
+    <section class="fox-hands-on"><span class="fox-eyebrow">TRY SOMETHING HANDS-ON</span><h3>You’re the expert.</h3><div class="fox-mission-grid"><button class="fox-mission-card" id="foxbot-start"><span class="fox-mission-icon" aria-hidden="true">🤖</span><strong>Repair FoxBot</strong><span>Check the message. Tap the mistake. Make the repair.</span><span class="fox-mission-meta">6 messages · some are already correct</span><span class="fox-mission-go">Check FoxBot →</span></button><button class="fox-mission-card" id="fox-detective-start"><span class="fox-mission-icon" aria-hidden="true">🔎</span><strong>Evidence Detective</strong><span>Read the article, then find the sentence that proves your answer.</span><span class="fox-mission-meta">1 article · answer + evidence</span><span class="fox-mission-go">Choose a case →</span></button></div></section>
     ${foxlandBaseHTML()}
+    ${foxlandComicHTML()}
+    ${foxlandNotebookHTML()}
     <section class="panel fox-practice"><h3>Keep exploring</h3><p>Read a complete story, practice spelling, or listen to your crew.</p><div class="fox-explore-grid"><button class="ghost" data-fox-topic="reading">📚 Reading</button><button class="ghost" data-fox-topic="spell">🔤 Spelling</button><button class="ghost" data-fox-topic="listen">🎧 Listening</button></div>${missed ? `<button class="boss-button" id="boss-review">💥 Boss Review · ${missed} to revisit</button>` : `<p class="hint">✨ Your review queue is clear.</p>`}</section>
     <details class="fox-full-practice"><summary>📋 Full practice & daily missions</summary><div class="panel"><p>Short missions have their own records. Complete a full set here for test scores, daily missions, and badges.</p>${dailyMissionsHTML()}<div class="cards quest-map">${topicCards(moduleWeeksLabel()).filter(t => topicIsAvailable(t.id)).map(t => `<button class="card quest-card" data-topic="${t.id}"><span class="icon">${t.icon}</span><h3>${t.title}</h3><span>${esc(readTopicProgress(t.id)?.text || "Not tried yet")}</span></button>`).join("")}</div></div></details>
     <details class="fox-badge-drawer"><summary>🏅 Your badge collection</summary>${badgesHTML()}</details>
   </div>`, resetPosition);
   document.querySelectorAll("button[data-fox-quest]").forEach(b => { b.onclick = () => startFoxlandQuest(b.dataset.foxQuest); });
+  $("foxbot-start").onclick = () => foxlandInteractive("foxbot");
+  $("fox-detective-start").onclick = foxlandDetectiveMenu;
+  document.querySelectorAll("button[data-fox-route]").forEach(b => { b.onclick = () => {
+    if (state.rounds.length < 2 || !foxlandContent().comic.routes.some(r => r.id === b.dataset.foxRoute)) return;
+    state.comicRoute = b.dataset.foxRoute; saveGame(); renderFoxlandHome(false);
+    $(`fox-route-${state.comicRoute}`).focus();
+  }; });
   document.querySelectorAll("button[data-fox-decor]").forEach(b => { b.onclick = () => {
     const decor = FOXLAND_DECOR.find(d => d.id === b.dataset.foxDecor);
     if (!decor || decor.stars > ensureExamGame().stars) return;
@@ -1993,7 +2148,7 @@ function readPassage(passage, reviewOnly = false) {
     const passageId = passage.id || passage.title;
     const log = examReadingLog();
     // First try = not a review round, and no earlier score or log entry for this passage.
-    const firstTry = !reviewOnly && !readProgress(topicId) && !log.attempts.some(a => a.passageId === passageId);
+    const firstTry = !reviewOnly && !readProgress(topicId) && !log.attempts.some(a => a.passageId === passageId) && !foxlandHasSeenPassage(passageId);
     const answers = [];
     let correct = 0;
     const missed = [];

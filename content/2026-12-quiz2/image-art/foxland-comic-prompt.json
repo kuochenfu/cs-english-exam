@@ -1,0 +1,6 @@
+{
+  "image": "assets/2026-12-quiz2/foxland/rescue-comic.webp",
+  "source": "generated_images/exec-d956290e-7a98-4329-9cd4-6812362d6d51.png",
+  "prompt": "Three equal vertical comic panels, no text. Warm watercolor storybook style. Orange fox with teal scarf and small cream-and-teal robot: find wet map at safe coastal lookout; plan forked route holding radio and rope; arrive at hilltop cat cafe with three cupcakes. Consistent characters, safe friendly scenes, 16:9.",
+  "export": "cwebp -q 86 -resize 1280 720"
+}

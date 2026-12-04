@@ -45,3 +45,32 @@ The suite reached 68 tests (6 for FoxLand), and every deploy passed them.
 - Module 3 HW folder, anchor charts, KISI pp. 49/52/56/59/65/70, and any review packet (see `study_plan.md`)
 - FoxLand: "Practice again" on a finished mission replays the same six questions and earns stars again; a fully wrong mission still earns 5 stars. Both are deliberate for now: stars reward finishing, not accuracy. Revisit if stars start to be farmed.
 - Where the two Pachamanca photos belong
+
+
+## FoxLand interactive round (2026-12-04)
+
+Built by Codex; reviewed, screenshotted, fixed, and committed by Claude.
+
+### What shipped
+
+- **Repair FoxBot:** 12 authored messages (8 with one verb error, 4 already correct), six per mission. Judge, find the word, and repair are separate steps, each with its own first choice.
+- **Evidence Detective:** three cases on existing articles and questions. Answer first, then tap the proving sentence inside the full article. Opening a case marks the article as seen, so later full practice is not counted as an unseen first try in the Reading Report.
+- **Three-panel comic** (*The Case of the Soggy Map*): one panel per completed FoxLand mission, with a radio or rope ending. One 1280×720 WebP, clipped per panel; captions stay HTML.
+- **Mission notebook** on Home: the last five interactive missions, with first choices, hints, and corrections counted separately.
+
+The suite reached 77 tests.
+
+### Review fixes before the commit
+
+- **A second correct evidence sentence.** The plates case accepted only "they never stop moving", but four other sentences in the same article also prove the plates move (creep a few centimeters a year, pull apart, one sinks beneath another, crash and scrape along the Ring of Fire). A child tapping them would have been marked wrong. Cases now take `alsoAccept[]`, and a new test taps every listed sentence for every case; it fails on the old code.
+- **The breadcrumb said "Evidence Detective / Evidence Detective".** The case screen now shows the article title.
+- **The feedback box had no padding,** so its focus ring hugged the text. It now matches the other feedback cards.
+
+### Lessons
+
+1. **"Find the evidence" needs every sentence that proves it, not one.** Read the whole article for each case, the same way MCQs are checked for a second correct answer.
+2. **Another agent's report is not a screenshot.** Both rounds of FoxLand arrived with "browser verification pending"; the two visual problems above only showed up in the screenshots.
+
+### Still open
+
+- Stars can be re-earned by replaying the same FoxBot or detective case; the three cases are a small pool.

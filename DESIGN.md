@@ -182,3 +182,18 @@ Rounded corners everywhere, on one scale: 6px marks, 10px chips and inputs, 12px
 - **Don't** use colored `border-left` callouts or gradient text.
 - **Don't** load fonts or scripts from third-party CDNs; keep the app double-click-and-go.
 - **Don't** ship PNG photos or posters; use WebP (`cwebp -q 86`) or JPEG, and `loading="lazy"` for images in lists.
+
+
+## FoxLand interactive practice (Quiz 2)
+
+FoxBot uses large word buttons within a blue speech card; the next step is always
+manual. Evidence Detective keeps the complete article on screen and turns its
+sentences into keyboard-focusable buttons only after the comprehension answer.
+Hints use the existing info palette. Independent first choices, hints, and
+corrections are displayed separately in results and the Home notebook.
+
+Comic art has three equal columns in one 1280×720 WebP. Each unlocked HTML panel
+clips one column; locked panels render no art or story text. Captions and the two
+ending choices remain HTML, not text painted onto the art. The panels stack on
+small screens. All new controls reuse the existing colors, focus rings, and type
+ramp. No animation or additional motion is required.
