@@ -6,58 +6,183 @@
       "id": "read",
       "topic": "reading",
       "text": "Read one passage and answer every question",
-      "match": ["reading:"]
+      "match": [
+        "reading:"
+      ]
     },
     {
       "id": "spell",
       "topic": "spell",
       "text": "Type a dictation list or finish a phonics game",
-      "match": ["spell:"]
+      "match": [
+        "spell:"
+      ]
     },
     {
       "id": "grammar",
       "topic": "grammar",
       "text": "Score 70% or more on a Units 7-10 grammar set",
-      "match": ["grammar:"],
+      "match": [
+        "grammar:"
+      ],
       "minPct": 70
     },
     {
       "id": "bonus",
       "rotate": [
-        { "id": "bonus-vocab", "topic": "vocab", "text": "Bonus: finish one vocabulary round", "match": ["vocab:"] },
-        { "id": "bonus-listen", "topic": "listen", "text": "Bonus: finish one listening dialogue", "match": ["listen:"] }
+        {
+          "id": "bonus-vocab",
+          "topic": "vocab",
+          "text": "Bonus: finish one vocabulary round",
+          "match": [
+            "vocab:"
+          ]
+        },
+        {
+          "id": "bonus-listen",
+          "topic": "listen",
+          "text": "Bonus: finish one listening dialogue",
+          "match": [
+            "listen:"
+          ]
+        }
       ]
     }
   ],
   "badgeIntro": "Ten Module 3 badges for Quiz 2. Weather the storm with your cat and fox companions!",
   "badges": [
-    { "id": "first_tremor", "name": "First Tremor", "desc": "Complete your first practice round.",
-      "image": "assets/badges/2026-11-midterm/sky_launch.webp", "rule": { "type": "rounds", "count": 1 } },
-    { "id": "safe_shelter", "name": "Safe Shelter", "desc": "Finish all of today's missions.",
-      "image": "assets/badges/2026-11-midterm/garden_key.webp", "rule": { "type": "todayMissions" } },
-    { "id": "steady_foundation", "name": "Steady Foundation", "desc": "Finish all of the daily missions on 3 different days.",
-      "image": "assets/badges/2026-11-midterm/spring_bloom.webp", "rule": { "type": "missionDays", "count": 3 } },
-    { "id": "word_seismograph", "name": "Word Seismograph", "desc": "Score 90% or more in 3 different vocabulary modes.",
-      "image": "assets/badges/2026-11-midterm/word_collector.webp", "rule": { "type": "scores", "keys": ["vocab:"], "min": 90, "count": 3 } },
-    { "id": "sound_tracker", "name": "Sound Tracker", "desc": "Get 100% on a phonics sort game or phonics quiz.",
-      "image": "assets/badges/2026-11-midterm/sound_sorter.webp", "rule": { "type": "scores", "min": 100, "count": 1, "keys": [
-        "spell:m3_w1_ur_ir_sort", "spell:m3_w1_ur_pattern_sort", "spell:m3_w1_ir_pattern_sort", "spell:m3_w2_compound_sort", "spell:m3_w3_vccv_sort",
-        "spell:m3_find_sound", "spell:m3_compound_parts", "spell:m3_vccv_syllables", "spell:m3_spelled_correctly", "spell:m3_spelling_sentences"
-      ] } },
-    { "id": "dictation_ace", "name": "Dictation Ace", "desc": "Type every word right on a whole dictation list (100%).",
-      "image": "assets/badges/2026-11-midterm/dictation_ace.webp", "rule": { "type": "scores", "min": 100, "count": 1, "keys": [
-        "spell:m3_w1_ur_ir:type", "spell:m3_w2_compound:type", "spell:m3_w3_vccv:type"
-      ] } },
-    { "id": "forecaster", "name": "Forecaster", "desc": "Score 90% or more on a Unit 9 (future) set and a Unit 10 (modal verbs) set.",
-      "image": "assets/badges/2026-11-midterm/time_traveler.webp", "rule": { "type": "groups", "min": 90, "groups": [
-        ["grammar:u9-future"],
-        ["grammar:u10-modals"]
-      ] } },
-    { "id": "eruption_explorer", "name": "Eruption Explorer", "desc": "Complete 8 reading passages.",
-      "image": "assets/badges/2026-11-midterm/story_navigator.webp", "rule": { "type": "activities", "category": "reading", "count": 8 } },
-    { "id": "alert_listener", "name": "Alert Listener", "desc": "Complete every listening dialogue.",
-      "image": "assets/badges/2026-11-midterm/watchful_listener.webp", "rule": { "type": "activities", "category": "listen", "count": "all" } },
-    { "id": "storm_tamer", "name": "Storm Tamer", "desc": "Clear Boss Review: answer every saved missed question correctly.",
-      "image": "assets/badges/2026-11-midterm/storm_tamer.webp", "rule": { "type": "bossClear" } }
+    {
+      "id": "first_tremor",
+      "name": "First Tremor",
+      "desc": "Complete your first practice round.",
+      "image": "assets/badges/2026-11-midterm/sky_launch.webp",
+      "rule": {
+        "type": "rounds",
+        "count": 1
+      }
+    },
+    {
+      "id": "safe_shelter",
+      "name": "Safe Shelter",
+      "desc": "Finish all of today's missions.",
+      "image": "assets/badges/2026-11-midterm/garden_key.webp",
+      "rule": {
+        "type": "todayMissions"
+      }
+    },
+    {
+      "id": "steady_foundation",
+      "name": "Steady Foundation",
+      "desc": "Finish all of the daily missions on 3 different days.",
+      "image": "assets/badges/2026-11-midterm/spring_bloom.webp",
+      "rule": {
+        "type": "missionDays",
+        "count": 3
+      }
+    },
+    {
+      "id": "word_seismograph",
+      "name": "Word Seismograph",
+      "desc": "Score 90% or more in 3 different vocabulary modes.",
+      "image": "assets/badges/2026-11-midterm/word_collector.webp",
+      "rule": {
+        "type": "scores",
+        "keys": [
+          "vocab:"
+        ],
+        "min": 90,
+        "count": 3
+      }
+    },
+    {
+      "id": "sound_tracker",
+      "name": "Sound Tracker",
+      "desc": "Get 100% on a phonics sort game or phonics quiz.",
+      "image": "assets/badges/2026-11-midterm/sound_sorter.webp",
+      "rule": {
+        "type": "scores",
+        "min": 100,
+        "count": 1,
+        "keys": [
+          "spell:m3_w1_ur_ir_sort",
+          "spell:m3_w1_ur_pattern_sort",
+          "spell:m3_w1_ir_pattern_sort",
+          "spell:m3_w2_compound_sort",
+          "spell:m3_w3_vccv_sort",
+          "spell:m3_find_sound",
+          "spell:m3_compound_parts",
+          "spell:m3_vccv_syllables",
+          "spell:m3_spelled_correctly",
+          "spell:m3_spelling_sentences"
+        ]
+      }
+    },
+    {
+      "id": "dictation_ace",
+      "name": "Dictation Ace",
+      "desc": "Type every word right on a whole dictation list (100%).",
+      "image": "assets/badges/2026-11-midterm/dictation_ace.webp",
+      "rule": {
+        "type": "scores",
+        "min": 100,
+        "count": 1,
+        "keys": [
+          "spell:m3_w1_ur_ir:type",
+          "spell:m3_w2_compound:type",
+          "spell:m3_w3_vccv:type"
+        ]
+      }
+    },
+    {
+      "id": "forecaster",
+      "name": "Forecaster",
+      "desc": "Score 90% or more on a Lesson 9 (future) set and a Lesson 10 (modal verbs) set.",
+      "image": "assets/badges/2026-11-midterm/time_traveler.webp",
+      "rule": {
+        "type": "groups",
+        "min": 90,
+        "groups": [
+          [
+            "grammar:u9-future",
+            "grammar:mng-l9-book"
+          ],
+          [
+            "grammar:u10-modals",
+            "grammar:mng-l10-book"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "eruption_explorer",
+      "name": "Eruption Explorer",
+      "desc": "Complete 8 reading passages.",
+      "image": "assets/badges/2026-11-midterm/story_navigator.webp",
+      "rule": {
+        "type": "activities",
+        "category": "reading",
+        "count": 8
+      }
+    },
+    {
+      "id": "alert_listener",
+      "name": "Alert Listener",
+      "desc": "Complete every listening dialogue.",
+      "image": "assets/badges/2026-11-midterm/watchful_listener.webp",
+      "rule": {
+        "type": "activities",
+        "category": "listen",
+        "count": "all"
+      }
+    },
+    {
+      "id": "storm_tamer",
+      "name": "Storm Tamer",
+      "desc": "Clear Boss Review: answer every saved missed question correctly.",
+      "image": "assets/badges/2026-11-midterm/storm_tamer.webp",
+      "rule": {
+        "type": "bossClear"
+      }
+    }
   ]
 }

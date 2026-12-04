@@ -11,23 +11,33 @@ Runtime file: `data/exams/2026-12-quiz2/grammar.json`.
 | (top-level `items`, Mixed Practice) | 24 | Generated, Units 7-10 |
 | `mng-l7-book` | 28 | Copied verbatim from the midterm (textbook pp. 28-29) |
 | `mng-l8-book` | 24 | Copied verbatim from the midterm (textbook pp. 32-33) |
+| `mng-l9-book` | 24 | Textbook pp. 36-37 (`raw/202612/..._Grammar_04-05.JPG`), word for word: will / be going to, won't / be not going to, yes/no questions and short answers |
+| `mng-l10-book` | 19 | Textbook pp. 40-41 (`..._Grammar_06-07.JPG`), word for word: circle the modal (the book's two choices), read and match, choose and write from the word bank |
 | `l7-past-regular` | 28 | Copied verbatim from the midterm |
 | `l8-past-irregular` | 32 | Copied verbatim from the midterm |
-| `u9-future` | 30 | Generated: will vs be going to, form, negatives, questions, short answers, hidden subjects |
-| `u10-modals` | 31 | Generated: can/could, may/might, must/mustn't vs don't have to, should, have to/has to |
+| `u9-future` | 30 | Generated: will and be going to forms, negatives, questions, short answers, hidden subjects |
+| `u10-modals` | 31 | Generated: can/could, can/may permission, should, have to/has to/had to, must/mustn't, don't have to |
 | `future-modal-mix` | 22 | Generated: time clues across Units 7-10, error spotting, rewrites |
 | `challenge-q2` | 21 | Generated: find the mistake, wh- questions about a [bracketed] part, tense change, same meaning |
 
 The copied sets keep their ids and items (missed-item history is per exam, so ids do not clash); only the titles changed from "Lesson"/"L" to "Unit".
 
-## Missing materials
+## Textbook pages (received 2026-12-04)
 
-- My Next Grammar Unit 9 and Unit 10 pages have not been photographed, so `u9-future` and `u10-modals` are generated from the standard unit content, not the textbook exercises. When the pages arrive, add `mng-u9-book` / `mng-u10-book` sets like the Unit 7-8 ones.
+`raw/202612/Grade5_2026_Fall_Semester_Quiz2_Grammar_01-07.JPG`: Lesson 7 pp. 28-29, Lesson 8 p. 32, Lesson 9 pp. 36-37, Lesson 10 pp. 40-41. Lessons 7-8 match the midterm's `mng-l7-book` / `mng-l8-book`. Lessons 9-10 became `mng-l9-book` / `mng-l10-book`.
+
+The pages changed two authoring decisions:
+- Lesson 9 says will and be going to "basically have the same meaning". The plan-vs-quick-decision items were removed: `f9-24` / `f9-25` now ask for the sentence with the same meaning, `f9-03` and `mix-08` no longer offer "am going to" as a second right answer, and the `use` tags name the form instead of the meaning.
+- Lesson 10 teaches can (ability, permission), could (past ability), may (permission), should, have to / had to, must, and mustn't, but not might or may for possibility, and not could for polite requests. Those items were rewritten (`m10-04`, `m10-06`, `m10-20`, `m10-30`, `m10-31`), and might is no longer offered as a choice.
+
+The student's own answers on p. 29 show "enjoied" for *enjoy* (vowel + y keeps the y: enjoyed). The `mng-l7-book` item already offers "enjoied" as a wrong choice.
+
+Still missing: Grammar Review Quizzes 6-9 (pp. 99-102).
 
 ## Authoring rules used
 
-- will vs be going to: semantic items only pair the two when the context is clear-cut (quick decision / offer / promise → will; plan with a stated fact such as "Dad bought the tickets" or visible evidence → going to). Where a native speaker could accept both (e.g. "Look at the clouds! It will rain"), the other form is left out of the choices and the item tests form instead.
+- will vs be going to: the textbook treats them as the same meaning, so no item asks which one fits better. An item never offers both forms correctly built.
 - must vs should vs have to: must and have to never appear together as choices. Rule items name the rule ("the law", "the sign says", "school safety rule"); advice items say "only a good idea, not a rule"; "don't have to" items say why it is not needed.
-- The `use` tag is shown before the student answers, so it names the skill ("evidence clue", "advice or rule?") and never the answer.
+- The `use` tag is shown before the student answers, so it names the skill ("be going to + verb", "advice or rule?") and never the answer.
 - -ed sounds use /ɪd/ in new items; the copied textbook items keep the book's /id/.
-- Choice order is shuffled in the file and again at runtime. Correct answer strictly longest: 28 / 240 items (12%).
+- Choice order is shuffled in the file and again at runtime. Correct answer strictly longest: 34 / 274 items with 3+ choices (12%), 283 items in all.

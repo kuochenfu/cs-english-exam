@@ -2,7 +2,8 @@
 
 Source photos:
 - `raw/202612/Grade5_2026_Fall_Semester_Quiz2.JPG` (Quiz 2 notice and study guide)
-- `raw/202609/IMG_5996.JPG` (Fall 2026 spelling & vocabulary list, second page; Weeks 12-14 = Module 3 Weeks 1-3)
+- `raw/202609/IMG_5996.JPG` (Fall 2026 spelling & vocabulary list, second page; Weeks 12-14 = Module 3 Weeks 1-3). `raw/202612/Grade5_2026_Fall_Semester_Quiz2_Spelling_Vocabulary.JPG` is a new photo of the same page; all 36 spelling and 27 vocabulary words match
+- `raw/202612/Grade5_2026_Fall_Semester_Quiz2_Grammar_01-07.JPG` (My Next Grammar 2: Lesson 7 pp. 28-29, Lesson 8 p. 32, Lesson 9 pp. 36-37, Lesson 10 pp. 40-41; see `grammar.md`)
 
 App exam id: `2026-12-quiz2`
 
@@ -35,7 +36,7 @@ Shaded (bonus) vocabulary words: seismograph, lateral. Week 15 (12/7-12/13) is "
 
 All five topics were generated on 2026-12-04 from the notice, the word list, and standard rules, at the Grade 5 high standard (benchmarks in the Quiz 1 plan). No Module 3 homework, anchor charts, or KISI pages were available, so definitions, sentences, and passages are self-written.
 
-- Grammar Units 7-8 reuse the midterm's My Next Grammar Lesson 7-8 textbook sets (same book) and generated sets; Units 9-10 are new generated sets.
+- Grammar Units 7-8 reuse the midterm's My Next Grammar Lesson 7-8 textbook sets (same book) and generated sets. Lessons 9-10 have textbook-exact sets (`mng-l9-book`, `mng-l10-book`, added 2026-12-04 from the photos) plus generated sets that follow the book: will and be going to are taught as the same meaning, and the modals are can, could, may (permission), should, have to, must, mustn't.
 - Reading anchor charts reuse the midterm posters for Author's Purpose, Text Structure, Figurative Language, and Central Idea; Content-Area Words is a new chart without a poster.
 - Badges reuse the midterm cat & fox art with Module 3 names.
 
@@ -46,5 +47,5 @@ Details per topic: `word_lists.md` (vocabulary and spelling), `grammar.md`, `rea
 1. Module 3 HW folder (teacher definitions and homework sentences would replace the self-written ones)
 2. Module 3 anchor charts
 3. Know-It, Show-It pp. 49, 52, 56, 59, 65, 70
-4. My Next Grammar Units 9-10 pages (to add textbook-exact sets like `mng-l7-book`)
+4. ~~My Next Grammar Lessons 9-10 pages~~ — received 2026-12-04. Still missing: Grammar Review Quizzes 6-9 (pp. 99-102)
 5. Any Quiz 2 review packet

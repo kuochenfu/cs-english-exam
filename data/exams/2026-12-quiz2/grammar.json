@@ -3,7 +3,7 @@
   "intro": "Quiz 2 grammar: past simple regular and irregular verbs (Units 7-8), future with will and be going to (Unit 9), and modal verbs (Unit 10). Time clues, hidden subjects, will vs going to, must vs don't have to, error spotting, and rewrites at the Grade 5 high-standard level. Includes the textbook exercises for Units 7-8.",
   "explanation": {
     "title": "Past, Future, and Modals Quick Guide",
-    "intro": "Quiz 2 Grammar 範圍是 My Next Grammar 第 7–10 單元：規則動詞過去式、不規則動詞過去式、未來式 will / be going to、情態助動詞。第 7–8 單元期中考考過，重點在第 9–10 單元。先看時間線索決定時態，再看主詞，最後檢查助動詞後面是不是原形。",
+    "intro": "Quiz 2 Grammar 範圍是 My Next Grammar 第 7–10 單元：規則動詞過去式、不規則動詞過去式、未來式 will / be going to、情態助動詞。第 7–8 單元期中考考過，重點在第 9–10 單元（課本 Lesson 9 pp. 36–37、Lesson 10 pp. 40–41）。先看時間線索決定時態，再看主詞，最後檢查助動詞後面是不是原形。",
     "cards": [
       {
         "term": "U7 Past Simple — -ed Spelling",
@@ -100,18 +100,13 @@
         ]
       },
       {
-        "term": "U9 Will vs Be Going To — Meaning",
-        "formula": "be going to = plan made before · prediction from what you see now (Look!) · will = decision at the moment · offer · promise · prediction / belief (I think…)",
-        "meaning": "已經計畫好、或眼前有證據（Look at the clouds!）用 be going to；說話當下才決定、主動幫忙、承諾、單純猜測用 will。",
+        "term": "U9 Will / Be Going To — Same Meaning",
+        "formula": "I will come. = I am going to come. · She will come. = She is going to come. · They will come. = They are going to come. · contractions: I'll, you'll, she'll, he'll, it'll, we'll, they'll",
+        "meaning": "課本：will 和 be going to 都用來說未來，意思基本上相同（basically have the same meaning）。考試重點是形式：will 後面接原形；be going to 的 be 要跟主詞（am / is / are）。看到 tomorrow、next…、tonight 就用未來式。",
         "examples": [
-          "Look at those dark clouds! It is going to rain.",
-          "\"This bag is heavy.\" \"I'll carry it for you.\"",
-          "We're going to visit Grandma on Sunday. Dad bought the tickets."
-        ],
-        "verbs": [
-          "will",
-          "'ll",
-          "am / is / are going to"
+          "They will move to New York next summer. = They are going to move to New York next summer.",
+          "John is going to see a movie after dinner.",
+          "I'll eat ice cream tomorrow."
         ]
       },
       {
@@ -132,29 +127,18 @@
       },
       {
         "term": "U10 Modal Verbs — Meaning",
-        "formula": "can / can't = ability, permission · could = past ability, polite request · may = permission, maybe · might = maybe · must = rule · mustn't = not allowed · have to / has to = need to · don't have to = not needed · should / shouldn't = advice",
-        "meaning": "must 是規定（必須）；mustn't 是禁止（不可以）；don't have to 是不需要（可以不做）。should 只是建議（最好）。could 是 can 的過去式，也可以禮貌請求。may / might 表示「可能」。",
+        "formula": "can = present ability · could = past ability · can / may = permission · should = advice (a good idea) · have to / has to = necessity · had to = past necessity · must = rule · mustn't = prohibition",
+        "meaning": "課本 Lesson 10：can 現在能力、could 過去能力（couldn't swim last year）、can / may 請求或給許可（May I go out? You may not go out.）、should 建議（好主意）。have to 是「需要」，日常最常用，過去式 had to；must 是規定（Passengers must wear seat belts.）；mustn't 是禁止；don't have to 是不需要。",
         "examples": [
-          "You must leave the beach when the siren sounds.",
-          "You mustn't use the elevator during an earthquake.",
-          "You don't have to bring a pencil. I have one for you."
-        ],
-        "verbs": [
-          "can",
-          "could",
-          "may",
-          "might",
-          "must",
-          "mustn't",
-          "have to",
-          "don't have to",
-          "should"
+          "Ann couldn't skateboard last year, but she can now.",
+          "May I borrow your pen? Sure, here you are.",
+          "I cleaned the windows yesterday. You don't have to clean them now."
         ]
       },
       {
         "term": "U10 Modals — Form",
-        "formula": "modal + base verb · no -s, no to · He can swim. (not: can swims / can to swim) · Can she…? Yes, she can. · has to / have to → Does he have to…? He doesn't have to… · past: could, had to",
-        "meaning": "can、could、may、might、must、should 後面接原形，不加 -s、不加 to，主詞是 he / she 也不變。否定直接加 not，問句把 modal 移到前面。have to 例外：要跟主詞變 has to，否定和問句用 do / does / did。",
+        "formula": "modal + base verb (can, could, may, should, must) · no -s, no to · He can swim. (not: can swims / can to swim) · Can she…? Yes, she can. · has to / have to → Does he have to…? He doesn't have to… · past: could, had to",
+        "meaning": "can、could、may、must、should 後面接原形，不加 -s、不加 to，主詞是 he / she 也不變。否定直接加 not，問句把 modal 移到前面。have to 例外：要跟主詞變 has to，否定和問句用 do / does / did。",
         "examples": [
           "She can swim very fast.",
           "Does Ben have to stay home? Yes, he does.",
@@ -188,8 +172,8 @@
     ],
     "tips": [
       "先看時間線索：yesterday / last… / ago → 過去式；now / Look! → 進行式；tomorrow / next… / tonight → will 或 be going to；every day → 一般現在式。",
-      "Look at the clouds! 這種「眼前有證據」用 be going to；I'll help you. 這種「當下決定、幫忙、承諾」用 will。",
-      "will、can、could、may、might、must、should 後面一律原形：will reach、can swim（不是 will reaches、can swims、must to wear）。",
+      "will = be going to（課本說意思基本相同）：They will move. = They are going to move. 注意 be going to 的 be 要配主詞：I am / she is / they are going to。",
+      "will、can、could、may、must、should 後面一律原形：will reach、can swim（不是 will reaches、can swims、must to wear）。",
       "did、didn't、does、doesn't 後面也是原形：didn't go、Does he have to…?（不是 didn't went、Does he has to）。",
       "mustn't = 不可以；don't have to = 不需要。You don't have to bring a pencil.（不帶也可以）vs You mustn't touch the wires.（禁止）",
       "規定、法律用 must / have to；只是好建議用 should。題目寫 the law、the rule、the sign says 時選 must 或 mustn't。",
@@ -281,7 +265,7 @@
         "erupted"
       ],
       "answer": 2,
-      "use": "evidence clue"
+      "use": "be going to + verb"
     },
     {
       "id": "mix-08",
@@ -289,11 +273,11 @@
       "choices": [
         "will",
         "is",
-        "am going to",
+        "am going",
         "does"
       ],
       "answer": 0,
-      "use": "quick decision"
+      "use": "will + verb"
     },
     {
       "id": "mix-09",
@@ -302,7 +286,7 @@
         "must",
         "mustn't",
         "can't",
-        "might"
+        "couldn't"
       ],
       "answer": 0,
       "use": "rule"
@@ -1114,6 +1098,518 @@
       ]
     },
     {
+      "id": "mng-l9-book",
+      "title": "My Next Grammar Lesson 9 — Textbook Practice (pp. 36-37)",
+      "description": "The textbook exercises, word for word: write the verb with will and with be going to, the negatives won't and be not going to, then complete each yes/no question and its short answer. The book says will and be going to basically have the same meaning.",
+      "items": [
+        {
+          "id": "l9b-01",
+          "q": "(move — will) They ____ to New York next summer.",
+          "choices": [
+            "will move",
+            "will moves",
+            "will to move",
+            "are will move"
+          ],
+          "answer": 0,
+          "use": "p. 36 A"
+        },
+        {
+          "id": "l9b-02",
+          "q": "(move — be going to) They ____ to New York next summer.",
+          "choices": [
+            "are going to moving",
+            "are going to move",
+            "is going to move",
+            "going to move"
+          ],
+          "answer": 1,
+          "use": "p. 36 A"
+        },
+        {
+          "id": "l9b-03",
+          "q": "(see — will) John ____ a movie after dinner.",
+          "choices": [
+            "will sees",
+            "will saw",
+            "will see",
+            "wills see"
+          ],
+          "answer": 2,
+          "use": "p. 36 A"
+        },
+        {
+          "id": "l9b-04",
+          "q": "(see — be going to) John ____ a movie after dinner.",
+          "choices": [
+            "are going to see",
+            "is going see",
+            "is going to sees",
+            "is going to see"
+          ],
+          "answer": 3,
+          "use": "p. 36 A"
+        },
+        {
+          "id": "l9b-05",
+          "q": "(eat — will) I ____ ice cream tomorrow.",
+          "choices": [
+            "will eat",
+            "will ate",
+            "am will eat",
+            "will eating"
+          ],
+          "answer": 0,
+          "use": "p. 36 A"
+        },
+        {
+          "id": "l9b-06",
+          "q": "(eat — be going to) I ____ ice cream tomorrow.",
+          "choices": [
+            "is going to eat",
+            "am going to eat",
+            "am going eat",
+            "going to eat"
+          ],
+          "answer": 1,
+          "use": "p. 36 A"
+        },
+        {
+          "id": "l9b-07",
+          "q": "(not have — won't) They ____ a party tomorrow.",
+          "choices": [
+            "won't to have",
+            "don't will have",
+            "won't have",
+            "won't has"
+          ],
+          "answer": 2,
+          "use": "p. 37 B"
+        },
+        {
+          "id": "l9b-08",
+          "q": "(not have — be not going to) They ____ a party tomorrow.",
+          "choices": [
+            "isn't going to have",
+            "aren't going to having",
+            "don't going to have",
+            "aren't going to have"
+          ],
+          "answer": 3,
+          "use": "p. 37 B"
+        },
+        {
+          "id": "l9b-09",
+          "q": "(not leave — won't) She ____ early tomorrow.",
+          "choices": [
+            "won't leave",
+            "won't leaves",
+            "doesn't will leave",
+            "willn't leave"
+          ],
+          "answer": 0,
+          "use": "p. 37 B"
+        },
+        {
+          "id": "l9b-10",
+          "q": "(not leave — be not going to) She ____ early tomorrow.",
+          "choices": [
+            "aren't going to leave",
+            "isn't going to leave",
+            "isn't going to left",
+            "doesn't going to leave"
+          ],
+          "answer": 1,
+          "use": "p. 37 B"
+        },
+        {
+          "id": "l9b-11",
+          "q": "(not walk — won't) I ____ to school next week.",
+          "choices": [
+            "won't walks",
+            "not will walk",
+            "won't walk",
+            "don't will walk"
+          ],
+          "answer": 2,
+          "use": "p. 37 B"
+        },
+        {
+          "id": "l9b-12",
+          "q": "(not walk — be not going to) I ____ to school next week.",
+          "choices": [
+            "isn't going to walk",
+            "don't going to walk",
+            "am not going walk",
+            "am not going to walk"
+          ],
+          "answer": 3,
+          "use": "p. 37 B"
+        },
+        {
+          "id": "l9b-13",
+          "q": "____ you be in China next summer? Yes, I will.",
+          "choices": [
+            "Will",
+            "Are",
+            "Do",
+            "Is"
+          ],
+          "answer": 0,
+          "use": "p. 37 C"
+        },
+        {
+          "id": "l9b-14",
+          "q": "Will you be in China next summer? Yes, ____.",
+          "choices": [
+            "I am",
+            "I will",
+            "I do",
+            "I'll"
+          ],
+          "answer": 1,
+          "use": "p. 37 C"
+        },
+        {
+          "id": "l9b-15",
+          "q": "____ it going to be hot tomorrow? No, it isn't.",
+          "choices": [
+            "Will",
+            "Does",
+            "Is",
+            "Are"
+          ],
+          "answer": 2,
+          "use": "p. 37 C"
+        },
+        {
+          "id": "l9b-16",
+          "q": "Is it going to be hot tomorrow? No, ____.",
+          "choices": [
+            "it won't",
+            "it doesn't",
+            "it's not going",
+            "it isn't"
+          ],
+          "answer": 3,
+          "use": "p. 37 C"
+        },
+        {
+          "id": "l9b-17",
+          "q": "____ they going to sell cookies tomorrow? Yes, they are.",
+          "choices": [
+            "Are",
+            "Is",
+            "Will",
+            "Do"
+          ],
+          "answer": 0,
+          "use": "p. 37 C"
+        },
+        {
+          "id": "l9b-18",
+          "q": "Are they going to sell cookies tomorrow? Yes, ____.",
+          "choices": [
+            "they will",
+            "they are",
+            "they do",
+            "they're"
+          ],
+          "answer": 1,
+          "use": "p. 37 C"
+        },
+        {
+          "id": "l9b-19",
+          "q": "____ she make breakfast tomorrow morning? Yes, she will.",
+          "choices": [
+            "Is",
+            "Does",
+            "Will",
+            "Are"
+          ],
+          "answer": 2,
+          "use": "p. 37 C"
+        },
+        {
+          "id": "l9b-20",
+          "q": "Will she make breakfast tomorrow morning? Yes, ____.",
+          "choices": [
+            "she is",
+            "she does",
+            "she'll",
+            "she will"
+          ],
+          "answer": 3,
+          "use": "p. 37 C"
+        },
+        {
+          "id": "l9b-21",
+          "q": "____ Sam going to play soccer this weekend? No, he isn't.",
+          "choices": [
+            "Is",
+            "Will",
+            "Does",
+            "Are"
+          ],
+          "answer": 0,
+          "use": "p. 37 C"
+        },
+        {
+          "id": "l9b-22",
+          "q": "Is Sam going to play soccer this weekend? No, ____.",
+          "choices": [
+            "he won't",
+            "he isn't",
+            "he doesn't",
+            "he aren't"
+          ],
+          "answer": 1,
+          "use": "p. 37 C"
+        },
+        {
+          "id": "l9b-23",
+          "q": "____ the boys dance on the stage tomorrow? No, they won't.",
+          "choices": [
+            "Are",
+            "Do",
+            "Will",
+            "Is"
+          ],
+          "answer": 2,
+          "use": "p. 37 C"
+        },
+        {
+          "id": "l9b-24",
+          "q": "Will the boys dance on the stage tomorrow? No, ____.",
+          "choices": [
+            "they aren't",
+            "they don't",
+            "they willn't",
+            "they won't"
+          ],
+          "answer": 3,
+          "use": "p. 37 C"
+        }
+      ]
+    },
+    {
+      "id": "mng-l10-book",
+      "title": "My Next Grammar Lesson 10 — Textbook Practice (pp. 40-41)",
+      "description": "The textbook exercises, word for word: circle the correct modal verb (the book gives two choices), read and match the have to questions with their answers, and choose from has to, had to, must, don't have to, didn't have to, mustn't.",
+      "items": [
+        {
+          "id": "l10b-01",
+          "q": "You finished your homework. You ____ go out and play.",
+          "choices": [
+            "may",
+            "shouldn't"
+          ],
+          "answer": 0,
+          "use": "p. 40 circle"
+        },
+        {
+          "id": "l10b-02",
+          "q": "Your little sister is a baby. She ____ ride the roller coaster.",
+          "choices": [
+            "should",
+            "may not"
+          ],
+          "answer": 1,
+          "use": "p. 40 circle"
+        },
+        {
+          "id": "l10b-03",
+          "q": "It's snowing outside. You ____ wear your jacket.",
+          "choices": [
+            "should",
+            "couldn't"
+          ],
+          "answer": 0,
+          "use": "p. 40 circle"
+        },
+        {
+          "id": "l10b-04",
+          "q": "You have a fever. You ____ stay up late.",
+          "choices": [
+            "shouldn't",
+            "can"
+          ],
+          "answer": 0,
+          "use": "p. 40 circle"
+        },
+        {
+          "id": "l10b-05",
+          "q": "I ____ do this alone. I need your help.",
+          "choices": [
+            "can't",
+            "may"
+          ],
+          "answer": 0,
+          "use": "p. 40 circle"
+        },
+        {
+          "id": "l10b-06",
+          "q": "John ____ read when he was four.",
+          "choices": [
+            "can",
+            "could"
+          ],
+          "answer": 1,
+          "use": "p. 40 circle"
+        },
+        {
+          "id": "l10b-07",
+          "q": "____ I play the piano? Yes, of course.",
+          "choices": [
+            "Can",
+            "Shouldn't"
+          ],
+          "answer": 0,
+          "use": "p. 40 circle"
+        },
+        {
+          "id": "l10b-08",
+          "q": "Ann ____ skateboard last year, but she can now.",
+          "choices": [
+            "can't",
+            "couldn't"
+          ],
+          "answer": 1,
+          "use": "p. 40 circle"
+        },
+        {
+          "id": "l10b-09",
+          "q": "____ I borrow your pen? Sure, here you are.",
+          "choices": [
+            "May",
+            "Should"
+          ],
+          "answer": 0,
+          "use": "p. 40 circle"
+        },
+        {
+          "id": "l10b-10",
+          "q": "Do you have to go now?",
+          "choices": [
+            "No, he doesn't.",
+            "Yes, I do.",
+            "No, they didn't.",
+            "Yes, she did."
+          ],
+          "answer": 1,
+          "use": "p. 41 match"
+        },
+        {
+          "id": "l10b-11",
+          "q": "Does he have to clean his room?",
+          "choices": [
+            "No, he doesn't.",
+            "Yes, I do.",
+            "No, they didn't.",
+            "Yes, she did."
+          ],
+          "answer": 0,
+          "use": "p. 41 match"
+        },
+        {
+          "id": "l10b-12",
+          "q": "Did she have to take a test?",
+          "choices": [
+            "No, he doesn't.",
+            "Yes, I do.",
+            "No, they didn't.",
+            "Yes, she did."
+          ],
+          "answer": 3,
+          "use": "p. 41 match"
+        },
+        {
+          "id": "l10b-13",
+          "q": "Did they have to act in the play?",
+          "choices": [
+            "No, he doesn't.",
+            "Yes, I do.",
+            "No, they didn't.",
+            "Yes, she did."
+          ],
+          "answer": 2,
+          "use": "p. 41 match"
+        },
+        {
+          "id": "l10b-14",
+          "q": "I cleaned the windows yesterday. You ____ clean them now.",
+          "choices": [
+            "don't have to",
+            "had to",
+            "didn't have to",
+            "has to"
+          ],
+          "answer": 0,
+          "use": "p. 41 choose"
+        },
+        {
+          "id": "l10b-15",
+          "q": "I had a bad cold. I ____ stay in bed all day yesterday.",
+          "choices": [
+            "has to",
+            "don't have to",
+            "had to",
+            "mustn't"
+          ],
+          "answer": 2,
+          "use": "p. 41 choose"
+        },
+        {
+          "id": "l10b-16",
+          "q": "My dad's car is broken. He ____ take the subway today.",
+          "choices": [
+            "had to",
+            "didn't have to",
+            "mustn't",
+            "has to"
+          ],
+          "answer": 3,
+          "use": "p. 41 choose"
+        },
+        {
+          "id": "l10b-17",
+          "q": "They had enough time. They ____ hurry.",
+          "choices": [
+            "didn't have to",
+            "don't have to",
+            "had to",
+            "mustn't"
+          ],
+          "answer": 0,
+          "use": "p. 41 choose"
+        },
+        {
+          "id": "l10b-18",
+          "q": "Children ____ take rides from strangers.",
+          "choices": [
+            "has to",
+            "mustn't",
+            "didn't have to",
+            "had to"
+          ],
+          "answer": 1,
+          "use": "p. 41 choose"
+        },
+        {
+          "id": "l10b-19",
+          "q": "Students ____ follow school rules.",
+          "choices": [
+            "has to",
+            "didn't have to",
+            "must",
+            "mustn't"
+          ],
+          "answer": 2,
+          "use": "p. 41 choose"
+        }
+      ]
+    },
+    {
       "id": "l7-past-regular",
       "title": "Unit 7 — Past Simple: Regular Verbs",
       "description": "-ed spelling rules, did / didn't + base verb, questions, short answers, past time words, and -ed sounds.",
@@ -1850,7 +2346,7 @@
     {
       "id": "u9-future",
       "title": "Unit 9 — Future: Will / Be Going To",
-      "description": "Will vs be going to (plans, evidence, offers, promises, quick decisions), form, won't and isn't going to, questions, short answers, will be, and hidden subjects.",
+      "description": "Will and be going to: form, negatives (won't, isn't going to), questions, and short answers. The textbook says the two basically have the same meaning, so these questions test the form, not which one to pick.",
       "items": [
         {
           "id": "f9-01",
@@ -1862,7 +2358,7 @@
             "is going to"
           ],
           "answer": 3,
-          "use": "evidence clue"
+          "use": "be going to + verb"
         },
         {
           "id": "f9-02",
@@ -1874,7 +2370,7 @@
             "sank"
           ],
           "answer": 1,
-          "use": "evidence clue"
+          "use": "be going to + verb"
         },
         {
           "id": "f9-03",
@@ -1882,11 +2378,11 @@
           "choices": [
             "was",
             "did",
-            "am going to",
+            "am going",
             "will"
           ],
           "answer": 3,
-          "use": "offer"
+          "use": "will + verb"
         },
         {
           "id": "f9-04",
@@ -1898,7 +2394,7 @@
             "is going to"
           ],
           "answer": 1,
-          "use": "plan"
+          "use": "be going to + verb"
         },
         {
           "id": "f9-05",
@@ -1910,7 +2406,7 @@
             "'ll take"
           ],
           "answer": 3,
-          "use": "quick decision"
+          "use": "'ll = will"
         },
         {
           "id": "f9-06",
@@ -1922,7 +2418,7 @@
             "not will"
           ],
           "answer": 0,
-          "use": "promise"
+          "use": "won't + verb"
         },
         {
           "id": "f9-07",
@@ -2130,27 +2626,27 @@
         },
         {
           "id": "f9-24",
-          "q": "Which sentence talks about a plan made BEFORE speaking?",
+          "q": "Which sentence has the SAME meaning as \"They will move to New York next summer\"?",
           "choices": [
-            "\"The phone is ringing.\" \"I'll answer it!\"",
-            "We're going to move in July. We found a house.",
-            "\"I need a pencil.\" \"I'll lend you one.\"",
-            "\"I'm cold.\" \"I'll close the window.\""
+            "They moved to New York last summer.",
+            "They are going to move to New York next summer.",
+            "They are moving to New York every summer.",
+            "They are going to moved to New York next summer."
           ],
           "answer": 1,
-          "use": "plan or quick decision?"
+          "use": "will = be going to"
         },
         {
           "id": "f9-25",
-          "q": "Which sentence is a quick decision made AT the moment of speaking?",
+          "q": "Which sentence has the SAME meaning as \"She isn't going to leave early tomorrow\"?",
           "choices": [
-            "We are going to visit Japan next summer.",
-            "Look at that smoke! The volcano is going to erupt.",
-            "It's dark in here. I'll turn on the light.",
-            "My aunt is going to have a baby in May."
+            "She won't leave early tomorrow.",
+            "She didn't leave early yesterday.",
+            "She won't leaves early tomorrow.",
+            "She doesn't leave early every day."
           ],
-          "answer": 2,
-          "use": "plan or quick decision?"
+          "answer": 0,
+          "use": "won't = isn't going to"
         },
         {
           "id": "f9-26",
@@ -2217,7 +2713,7 @@
     {
       "id": "u10-modals",
       "title": "Unit 10 — Modal Verbs",
-      "description": "Can / could, may / might, must / mustn't vs don't have to, should for advice, have to / has to, modal + base verb, questions and negatives, in emergency-safety sentences.",
+      "description": "Can, could (past ability), can / may (permission), should (advice), have to / has to / had to, must (rule), and mustn't (prohibition), as in My Next Grammar Lesson 10.",
       "items": [
         {
           "id": "m10-01",
@@ -2257,15 +2753,15 @@
         },
         {
           "id": "m10-04",
-          "q": "____ you help me carry this water, please?",
+          "q": "\"____ I use your phone to call my mom?\" \"Yes, you can.\"",
           "choices": [
             "Must",
-            "Could",
+            "Can",
             "Should",
             "Are"
           ],
           "answer": 1,
-          "use": "polite request"
+          "use": "permission"
         },
         {
           "id": "m10-05",
@@ -2281,22 +2777,22 @@
         },
         {
           "id": "m10-06",
-          "q": "Take an umbrella. It ____ rain later. The sky looks a little gray.",
+          "q": "We ____ stay inside all day yesterday because of the storm.",
           "choices": [
-            "might",
-            "must",
-            "mustn't",
-            "can't"
+            "have to",
+            "has to",
+            "had to",
+            "must"
           ],
-          "answer": 0,
-          "use": "possibility"
+          "answer": 2,
+          "use": "had to = past necessity"
         },
         {
           "id": "m10-07",
           "q": "This is the law: everyone ____ leave the beach when the tsunami siren sounds.",
           "choices": [
             "must",
-            "might",
+            "could",
             "can",
             "may"
           ],
@@ -2449,15 +2945,15 @@
         },
         {
           "id": "m10-20",
-          "q": "The volcano ____ erupt this year, but the scientists aren't sure.",
+          "q": "The storm ended before the trip, so we ____ cancel it after all.",
           "choices": [
-            "may",
+            "didn't have to",
+            "don't have to",
             "mustn't",
-            "has to",
-            "must"
+            "couldn't to"
           ],
           "answer": 0,
-          "use": "possibility"
+          "use": "didn't have to"
         },
         {
           "id": "m10-21",
@@ -2477,7 +2973,7 @@
           "choices": [
             "must",
             "don't have to",
-            "might",
+            "should",
             "mustn't"
           ],
           "answer": 3,
@@ -2569,27 +3065,27 @@
         },
         {
           "id": "m10-30",
-          "q": "\"Could I borrow your radio, please?\" \"Sure, you ____.\"",
+          "q": "\"Can I borrow your radio, please?\" \"Sure, you ____.\"",
           "choices": [
             "can",
             "must",
-            "could",
-            "couldn't"
+            "should",
+            "can't"
           ],
           "answer": 0,
           "use": "short answer"
         },
         {
           "id": "m10-31",
-          "q": "Kai ____ come to the party. He isn't feeling well, so we aren't sure.",
+          "q": "\"Did they have to leave their houses?\" \"Yes, ____.\"",
           "choices": [
-            "must not",
-            "might not",
-            "can't to",
-            "doesn't have to"
+            "they had",
+            "they did",
+            "they do",
+            "they have to"
           ],
           "answer": 1,
-          "use": "possibility"
+          "use": "short answer"
         }
       ]
     },
@@ -3067,7 +3563,7 @@
           "choices": [
             "Each of the boys have to bring a flashlight.",
             "Did you saw the lightning last night?",
-            "The scientists might studies the lava.",
+            "The scientists can studies the lava.",
             "Nobody is going to swim in the rough sea."
           ],
           "answer": 3,
@@ -3115,7 +3611,7 @@
           "choices": [
             "You mustn't swim here.",
             "You don't need to swim here.",
-            "You might not swim here.",
+            "You can swim here.",
             "You don't have to swim here."
           ],
           "answer": 0,
