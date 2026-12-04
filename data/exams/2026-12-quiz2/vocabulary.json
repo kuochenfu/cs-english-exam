@@ -5,11 +5,11 @@
       "word": "alarming",
       "pos": "adj",
       "definition": "causing worry or fear because something bad may happen",
-      "example": "Scientists noticed an alarming rise in the number of small earthquakes under the volcano.",
+      "example": "Scientists noticed a sudden, alarming rise in the number of small earthquakes under the volcano.",
       "examples": [
         "The news showed alarming pictures of lava flowing toward the houses, and many viewers felt scared.",
         "It is alarming when the ocean suddenly pulls far back from the beach, because a tsunami may be coming.",
-        "The hurricane grew stronger at an alarming speed, so the town had less time to get ready.",
+        "The hurricane grew stronger at a truly alarming speed, so the town had less time to get ready.",
         "The emergency alert made a loud, alarming sound that woke everyone in the house."
       ],
       "synonyms": [
@@ -87,10 +87,10 @@
       "word": "evacuation",
       "pos": "n",
       "definition": "the act of moving people away from a dangerous place to somewhere safe",
-      "example": "The governor ordered an evacuation of every town along the coast before the hurricane arrived.",
+      "example": "The governor ordered the evacuation of every town along the coast before the hurricane arrived.",
       "examples": [
-        "During an evacuation, buses carry families who do not have cars to a safe shelter.",
-        "We practice an evacuation drill twice a year so everyone knows the fastest way out of the building.",
+        "During the evacuation, buses carry families who do not have cars to a safe shelter.",
+        "We practice our evacuation drill twice a year so everyone knows the fastest way out of the building.",
         "The evacuations in two towns near the volcano went smoothly, and no one was hurt.",
         "Police officers directed traffic so that the island's evacuation was quick and safe."
       ],
@@ -208,7 +208,8 @@
       "avoid": [
         "maintenance",
         "repair",
-        "upkeep"
+        "upkeep",
+        "care"
       ],
       "image": "assets/2026-12-quiz2/vocabulary/destruction.webp",
       "imageAlt": "Two children look sadly at a big sandcastle a wave has ruined."
@@ -249,7 +250,7 @@
         "Scientists use seismographs to measure the magnitude of each earthquake.",
         "Nobody understood the magnitude of the disaster, or how huge it really was, until they saw the photos from the air.",
         "An earthquake with a magnitude below 3 is usually too weak for people to feel.",
-        "The two earthquakes had very different magnitudes: one rattled a few dishes, and the other knocked down bridges."
+        "The two earthquakes had very different magnitudes: one measured 3.1, and the other measured 7.5."
       ],
       "synonyms": [
         "size",
@@ -311,7 +312,8 @@
         "prior",
         "mobile",
         "previous",
-        "earlier"
+        "earlier",
+        "fixed"
       ],
       "image": "assets/2026-12-quiz2/vocabulary/modified.webp",
       "imageAlt": "A child adds bright new wooden braces to a cardboard model house."
@@ -370,7 +372,8 @@
         "at last",
         "in the end",
         "original",
-        "unchanged"
+        "unchanged",
+        "follow"
       ],
       "image": "assets/2026-12-quiz2/vocabulary/prior.webp",
       "imageAlt": "A child packs an emergency bag while a storm is still far away."
@@ -380,7 +383,7 @@
       "word": "radiate",
       "pos": "v",
       "definition": "to spread out in every direction from a center",
-      "example": "After every earthquake, cracks radiate from the spot where the shaking is strongest.",
+      "example": "During every earthquake, waves radiate from the spot where the rocks first break.",
       "examples": [
         "Heat radiated from the lava flow yesterday, so the scientists could not stand close to it.",
         "Earthquake waves always radiate outward from the center like ripples in a pond.",
@@ -458,7 +461,7 @@
       "definition": "toward or at the side; sideways",
       "example": "The shaking was lateral, so it pushed the bookcase sideways instead of up and down.",
       "examples": [
-        "In a lateral earthquake, the ground slides sideways instead of up and down.",
+        "Along a lateral fault, the ground slides sideways instead of up and down.",
         "The crab made a quick lateral move, scuttling sideways away from the wave.",
         "The soccer player's lateral pass went sideways across the field to her teammate.",
         "The earthquake's force was lateral: it pushed the train tracks a few feet to the side, not up or down."
@@ -550,7 +553,9 @@
       "avoid": [
         "literally",
         "later",
-        "prior"
+        "prior",
+        "earlier",
+        "previous"
       ],
       "image": "assets/2026-12-quiz2/vocabulary/eventually.webp",
       "imageAlt": "Three panels show a child plant a seed, water it, and finally stand by a tall sunflower."
@@ -618,7 +623,7 @@
         "The hurricane brought heavy rain to the whole coastal region.",
         "Many regions along the Pacific Ocean have active volcanoes.",
         "Rescue workers flew to the northern region of the island, where the tsunami had hit hardest.",
-        "The desert region gets very little rain, so floods there are rare."
+        "The desert region gets very little rain, so the ground there is dry most of the year."
       ],
       "synonyms": [
         "area",
@@ -638,7 +643,7 @@
       "example": "The storm surge was so high that it pushed seawater three blocks into town.",
       "examples": [
         "A surge of water rushed through the streets when the levee broke.",
-        "The hurricane caused two surges: one in the morning and a bigger one at night.",
+        "The hurricane pushed two surges of seawater onto the beach: one in the morning and a bigger one at night.",
         "There was a sudden surge of people at the store as everyone bought water before the storm.",
         "When the dam cracked, a surge of muddy water flooded the valley."
       ],
@@ -674,7 +679,10 @@
         "tracking"
       ],
       "image": "assets/2026-12-quiz2/vocabulary/track.webp",
-      "imageAlt": "A child follows a hurricane's dotted path on a big weather screen."
+      "imageAlt": "A child follows a hurricane's dotted path on a big weather screen.",
+      "avoid": [
+        "following"
+      ]
     }
   ],
   "practiceSets": [
@@ -1255,7 +1263,7 @@
           "answer": 3
         },
         {
-          "q": "Blank 2: By Tuesday, Rosa had grown to a ____ 4 storm, and its winds were getting stronger at an alarming speed.",
+          "q": "Blank 2: By Tuesday, Rosa had grown to a ____ 4 storm, and its winds were getting stronger by the hour.",
           "choices": [
             "foundation",
             "category",
@@ -1265,7 +1273,7 @@
           "answer": 1
         },
         {
-          "q": "Blank 3: By Tuesday, Rosa had grown to a Category 4 storm, and its winds were getting stronger at an ____ speed.",
+          "q": "Blank 3: By Tuesday, Rosa's winds were getting stronger at a truly ____ speed.",
           "choices": [
             "widespread",
             "anchored",
@@ -1285,7 +1293,7 @@
           "answer": 1
         },
         {
-          "q": "Blank 5: They knew that Rosa's storm ____ could push seawater three blocks into town, and that staying behind could have a deadly consequence.",
+          "q": "Blank 5: They knew that Rosa's storm ____ could push seawater three blocks into town.",
           "choices": [
             "category",
             "region",
@@ -1295,7 +1303,7 @@
           "answer": 2
         },
         {
-          "q": "Blank 6: They knew that Rosa's storm surge could push seawater three blocks into town, and that staying behind could have a deadly ____.",
+          "q": "Blank 6: They also knew that staying behind during the storm could have a deadly ____.",
           "choices": [
             "consequence",
             "category",
@@ -1649,6 +1657,28 @@
           "answer": 3
         }
       ]
+    }
+  ],
+  "extraDistractors": [
+    {
+      "word": "neatly",
+      "pos": "adv",
+      "definition": "in a tidy, careful way"
+    },
+    {
+      "word": "politely",
+      "pos": "adv",
+      "definition": "in a kind way that shows good manners"
+    },
+    {
+      "word": "cheerfully",
+      "pos": "adv",
+      "definition": "in a happy, bright way"
+    },
+    {
+      "word": "upstairs",
+      "pos": "adv",
+      "definition": "on or to a higher floor of a building"
     }
   ]
 }

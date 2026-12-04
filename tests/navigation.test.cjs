@@ -965,3 +965,24 @@ test('every Quiz 2 word and passage has an illustration that exists', () => {
   for (const w of quiz2.vocabulary.words) { assert.ok(w.image && fs.existsSync(w.image), w.word); assert.ok(w.imageAlt, w.word + ' alt'); }
   for (const p of quiz2.reading.passages) { assert.ok(p.image && fs.existsSync(p.image), p.id); assert.ok(p.imageAlt, p.id + ' alt'); }
 });
+
+test('Quiz 2 adverb questions offer only adverbs as wrong choices', () => {
+  const h = quiz2Harness();
+  const adverbs = new Set(['literally', 'eventually', ...quiz2.vocabulary.extraDistractors.map(x => x.word)]);
+  let checked = 0;
+  for (let round = 0; round < 6; round++) for (const mode of ['m2', 'm3']) {
+    h.run('vocabularyTopic()');
+    h.element(mode).onclick();
+    for (let q = 0; q < 30; q++) {
+      const html = h.element('app').innerHTML;
+      const m = html.match(/<div class="question">([\s\S]*?)<\/div>/);
+      if (!m) break;
+      const choices = [...html.matchAll(/<button data-idx="\d+">([^<]*)<\/button>/g)].map(x => x[1]);
+      if (choices.some(c => c === 'literally' || c === 'eventually')) { checked++; for (const c of choices) assert.ok(adverbs.has(c), `${m[1]} offers ${c}`); }
+      h.choices()[0].onclick();
+      const next = h.element('quiz-next');
+      if (typeof next.onclick === 'function') { const go = next.onclick; next.onclick = null; go(); } else h.flush();
+    }
+  }
+  assert.ok(checked >= 6, `only ${checked} adverb questions seen`);
+});

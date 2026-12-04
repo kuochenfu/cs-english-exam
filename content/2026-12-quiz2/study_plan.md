@@ -41,6 +41,15 @@ All five topics were generated on 2026-12-04 from the notice, the word list, and
 - Illustrations (2026-12-04, Codex image_gen in the midterm style): 27 vocabulary pictures (`assets/2026-12-quiz2/vocabulary/`, 512x512) and 10 passage pictures (`assets/2026-12-quiz2/passages/`, 1280x720); prompts and alt text in `image-art/prompts.json` and `image-art/reading-prompts.json`. All scenes are calm and safe: victim shows a rescued, smiling child; surge shows a family watching from a safe hilltop.
 - Badges: 10 painted Module 3 cat & fox badges (`assets/badges/2026-12-quiz2/`, drawn with Codex image_gen on 2026-12-04; prompts in `badge-art/prompts.json`).
 
+## Independent Review (2026-12-04)
+
+Six reviewers (two for reading, one each for vocabulary, spelling, grammar, and listening) checked every item for a second correct answer, a wrong key, giveaways, factual errors, and textbook scope. All 161 findings were checked against the data before fixing.
+- Grammar: 122 `use` tags named the answer or the rule that picks it (e.g. "go → went"); they now say only "past form", "irregular past", "future", "modal", and the like. Second correct answers fixed in `mng8-20` (saw), `rq8-01` (helped), `rq6-07`, `rq6-08`; the school-rule item `m10-23` now keys must, as Lesson 10 does. The textbook transcriptions matched the photos.
+- Vocabulary: "an ____" gave away evacuation and alarming; magnitude and surge sentences that another word also fit; story-cloze blanks whose sentence showed the next blank's answer; avoid[] additions for synonym/antonym overlaps; three science fixes (desert floods, lateral fault, radiating waves). The two adverbs now get adverb distractors from `extraDistractors`.
+- Reading: a poem T/F that the text could not settle, a Krafft sample answer and date beyond the passage, the tide/surge T/F, two skill tags, and the Content-Area Words chart quoting three test answers.
+- Spelling: the /ûr/ /îr/ intro showed raw `<i>` tags; two compound-word items answerable by spotting a hyphen or space.
+- Listening: the emergency-kit timeline, the drill's "strong foundation" reasoning (safety), the science-fair vent, and three answer-length giveaways.
+
 Details per topic: `word_lists.md` (vocabulary and spelling), `grammar.md`, `reading.md`.
 
 ## Missing Reference Material

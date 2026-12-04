@@ -1160,7 +1160,8 @@ function vocabularyTopic(context = {}) {
   const avoidSet = (w) => new Set((w.avoid || []).map(a => a.toLowerCase()));
   const wrongsFor = (w, n = 3) => {
     const avoid = avoidSet(w);
-    const others = words.filter(x => x.word !== w.word && !avoid.has(x.word.toLowerCase()));
+    // extraDistractors: wrong-answer-only words for a part of speech the list has too few of (Quiz 2 adverbs).
+    const others = [...words, ...(data.vocabulary.extraDistractors || [])].filter(x => x.word !== w.word && !avoid.has(x.word.toLowerCase()));
     const same = others.filter(x => posKey(x) === posKey(w));
     const pool = same.length >= n ? same : others;
     return shuffle(pool).slice(0, n);

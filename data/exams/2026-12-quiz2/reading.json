@@ -227,7 +227,7 @@
         },
         {
           "label": "Renaming with or",
-          "text": "\"lateral, or sideways, motion\": the word after <i>or</i> renames the hard word."
+          "text": "\"a dormant, or sleeping, volcano\": the word after <i>or</i> renames the hard word."
         },
         {
           "label": "Text features",
@@ -235,7 +235,7 @@
         },
         {
           "label": "Word parts (roots)",
-          "text": "<i>seismo-</i> shake · <i>geo-</i> earth · <i>magni-</i> great, large · <i>-graph</i> write, record · <i>-logy</i> study of · <i>-meter</i> measure · <i>radi-</i> ray, spreading from a center · <i>tele-</i> far."
+          "text": "<i>seismo-</i> shake · <i>geo-</i> earth · <i>magni-</i> great, large · <i>-graph</i> write, record · <i>-logy</i> study of · <i>-meter</i> measure · <i>tele-</i> far."
         },
         {
           "label": "Examples and comparisons",
@@ -249,10 +249,10 @@
         "Break the word into parts. Use roots you know (seismo + graph = shake + write).",
         "Put your meaning back into the sentence. If it makes sense there, you have it."
       ],
-      "tip": "Test questions about a word's meaning are answered by THIS text. A choice can be a real meaning of the word and still be wrong because it does not fit this sentence (confer can mean \"give an award,\" but scientists who \"confer by radio\" are talking together).",
+      "tip": "Test questions about a word's meaning are answered by THIS text. A choice can be a real meaning of the word and still be wrong because it does not fit this sentence (a storm's eye is not the eye you see with; in a diagram it is the calm center of the storm).",
       "ex": [
         "<i>\"Melted rock underground is called <b>magma</b>.\"</i><br><b>Definition signal.</b> <i>is called</i> tells you the sentence defines the word: magma is melted rock underground. When it reaches the surface, the same rock is called lava.",
-        "<i>\"Seismic waves shove the ground back and forth, and this lateral, or sideways, motion shakes the building.\"</i><br><b>Renaming with or.</b> The commas and <i>or</i> tell you lateral means sideways.",
+        "<i>\"The shaking ground caused lateral, or sideways, movement in the bridge.\"</i><br><b>Renaming with or.</b> The commas and <i>or</i> tell you lateral means sideways.",
         "<i>seismograph</i> = <i>seismo-</i> (shake) + <i>-graph</i> (write). <i>geology</i> = <i>geo-</i> (earth) + <i>-logy</i> (study of).<br><b>Word parts.</b> A seismograph is an instrument that records shaking; geology is the study of the earth. The same roots unlock <i>seismology</i>, <i>geography</i>, and <i>photograph</i>.",
         "<i>\"The earthquake's <b>magnitude</b> was 7.1.\"</i><br><b>Root + context.</b> <i>magni-</i> means great, as in <i>magnify</i>. With the number in the sentence, magnitude means how great, or how strong, the earthquake was.",
         "<i>A diagram of a hurricane has a label on its calm center: <b>eye</b>. The caption says: \"The strongest winds blow in the eyewall, the ring of clouds around the eye.\"</i><br><b>Text features.</b> The label and the caption define both words, so read them before you guess."
@@ -692,7 +692,7 @@
           "skill": "vocab_context"
         },
         {
-          "q": "In paragraph 2, scientists say an earthquake \"triggered\" a tsunami. What does triggered mean?",
+          "q": "In paragraph 2, the article says most tsunamis are \"triggered by large earthquakes.\" What does triggered mean?",
           "choices": [
             "measured the size of",
             "stopped before it formed",
@@ -700,7 +700,7 @@
             "caused to begin"
           ],
           "answer": 3,
-          "skill": "content_area_words"
+          "skill": "vocab_context"
         },
         {
           "q": "Which clue in paragraph 5 best helps a reader understand what a buoy is?",
@@ -976,7 +976,7 @@
           "skill": "evidence"
         },
         {
-          "q": "True or False: A surge that arrives at high tide rises higher than it would at low tide.",
+          "q": "True or False: When a surge arrives at high tide, the water reaches higher on land than it would at low tide.",
           "choices": [
             "True",
             "False"
@@ -1329,7 +1329,7 @@
             "by measuring its width with weather satellites"
           ],
           "answer": 2,
-          "skill": "content_area_words"
+          "skill": "evidence"
         },
         {
           "q": "The heading \"Size and Lifespan\" tells what the section is about. Based on paragraph 4, what does lifespan mean?",
@@ -1419,7 +1419,7 @@
         "authors_purpose",
         "evidence"
       ],
-      "body": "A biography. Paragraphs are numbered.\n\n<b>Katia and Maurice Krafft: The Volcano Chasers</b>\n\n1 Most people run away from an erupting volcano. Katia and Maurice Krafft ran toward them. For about twenty years, this French couple of volcanologists traveled the world to watch, photograph, and film eruptions up close. Their pictures thrilled audiences, but their greatest gift was a lesson that saved lives.\n\n<b>Two Volcano Lovers</b>\n2 Katia was born in 1942 and Maurice in 1946, both in the Alsace region of eastern France. Each became fascinated by volcanoes while still young. They met as students at the University of Strasbourg and married in 1970. Soon they set off together to study volcanoes wherever the earth was erupting.\n\n<b>Life at the Edge</b>\n3 For the Kraffts, an erupting volcano was a magnet that pulled them across oceans. They visited eruptions on several continents, often getting closer than almost anyone else dared. Katia became known for her photographs, and Maurice for his films. Together they wrote books, gave talks, and made movies that showed people what an eruption really looks like: glowing fountains, rivers of lava, and boiling clouds of ash.\n\n<b>A Tragedy Changes Their Mission</b>\n4 In November 1985, a volcano called Nevado del Ruiz erupted in Colombia. The eruption melted snow and ice on the mountain's top, and the water mixed with ash and rock to form fast-moving mudflows. Hours later, the mudflows buried the town of Armero, far down the valley. More than 20,000 people died. Scientists had warned that the volcano was dangerous, but the warnings did not lead to an evacuation in time.\n\n5 The disaster changed the Kraffts. They decided that their films could do more than amaze people; they could teach them. Working with an international group of scientists, they helped make a video that showed, clearly and frighteningly, what volcanic dangers look like. The idea was simple: if officials and villagers could see the danger with their own eyes, they would be more likely to take warnings seriously.\n\n<b>The Last Eruption</b>\n6 In June 1991, the Kraffts traveled to Mount Unzen in Japan to film its eruption. On June 3, a <b>pyroclastic flow</b>, a fast avalanche of hot gas, ash, and rock, rushed down the mountain and swept over the place where they were standing. The Kraffts were among more than forty people who were killed that day.\n\n<b>A Lasting Legacy</b>\n7 Their work did not end with them. That same spring, another volcano, Mount Pinatubo in the Philippines, was showing signs that it would erupt. The Kraffts' video was shown to officials and people living near the mountain. Many people who watched it understood the danger and agreed to leave. On June 15, 1991, just twelve days after the Kraffts died, Pinatubo erupted in one of the largest eruptions of the twentieth century. Because so many people had already evacuated, many thousands of lives were saved.\n\n8 Today, the Kraffts' photographs and films are still used to teach people about volcanoes. Their story shows that understanding danger is the first step toward escaping it.",
+      "body": "A biography. Paragraphs are numbered.\n\n<b>Katia and Maurice Krafft: The Volcano Chasers</b>\n\n1 Most people run away from erupting volcanoes. Katia and Maurice Krafft ran toward them. For about twenty years, this French couple of volcanologists traveled the world to watch, photograph, and film eruptions up close. Their pictures thrilled audiences, but their greatest gift was a lesson that saved lives.\n\n<b>Two Volcano Lovers</b>\n2 Katia was born in 1942 and Maurice in 1946, both in the Alsace region of eastern France. Each became fascinated by volcanoes while still young. They met as students at the University of Strasbourg and married in 1970. Soon they set off together to study volcanoes wherever the earth was erupting.\n\n<b>Life at the Edge</b>\n3 For the Kraffts, an erupting volcano was a magnet that pulled them across oceans. They visited eruptions on several continents, often getting closer than almost anyone else dared. Katia became known for her photographs, and Maurice for his films. Together they wrote books, gave talks, and made movies that showed people what an eruption really looks like: glowing fountains, rivers of lava, and boiling clouds of ash.\n\n<b>A Tragedy Changes Their Mission</b>\n4 In November 1985, a volcano called Nevado del Ruiz erupted in Colombia. The eruption melted snow and ice on the mountain's top, and the water mixed with ash and rock to form fast-moving mudflows. Hours later, the mudflows buried the town of Armero, far down the valley. More than 20,000 people died. Scientists had warned that the volcano was dangerous, but the warnings did not lead to an evacuation in time.\n\n5 The disaster changed the Kraffts. They decided that their films could do more than amaze people; they could teach them. Working with an international group of scientists, they helped make a video that showed, clearly and frighteningly, what volcanic dangers look like. The idea was simple: if officials and villagers could see the danger with their own eyes, they would be more likely to take warnings seriously.\n\n<b>The Last Eruption</b>\n6 In 1991, the Kraffts traveled to Mount Unzen in Japan to film its eruption. On June 3, a <b>pyroclastic flow</b>, a fast avalanche of hot gas, ash, and rock, rushed down the mountain and swept over the place where they were standing. The Kraffts were among more than forty people who were killed that day.\n\n<b>A Lasting Legacy</b>\n7 Their work did not end with them. That same spring, another volcano, Mount Pinatubo in the Philippines, was showing signs that it would erupt. The Kraffts' video was shown to officials and people living near the mountain. Many people who watched it understood the danger and agreed to leave. On June 15, 1991, just twelve days after the Kraffts died, Pinatubo erupted in one of the largest eruptions of the twentieth century. Because so many people had already evacuated, many thousands of lives were saved.\n\n8 Today, the Kraffts' photographs and films are still used to teach people about volcanoes. Their story shows that understanding danger is the first step toward escaping it.",
       "questions": [
         {
           "q": "True or False: The Kraffts died during the eruption of Mount Pinatubo.",
@@ -1552,7 +1552,7 @@
         {
           "q": "How did the Kraffts' work help save lives even after they died? Use at least two details from the passage.",
           "type": "short",
-          "sampleAnswer": "After the Armero disaster, the Kraffts helped make a video showing what volcanic dangers look like. After they died at Mount Unzen, the video was shown to officials and people near Mount Pinatubo. Many people understood the danger and agreed to leave, so when Pinatubo erupted twelve days after the Kraffts died, many thousands of lives were saved.",
+          "sampleAnswer": "After the Armero disaster, the Kraffts helped make a video showing what volcanic dangers look like. In the spring of 1991, the video was shown to officials and people living near Mount Pinatubo. Many people understood the danger and agreed to leave, so when Pinatubo erupted on June 15, twelve days after the Kraffts died at Mount Unzen, many thousands of lives were saved.",
           "skill": "evidence"
         }
       ],
@@ -1734,12 +1734,12 @@
           "skill": "evidence"
         },
         {
-          "q": "True or False: In Text 2, the village was empty when the giant woke.",
+          "q": "True or False: In Text 2, the villagers stayed in their homes while the giant raged.",
           "choices": [
             "True",
             "False"
           ],
-          "answer": 0,
+          "answer": 1,
           "skill": "evidence"
         },
         {

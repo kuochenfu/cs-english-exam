@@ -318,7 +318,7 @@
       "id": "m3_find_sound",
       "title": "Phonics — /ûr/ or /îr/? Find the Sound (Week 1)",
       "quiz": true,
-      "intro": "Know-It, Show-It pp. 49 & 52 style. Say each word quietly. /ûr/ is the sound in <i>her</i>, <i>bird</i>, <i>turn</i>, <i>earth</i>, and <i>word</i>. /îr/ is the sound in <i>deer</i>, <i>ear</i>, and <i>pier</i>. Watch out for /âr/ (care), /är/ (car), and /ôr/ (more).",
+      "intro": "Know-It, Show-It pp. 49 & 52 style. Say each word quietly. /ûr/ is the sound in her, bird, turn, earth, and word. /îr/ is the sound in deer, ear, and pier. Watch out for /âr/ (care), /är/ (car), and /ôr/ (more).",
       "items": [
         {
           "q": "1. Which word has the /ûr/ sound, as in <i>her</i>? <i>The earth shook for ten seconds.</i>",
@@ -759,20 +759,20 @@
           "answer": 0
         },
         {
-          "q": "21. Which compound word is written as <b>two separate words</b>?",
+          "q": "21. Which pair of words stays as <b>two separate words</b> in its compound word?",
           "choices": [
-            "teammate",
-            "first aid",
-            "uproar",
-            "part-time"
+            "team + mate",
+            "first + aid",
+            "up + roar",
+            "wheel + chair"
           ],
           "answer": 1
         },
         {
-          "q": "22. Which compound word needs <b>hyphens</b>?",
+          "q": "22. Which compound word needs <b>hyphens</b> when it comes before a noun?",
           "choices": [
             "out spoken",
-            "up-to-date",
+            "up to date",
             "wheel chair",
             "head ache"
           ],

@@ -39,6 +39,6 @@ Grammar Review Quizzes 6-9 (pp. 99-102) arrived later the same day and became `m
 
 - will vs be going to: the textbook treats them as the same meaning, so no item asks which one fits better. An item never offers both forms correctly built.
 - must vs should vs have to: must and have to never appear together as choices. Rule items name the rule ("the law", "the sign says", "school safety rule"); advice items say "only a good idea, not a rule"; "don't have to" items say why it is not needed.
-- The `use` tag is shown before the student answers, so it names the skill ("be going to + verb", "advice or rule?") and never the answer.
+- The `use` tag is shown before the student answers, so it stays neutral ("past form", "irregular past", "-ed sound", "future", "modal", "find the mistake"). The 2026-12-04 review replaced 122 tags that named the answer or the rule that picks it (e.g. "go → went", "past ability").
 - -ed sounds use /ɪd/ in new items; the copied textbook items keep the book's /id/.
 - Choice order is shuffled in the file and again at runtime. Correct answer strictly longest: 34 / 274 items with 3+ choices (12%), 283 items in all.

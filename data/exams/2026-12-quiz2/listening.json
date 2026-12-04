@@ -56,7 +56,7 @@
         },
         {
           "speaker": "Dad",
-          "text": "That is very mature of you. Let's finish the kit before lunch, and then we can both relax a little."
+          "text": "That is very mature of you. When I get back from the store, we will finish the kit together this afternoon."
         }
       ],
       "questions": [
@@ -160,7 +160,7 @@
         },
         {
           "speaker": "Priya",
-          "text": "I think the problem is the opening at the top. You made it so narrow that the foam can't get out."
+          "text": "I think the problem is the opening at the top. You made it so narrow that the clay closed it up, and the foam can't get out."
         },
         {
           "speaker": "Sam",
@@ -266,7 +266,7 @@
             "Tonight after dinner",
             "On Thursday morning",
             "At three o'clock today",
-            "At lunch tomorrow, in the library"
+            "At lunch tomorrow"
           ],
           "answer": 3
         },
@@ -308,7 +308,7 @@
         },
         {
           "speaker": "Nora",
-          "text": "Not while the ground is still shaking. Our school was built on a strong foundation, and running is how most people get hurt. We go outside only after the shaking stops."
+          "text": "Not while the ground is still shaking. Running is how most people get hurt, because you can fall or be hit by things that drop. We go outside only after the shaking stops."
         },
         {
           "speaker": "Ben",
@@ -635,8 +635,8 @@
           "choices": [
             "It is getting close to the islands.",
             "The cone on the map is getting wider.",
-            "It is moving very slowly over the land.",
-            "It is moving over warm water, which gives it energy."
+            "It is moving slowly over dry land.",
+            "It is moving over warm ocean water."
           ],
           "answer": 3
         },
@@ -783,7 +783,7 @@
         {
           "q": "Why will the wet books be thrown away?",
           "choices": [
-            "They might grow mold if they are kept.",
+            "They might grow mold.",
             "Nobody reads them anymore.",
             "They are too heavy to carry.",
             "The librarian does not want them."

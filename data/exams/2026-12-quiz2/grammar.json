@@ -265,7 +265,7 @@
         "erupted"
       ],
       "answer": 2,
-      "use": "be going to + verb"
+      "use": "future"
     },
     {
       "id": "mix-08",
@@ -277,7 +277,7 @@
         "does"
       ],
       "answer": 0,
-      "use": "will + verb"
+      "use": "future"
     },
     {
       "id": "mix-09",
@@ -301,7 +301,7 @@
         "mustn't"
       ],
       "answer": 1,
-      "use": "not needed"
+      "use": "modal"
     },
     {
       "id": "mix-11",
@@ -313,7 +313,7 @@
         "could to"
       ],
       "answer": 2,
-      "use": "past ability"
+      "use": "modal"
     },
     {
       "id": "mix-12",
@@ -445,7 +445,7 @@
         "Do"
       ],
       "answer": 0,
-      "use": "permission"
+      "use": "modal"
     },
     {
       "id": "mix-23",
@@ -488,7 +488,7 @@
             "Did / rain"
           ],
           "answer": 3,
-          "use": "did + base"
+          "use": "past: negative / question"
         },
         {
           "id": "mng7-02",
@@ -500,7 +500,7 @@
             "waitted"
           ],
           "answer": 0,
-          "use": "add -ed"
+          "use": "past form"
         },
         {
           "id": "mng7-03",
@@ -512,7 +512,7 @@
             "doesn't clean"
           ],
           "answer": 1,
-          "use": "didn't + base"
+          "use": "past: negative / question"
         },
         {
           "id": "mng7-04",
@@ -524,7 +524,7 @@
             "Were / enjoy"
           ],
           "answer": 2,
-          "use": "did + base"
+          "use": "past: negative / question"
         },
         {
           "id": "mng7-05",
@@ -536,7 +536,7 @@
             "asked"
           ],
           "answer": 3,
-          "use": "add -ed"
+          "use": "past form"
         },
         {
           "id": "mng7-06",
@@ -548,7 +548,7 @@
             "married"
           ],
           "answer": 3,
-          "use": "consonant + y → -ied"
+          "use": "past form"
         },
         {
           "id": "mng7-07",
@@ -560,7 +560,7 @@
             "hopped"
           ],
           "answer": 2,
-          "use": "e → add -d"
+          "use": "past form"
         },
         {
           "id": "mng7-08",
@@ -572,7 +572,7 @@
             "enjoyyed"
           ],
           "answer": 0,
-          "use": "vowel + y → add -ed"
+          "use": "past form"
         },
         {
           "id": "mng7-09",
@@ -584,7 +584,7 @@
             "stoped"
           ],
           "answer": 2,
-          "use": "double consonant"
+          "use": "past form"
         },
         {
           "id": "mng7-10",
@@ -596,7 +596,7 @@
             "snoed"
           ],
           "answer": 0,
-          "use": "exception: w not doubled"
+          "use": "past form"
         },
         {
           "id": "mng7-11",
@@ -608,7 +608,7 @@
             "changd"
           ],
           "answer": 0,
-          "use": "e → add -d"
+          "use": "past form"
         },
         {
           "id": "mng7-12",
@@ -620,7 +620,7 @@
             "plannd"
           ],
           "answer": 1,
-          "use": "double consonant"
+          "use": "past form"
         },
         {
           "id": "mng7-13",
@@ -632,7 +632,7 @@
             "studieed"
           ],
           "answer": 2,
-          "use": "consonant + y → -ied"
+          "use": "past form"
         },
         {
           "id": "mng7-14",
@@ -644,7 +644,7 @@
             "reacht"
           ],
           "answer": 1,
-          "use": "add -ed"
+          "use": "past form"
         },
         {
           "id": "mng7-15",
@@ -655,7 +655,7 @@
             "/id/"
           ],
           "answer": 1,
-          "use": "after a voiced sound → /d/"
+          "use": "-ed sound"
         },
         {
           "id": "mng7-16",
@@ -666,7 +666,7 @@
             "/id/"
           ],
           "answer": 2,
-          "use": "after /t/ or /d/ → /id/"
+          "use": "-ed sound"
         },
         {
           "id": "mng7-17",
@@ -677,7 +677,7 @@
             "/id/"
           ],
           "answer": 0,
-          "use": "after a voiceless sound → /t/"
+          "use": "-ed sound"
         },
         {
           "id": "mng7-18",
@@ -688,7 +688,7 @@
             "/id/"
           ],
           "answer": 2,
-          "use": "after /t/ or /d/ → /id/"
+          "use": "-ed sound"
         },
         {
           "id": "mng7-19",
@@ -699,7 +699,7 @@
             "/id/"
           ],
           "answer": 1,
-          "use": "after a voiced sound → /d/"
+          "use": "-ed sound"
         },
         {
           "id": "mng7-20",
@@ -710,7 +710,7 @@
             "/id/"
           ],
           "answer": 0,
-          "use": "after a voiceless sound → /t/"
+          "use": "-ed sound"
         },
         {
           "id": "mng7-21",
@@ -721,7 +721,7 @@
             "/id/"
           ],
           "answer": 1,
-          "use": "after a voiced sound → /d/"
+          "use": "-ed sound"
         },
         {
           "id": "mng7-22",
@@ -732,7 +732,7 @@
             "/id/"
           ],
           "answer": 1,
-          "use": "after a voiced sound → /d/"
+          "use": "-ed sound"
         },
         {
           "id": "mng7-23",
@@ -743,7 +743,7 @@
             "/id/"
           ],
           "answer": 1,
-          "use": "after a voiced sound → /d/"
+          "use": "-ed sound"
         },
         {
           "id": "mng7-24",
@@ -754,7 +754,7 @@
             "/id/"
           ],
           "answer": 0,
-          "use": "after a voiceless sound → /t/"
+          "use": "-ed sound"
         },
         {
           "id": "mng7-25",
@@ -765,7 +765,7 @@
             "/id/"
           ],
           "answer": 0,
-          "use": "after a voiceless sound → /t/"
+          "use": "-ed sound"
         },
         {
           "id": "mng7-26",
@@ -776,7 +776,7 @@
             "/id/"
           ],
           "answer": 0,
-          "use": "after a voiceless sound → /t/"
+          "use": "-ed sound"
         },
         {
           "id": "mng7-27",
@@ -787,7 +787,7 @@
             "/id/"
           ],
           "answer": 2,
-          "use": "after /t/ or /d/ → /id/"
+          "use": "-ed sound"
         },
         {
           "id": "mng7-28",
@@ -798,7 +798,7 @@
             "/id/"
           ],
           "answer": 2,
-          "use": "after /t/ or /d/ → /id/"
+          "use": "-ed sound"
         }
       ]
     },
@@ -817,7 +817,7 @@
             "bought"
           ],
           "answer": 3,
-          "use": "irregular (not brought)"
+          "use": "irregular past"
         },
         {
           "id": "mng8-02",
@@ -853,7 +853,7 @@
             "thought"
           ],
           "answer": 3,
-          "use": "irregular (not taught)"
+          "use": "irregular past"
         },
         {
           "id": "mng8-05",
@@ -877,7 +877,7 @@
             "reed"
           ],
           "answer": 1,
-          "use": "same spelling, says “red”"
+          "use": "irregular past"
         },
         {
           "id": "mng8-07",
@@ -913,7 +913,7 @@
             "They did heard the news."
           ],
           "answer": 0,
-          "use": "hear → heard"
+          "use": "irregular past"
         },
         {
           "id": "mng8-10",
@@ -925,7 +925,7 @@
             "He doesn't buy new shoes."
           ],
           "answer": 2,
-          "use": "didn't + base"
+          "use": "past: negative / question"
         },
         {
           "id": "mng8-11",
@@ -937,7 +937,7 @@
             "Did you knew the answer?"
           ],
           "answer": 0,
-          "use": "Did + base"
+          "use": "past: negative / question"
         },
         {
           "id": "mng8-12",
@@ -949,7 +949,7 @@
             "We did said goodbye."
           ],
           "answer": 1,
-          "use": "say → said"
+          "use": "irregular past"
         },
         {
           "id": "mng8-13",
@@ -961,7 +961,7 @@
             "I don't have breakfast."
           ],
           "answer": 1,
-          "use": "didn't + base"
+          "use": "past: negative / question"
         },
         {
           "id": "mng8-14",
@@ -973,7 +973,7 @@
             "Does she read the email?"
           ],
           "answer": 1,
-          "use": "Did + base"
+          "use": "past: negative / question"
         },
         {
           "id": "mng8-15",
@@ -985,7 +985,7 @@
             "The bus doesn't leave early."
           ],
           "answer": 1,
-          "use": "didn't + base"
+          "use": "past: negative / question"
         },
         {
           "id": "mng8-16",
@@ -997,7 +997,7 @@
             "Were you make a sandwich?"
           ],
           "answer": 2,
-          "use": "Did + base"
+          "use": "past: negative / question"
         },
         {
           "id": "mng8-17",
@@ -1009,7 +1009,7 @@
             "He swam in the pool."
           ],
           "answer": 3,
-          "use": "swim → swam"
+          "use": "irregular past"
         },
         {
           "id": "mng8-18",
@@ -1021,7 +1021,7 @@
             "slept"
           ],
           "answer": 3,
-          "use": "sleep → slept"
+          "use": "irregular past"
         },
         {
           "id": "mng8-19",
@@ -1033,19 +1033,19 @@
             "seed"
           ],
           "answer": 0,
-          "use": "see → saw (not seen)"
+          "use": "irregular past"
         },
         {
           "id": "mng8-20",
           "q": "Word bank (build, drink, eat, feel, leave, see, sleep): I ____ a model rocket after school. It was fun.",
           "choices": [
-            "saw",
+            "slept",
             "builded",
             "ate",
             "built"
           ],
           "answer": 3,
-          "use": "build → built"
+          "use": "irregular past"
         },
         {
           "id": "mng8-21",
@@ -1057,7 +1057,7 @@
             "left"
           ],
           "answer": 3,
-          "use": "leave → left"
+          "use": "irregular past"
         },
         {
           "id": "mng8-22",
@@ -1069,7 +1069,7 @@
             "eated"
           ],
           "answer": 2,
-          "use": "eat → ate"
+          "use": "irregular past"
         },
         {
           "id": "mng8-23",
@@ -1081,7 +1081,7 @@
             "drank"
           ],
           "answer": 3,
-          "use": "drink → drank"
+          "use": "irregular past"
         },
         {
           "id": "mng8-24",
@@ -1093,7 +1093,7 @@
             "left"
           ],
           "answer": 0,
-          "use": "feel → felt"
+          "use": "irregular past"
         }
       ]
     },
@@ -1684,8 +1684,8 @@
           "id": "rq6-07",
           "q": "Rewrite with usually: \"Jack is happy at school.\"",
           "choices": [
-            "Usually Jack is happy at school.",
-            "Jack usually is happy at school.",
+            "Jack usually are happy at school.",
+            "Jack is usual happy at school.",
             "Jack is usually happy at school.",
             "Jack is happy usually at school."
           ],
@@ -1698,7 +1698,7 @@
           "choices": [
             "I sometimes watch TV after dinner.",
             "I watch sometimes TV after dinner.",
-            "I watch TV sometimes after dinner.",
+            "I sometimes watches TV after dinner.",
             "I am sometimes watch TV after dinner."
           ],
           "answer": 0,
@@ -1982,7 +1982,7 @@
           "q": "Word bank: be, come, help, study, rain. My dad ____ me with my homework every night.",
           "choices": [
             "helps",
-            "helped",
+            "helping",
             "help",
             "is helping"
           ],
@@ -2361,7 +2361,7 @@
             "stoped"
           ],
           "answer": 0,
-          "use": "CVC → double"
+          "use": "-ed spelling"
         },
         {
           "id": "l7-02",
@@ -2373,7 +2373,7 @@
             "studied"
           ],
           "answer": 3,
-          "use": "consonant + y → ied"
+          "use": "-ed spelling"
         },
         {
           "id": "l7-03",
@@ -2385,7 +2385,7 @@
             "plaied"
           ],
           "answer": 2,
-          "use": "vowel + y → ed"
+          "use": "-ed spelling"
         },
         {
           "id": "l7-04",
@@ -2397,7 +2397,7 @@
             "plannd"
           ],
           "answer": 1,
-          "use": "CVC → double"
+          "use": "-ed spelling"
         },
         {
           "id": "l7-05",
@@ -2409,7 +2409,7 @@
             "prefered"
           ],
           "answer": 2,
-          "use": "stress on last syllable → double"
+          "use": "-ed spelling"
         },
         {
           "id": "l7-06",
@@ -2421,7 +2421,7 @@
             "visitd"
           ],
           "answer": 0,
-          "use": "stress on first syllable → no doubling"
+          "use": "-ed spelling"
         },
         {
           "id": "l7-07",
@@ -2469,7 +2469,7 @@
             "hopes"
           ],
           "answer": 0,
-          "use": "hop → hopped (not hoped)"
+          "use": "past form"
         },
         {
           "id": "l7-11",
@@ -2493,7 +2493,7 @@
             "seized"
           ],
           "answer": 3,
-          "use": "seize is regular"
+          "use": "past form"
         },
         {
           "id": "l7-13",
@@ -2553,7 +2553,7 @@
             "visit"
           ],
           "answer": 3,
-          "use": "didn't + base"
+          "use": "past: negative / question"
         },
         {
           "id": "l7-18",
@@ -2565,7 +2565,7 @@
             "Were / call"
           ],
           "answer": 0,
-          "use": "Did + base"
+          "use": "past: negative / question"
         },
         {
           "id": "l7-19",
@@ -2704,7 +2704,7 @@
             "went"
           ],
           "answer": 3,
-          "use": "go → went"
+          "use": "irregular past"
         },
         {
           "id": "l8-02",
@@ -2716,7 +2716,7 @@
             "seen"
           ],
           "answer": 0,
-          "use": "see → saw (not seen)"
+          "use": "irregular past"
         },
         {
           "id": "l8-03",
@@ -2728,7 +2728,7 @@
             "flyed"
           ],
           "answer": 2,
-          "use": "fly → flew"
+          "use": "irregular past"
         },
         {
           "id": "l8-04",
@@ -2740,7 +2740,7 @@
             "bringed"
           ],
           "answer": 1,
-          "use": "bring → brought"
+          "use": "irregular past"
         },
         {
           "id": "l8-05",
@@ -2752,7 +2752,7 @@
             "buys"
           ],
           "answer": 0,
-          "use": "buy → bought"
+          "use": "irregular past"
         },
         {
           "id": "l8-06",
@@ -2764,7 +2764,7 @@
             "catches"
           ],
           "answer": 1,
-          "use": "catch → caught"
+          "use": "irregular past"
         },
         {
           "id": "l8-07",
@@ -2776,7 +2776,7 @@
             "thinked"
           ],
           "answer": 2,
-          "use": "think → thought"
+          "use": "irregular past"
         },
         {
           "id": "l8-08",
@@ -2788,7 +2788,7 @@
             "taught"
           ],
           "answer": 3,
-          "use": "teach → taught"
+          "use": "irregular past"
         },
         {
           "id": "l8-09",
@@ -2800,7 +2800,7 @@
             "begun"
           ],
           "answer": 1,
-          "use": "begin → began"
+          "use": "irregular past"
         },
         {
           "id": "l8-10",
@@ -2812,7 +2812,7 @@
             "swim"
           ],
           "answer": 2,
-          "use": "swim → swam"
+          "use": "irregular past"
         },
         {
           "id": "l8-11",
@@ -2824,7 +2824,7 @@
             "writed"
           ],
           "answer": 0,
-          "use": "write → wrote"
+          "use": "irregular past"
         },
         {
           "id": "l8-12",
@@ -2836,7 +2836,7 @@
             "rode"
           ],
           "answer": 3,
-          "use": "ride → rode"
+          "use": "irregular past"
         },
         {
           "id": "l8-13",
@@ -2848,7 +2848,7 @@
             "fell"
           ],
           "answer": 1,
-          "use": "feel → felt"
+          "use": "irregular past"
         },
         {
           "id": "l8-14",
@@ -2860,7 +2860,7 @@
             "left"
           ],
           "answer": 3,
-          "use": "leave → left"
+          "use": "irregular past"
         },
         {
           "id": "l8-15",
@@ -2872,7 +2872,7 @@
             "hidden"
           ],
           "answer": 0,
-          "use": "hide → hid"
+          "use": "irregular past"
         },
         {
           "id": "l8-16",
@@ -2884,7 +2884,7 @@
             "shaked"
           ],
           "answer": 2,
-          "use": "shake → shook"
+          "use": "irregular past"
         },
         {
           "id": "l8-17",
@@ -2896,7 +2896,7 @@
             "grows"
           ],
           "answer": 0,
-          "use": "grow → grew"
+          "use": "irregular past"
         },
         {
           "id": "l8-18",
@@ -2908,7 +2908,7 @@
             "threw"
           ],
           "answer": 3,
-          "use": "throw → threw"
+          "use": "irregular past"
         },
         {
           "id": "l8-19",
@@ -2920,7 +2920,7 @@
             "going"
           ],
           "answer": 2,
-          "use": "went vs gone"
+          "use": "irregular past"
         },
         {
           "id": "l8-20",
@@ -2932,7 +2932,7 @@
             "gone"
           ],
           "answer": 1,
-          "use": "didn't + base"
+          "use": "past: negative / question"
         },
         {
           "id": "l8-21",
@@ -2944,7 +2944,7 @@
             "see"
           ],
           "answer": 3,
-          "use": "Did + base"
+          "use": "past: negative / question"
         },
         {
           "id": "l8-22",
@@ -2968,7 +2968,7 @@
             "Did you see the movie yesterday?"
           ],
           "answer": 0,
-          "use": "saw vs seen"
+          "use": "irregular past"
         },
         {
           "id": "l8-24",
@@ -2980,7 +2980,7 @@
             "Mary didn't go into the garden."
           ],
           "answer": 1,
-          "use": "didn't + base"
+          "use": "past: negative / question"
         },
         {
           "id": "l8-25",
@@ -3004,7 +3004,7 @@
             "hear / hide"
           ],
           "answer": 1,
-          "use": "hear → heard, hide → hid"
+          "use": "irregular past"
         },
         {
           "id": "l8-27",
@@ -3016,7 +3016,7 @@
             "catch"
           ],
           "answer": 2,
-          "use": "seize → seized"
+          "use": "irregular past"
         },
         {
           "id": "l8-28",
@@ -3040,7 +3040,7 @@
             "wrote / sang"
           ],
           "answer": 3,
-          "use": "write → wrote, sing → sang"
+          "use": "irregular past"
         },
         {
           "id": "l8-30",
@@ -3052,7 +3052,7 @@
             "thought"
           ],
           "answer": 1,
-          "use": "teach → taught"
+          "use": "irregular past"
         },
         {
           "id": "l8-31",
@@ -3064,7 +3064,7 @@
             "take / sat"
           ],
           "answer": 2,
-          "use": "take → took, sit → sat"
+          "use": "irregular past"
         },
         {
           "id": "l8-32",
@@ -3095,7 +3095,7 @@
             "is going to"
           ],
           "answer": 3,
-          "use": "be going to + verb"
+          "use": "future"
         },
         {
           "id": "f9-02",
@@ -3107,7 +3107,7 @@
             "sank"
           ],
           "answer": 1,
-          "use": "be going to + verb"
+          "use": "future"
         },
         {
           "id": "f9-03",
@@ -3119,7 +3119,7 @@
             "will"
           ],
           "answer": 3,
-          "use": "will + verb"
+          "use": "future"
         },
         {
           "id": "f9-04",
@@ -3143,7 +3143,7 @@
             "'ll take"
           ],
           "answer": 3,
-          "use": "'ll = will"
+          "use": "future"
         },
         {
           "id": "f9-06",
@@ -3155,7 +3155,7 @@
             "not will"
           ],
           "answer": 0,
-          "use": "won't + verb"
+          "use": "future"
         },
         {
           "id": "f9-07",
@@ -3215,7 +3215,7 @@
             "wills"
           ],
           "answer": 1,
-          "use": "will + verb"
+          "use": "future"
         },
         {
           "id": "f9-12",
@@ -3299,7 +3299,7 @@
             "will is"
           ],
           "answer": 0,
-          "use": "will be"
+          "use": "future"
         },
         {
           "id": "f9-19",
@@ -3311,7 +3311,7 @@
             "is being"
           ],
           "answer": 1,
-          "use": "will be"
+          "use": "future"
         },
         {
           "id": "f9-20",
@@ -3371,7 +3371,7 @@
             "They are going to moved to New York next summer."
           ],
           "answer": 1,
-          "use": "will = be going to"
+          "use": "future"
         },
         {
           "id": "f9-25",
@@ -3383,7 +3383,7 @@
             "She doesn't leave early every day."
           ],
           "answer": 0,
-          "use": "won't = isn't going to"
+          "use": "future"
         },
         {
           "id": "f9-26",
@@ -3486,7 +3486,7 @@
             "couldn't"
           ],
           "answer": 3,
-          "use": "past ability"
+          "use": "modal"
         },
         {
           "id": "m10-04",
@@ -3498,7 +3498,7 @@
             "Are"
           ],
           "answer": 1,
-          "use": "permission"
+          "use": "modal"
         },
         {
           "id": "m10-05",
@@ -3510,7 +3510,7 @@
             "Must"
           ],
           "answer": 1,
-          "use": "permission"
+          "use": "modal"
         },
         {
           "id": "m10-06",
@@ -3522,7 +3522,7 @@
             "must"
           ],
           "answer": 2,
-          "use": "had to = past necessity"
+          "use": "modal"
         },
         {
           "id": "m10-07",
@@ -3534,7 +3534,7 @@
             "may"
           ],
           "answer": 0,
-          "use": "rule"
+          "use": "modal"
         },
         {
           "id": "m10-08",
@@ -3558,7 +3558,7 @@
             "must"
           ],
           "answer": 1,
-          "use": "not needed"
+          "use": "modal"
         },
         {
           "id": "m10-10",
@@ -3594,7 +3594,7 @@
             "has to"
           ],
           "answer": 3,
-          "use": "have to / has to"
+          "use": "modal"
         },
         {
           "id": "m10-13",
@@ -3666,7 +3666,7 @@
             "mustn't"
           ],
           "answer": 2,
-          "use": "past ability"
+          "use": "modal"
         },
         {
           "id": "m10-19",
@@ -3678,7 +3678,7 @@
             "could"
           ],
           "answer": 3,
-          "use": "past ability"
+          "use": "modal"
         },
         {
           "id": "m10-20",
@@ -3690,7 +3690,7 @@
             "couldn't to"
           ],
           "answer": 0,
-          "use": "didn't have to"
+          "use": "modal"
         },
         {
           "id": "m10-21",
@@ -3720,7 +3720,7 @@
           "id": "m10-23",
           "q": "The school rule says students ____ wear name tags on field trips.",
           "choices": [
-            "have to",
+            "must",
             "has to",
             "should to",
             "don't have to"
@@ -3738,7 +3738,7 @@
             "don't have to"
           ],
           "answer": 3,
-          "use": "not needed"
+          "use": "modal"
         },
         {
           "id": "m10-25",
@@ -3949,7 +3949,7 @@
             "feeling"
           ],
           "answer": 0,
-          "use": "did + verb"
+          "use": "time clue"
         },
         {
           "id": "x-11",
@@ -4112,7 +4112,7 @@
             "erupt → erupts"
           ],
           "answer": 1,
-          "use": "hidden subject"
+          "use": "find the mistake"
         },
         {
           "id": "ch2-02",
@@ -4124,7 +4124,7 @@
             "languages → language"
           ],
           "answer": 2,
-          "use": "modal + base verb"
+          "use": "find the mistake"
         },
         {
           "id": "ch2-03",
@@ -4136,7 +4136,7 @@
             "boat → boats"
           ],
           "answer": 2,
-          "use": "modal + base verb"
+          "use": "find the mistake"
         },
         {
           "id": "ch2-04",
@@ -4148,7 +4148,7 @@
             "Did → Does"
           ],
           "answer": 2,
-          "use": "did + verb"
+          "use": "find the mistake"
         },
         {
           "id": "ch2-05",
@@ -4160,7 +4160,7 @@
             "have → has"
           ],
           "answer": 3,
-          "use": "hidden subject"
+          "use": "find the mistake"
         },
         {
           "id": "ch2-06",
@@ -4172,7 +4172,7 @@
             "because of → because"
           ],
           "answer": 2,
-          "use": "past ability"
+          "use": "find the mistake"
         },
         {
           "id": "ch2-07",
@@ -4184,7 +4184,7 @@
             "being → be"
           ],
           "answer": 3,
-          "use": "going to + verb"
+          "use": "find the mistake"
         },
         {
           "id": "ch2-08",
@@ -4196,7 +4196,7 @@
             "ash → ashes"
           ],
           "answer": 0,
-          "use": "time clue"
+          "use": "find the mistake"
         },
         {
           "id": "ch2-09",
@@ -4220,7 +4220,7 @@
             "help → helps"
           ],
           "answer": 1,
-          "use": "hidden subject"
+          "use": "find the mistake"
         },
         {
           "id": "ch2-11",
@@ -4244,7 +4244,7 @@
             "What does destroyed the bridge?"
           ],
           "answer": 1,
-          "use": "subject question"
+          "use": "find the mistake"
         },
         {
           "id": "ch2-13",
