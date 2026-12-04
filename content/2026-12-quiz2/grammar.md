@@ -13,6 +13,7 @@ Runtime file: `data/exams/2026-12-quiz2/grammar.json`.
 | `mng-l8-book` | 24 | Copied verbatim from the midterm (textbook pp. 32-33) |
 | `mng-l9-book` | 24 | Textbook pp. 36-37 (`raw/202612/..._Grammar_04-05.JPG`), word for word: will / be going to, won't / be not going to, yes/no questions and short answers |
 | `mng-l10-book` | 19 | Textbook pp. 40-41 (`..._Grammar_06-07.JPG`), word for word: circle the modal (the book's two choices), read and match, choose and write from the word bank |
+| `mng-review-quiz6` … `mng-review-quiz9` | 15 each | Grammar Review Quizzes 6-9, pp. 99-102 (`raw/202612/..._Grammar_Quiz6-9.JPG`), word for word. Circle items keep the book's three choices; write-the-verb and rewrite items get four choices; "underline and correct the mistake" items offer three fixes plus No Mistake |
 | `l7-past-regular` | 28 | Copied verbatim from the midterm |
 | `l8-past-irregular` | 32 | Copied verbatim from the midterm |
 | `u9-future` | 30 | Generated: will and be going to forms, negatives, questions, short answers, hidden subjects |
@@ -32,7 +33,7 @@ The pages changed two authoring decisions:
 
 The student's own answers on p. 29 show "enjoied" for *enjoy* (vowel + y keeps the y: enjoyed). The `mng-l7-book` item already offers "enjoied" as a wrong choice.
 
-Still missing: Grammar Review Quizzes 6-9 (pp. 99-102).
+Grammar Review Quizzes 6-9 (pp. 99-102) arrived later the same day and became `mng-review-quiz6` … `mng-review-quiz9`. They are cumulative, so they also review Lessons 1-6 (plurals, some/any, possessives, frequency adverbs, present continuous). Quiz 7 prints its second section as 1-5; the app numbers it 6-10 to match the teacher chart. Answer key (our own; the book has none): Q6 onions, any, their, Gaby's, weren't, are; Q7 feet, a lot, my, Were, aren't; Q7 mistakes: reads→read, No Mistake, is walking, are practicing, didn't; Q8 helps, came, was, is raining, studied; Q8 mistakes: a few, it, arrived, No Mistake, saw; Q9 mistakes: No Mistake, She's, Did, goes, tried.
 
 ## Authoring rules used
 

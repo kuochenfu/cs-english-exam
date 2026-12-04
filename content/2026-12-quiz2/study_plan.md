@@ -47,5 +47,5 @@ Details per topic: `word_lists.md` (vocabulary and spelling), `grammar.md`, `rea
 1. Module 3 HW folder (teacher definitions and homework sentences would replace the self-written ones)
 2. Module 3 anchor charts
 3. Know-It, Show-It pp. 49, 52, 56, 59, 65, 70
-4. ~~My Next Grammar Lessons 9-10 pages~~ — received 2026-12-04. Still missing: Grammar Review Quizzes 6-9 (pp. 99-102)
+4. ~~My Next Grammar Lessons 9-10 pages and Grammar Review Quizzes 6-9~~ — received 2026-12-04 (`mng-l9-book`, `mng-l10-book`, `mng-review-quiz6` … `9`)
 5. Any Quiz 2 review packet

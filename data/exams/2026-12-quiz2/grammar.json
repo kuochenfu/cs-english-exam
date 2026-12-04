@@ -1610,6 +1610,743 @@
       ]
     },
     {
+      "id": "mng-review-quiz6",
+      "title": "My Next Grammar Review Quiz 6 (p. 99)",
+      "description": "The cumulative review quiz from My Next Grammar 2, word for word. Taken before Lesson 7: nouns, some/any, possessives, was/were, there is/are, frequency adverbs, present continuous.",
+      "items": [
+        {
+          "id": "rq6-01",
+          "q": "I don't like ____ .",
+          "choices": [
+            "onion",
+            "onions",
+            "onion's"
+          ],
+          "answer": 1,
+          "use": "circle the correct word"
+        },
+        {
+          "id": "rq6-02",
+          "q": "At my new school, I don't have ____ friends yet.",
+          "choices": [
+            "any",
+            "some",
+            "much"
+          ],
+          "answer": 0,
+          "use": "circle the correct word"
+        },
+        {
+          "id": "rq6-03",
+          "q": "They brush ____ teeth after every meal.",
+          "choices": [
+            "them",
+            "their",
+            "theirs"
+          ],
+          "answer": 1,
+          "use": "circle the correct word"
+        },
+        {
+          "id": "rq6-04",
+          "q": "Is this ____ school bag?",
+          "choices": [
+            "Gaby's",
+            "hers",
+            "Gaby"
+          ],
+          "answer": 0,
+          "use": "circle the correct word"
+        },
+        {
+          "id": "rq6-05",
+          "q": "Darren and Paul ____ at the beach yesterday.",
+          "choices": [
+            "aren't",
+            "weren't",
+            "wasn't"
+          ],
+          "answer": 1,
+          "use": "circle the correct word"
+        },
+        {
+          "id": "rq6-06",
+          "q": "There ____ four pens in Sam's pencil case.",
+          "choices": [
+            "is",
+            "are",
+            "isn't"
+          ],
+          "answer": 1,
+          "use": "circle the correct word"
+        },
+        {
+          "id": "rq6-07",
+          "q": "Rewrite with usually: \"Jack is happy at school.\"",
+          "choices": [
+            "Usually Jack is happy at school.",
+            "Jack usually is happy at school.",
+            "Jack is usually happy at school.",
+            "Jack is happy usually at school."
+          ],
+          "answer": 2,
+          "use": "frequency adverb"
+        },
+        {
+          "id": "rq6-08",
+          "q": "Rewrite with sometimes: \"I watch TV after dinner.\"",
+          "choices": [
+            "I sometimes watch TV after dinner.",
+            "I watch sometimes TV after dinner.",
+            "I watch TV sometimes after dinner.",
+            "I am sometimes watch TV after dinner."
+          ],
+          "answer": 0,
+          "use": "frequency adverb"
+        },
+        {
+          "id": "rq6-09",
+          "q": "Rewrite with never: \"She is late for school.\"",
+          "choices": [
+            "She never is late for school.",
+            "She is never late for school.",
+            "Never she is late for school.",
+            "She is late never for school."
+          ],
+          "answer": 1,
+          "use": "frequency adverb"
+        },
+        {
+          "id": "rq6-10",
+          "q": "Rewrite with often: \"We visit our grandmother's house.\"",
+          "choices": [
+            "We visit often our grandmother's house.",
+            "Often we visits our grandmother's house.",
+            "We are often visit our grandmother's house.",
+            "We often visit our grandmother's house."
+          ],
+          "answer": 3,
+          "use": "frequency adverb"
+        },
+        {
+          "id": "rq6-11",
+          "q": "(make, affirmative) What's your mom doing in the kitchen? She ____ dinner.",
+          "choices": [
+            "is making",
+            "makes",
+            "is make",
+            "are making"
+          ],
+          "answer": 0,
+          "use": "present continuous"
+        },
+        {
+          "id": "rq6-12",
+          "q": "(drink, negative) We ____ lemonade now.",
+          "choices": [
+            "don't drinking",
+            "aren't drinking",
+            "aren't drink",
+            "isn't drinking"
+          ],
+          "answer": 1,
+          "use": "present continuous"
+        },
+        {
+          "id": "rq6-13",
+          "q": "(go, affirmative) I ____ to the post office now.",
+          "choices": [
+            "go",
+            "is going",
+            "am going",
+            "am go"
+          ],
+          "answer": 2,
+          "use": "present continuous"
+        },
+        {
+          "id": "rq6-14",
+          "q": "(play, question) ____ Tom and Bill ____ soccer at the moment?",
+          "choices": [
+            "Do / play",
+            "Is / playing",
+            "Are / play",
+            "Are / playing"
+          ],
+          "answer": 3,
+          "use": "present continuous"
+        },
+        {
+          "id": "rq6-15",
+          "q": "(sit, affirmative) A butterfly ____ on the flower now.",
+          "choices": [
+            "is sitting",
+            "is siting",
+            "sits",
+            "are sitting"
+          ],
+          "answer": 0,
+          "use": "present continuous"
+        }
+      ]
+    },
+    {
+      "id": "mng-review-quiz7",
+      "title": "My Next Grammar Review Quiz 7 (p. 100)",
+      "description": "The cumulative review quiz from My Next Grammar 2, word for word. Taken before Lesson 8: plurals, a lot / many, my / mine, was/were, present continuous, regular past tense, find the mistake.",
+      "items": [
+        {
+          "id": "rq7-01",
+          "q": "I'm walking in the snow. My ____ are very cold.",
+          "choices": [
+            "foots",
+            "foot",
+            "feet"
+          ],
+          "answer": 2,
+          "use": "circle the correct word"
+        },
+        {
+          "id": "rq7-02",
+          "q": "I see ____ of birds in the sky. They're flying south for the winter.",
+          "choices": [
+            "a lot",
+            "many",
+            "a few"
+          ],
+          "answer": 0,
+          "use": "circle the correct word"
+        },
+        {
+          "id": "rq7-03",
+          "q": "This is ____ new jacket.",
+          "choices": [
+            "me",
+            "my",
+            "mine"
+          ],
+          "answer": 1,
+          "use": "circle the correct word"
+        },
+        {
+          "id": "rq7-04",
+          "q": "____ Peter and Steve at your house this morning?",
+          "choices": [
+            "Is",
+            "Were",
+            "Was"
+          ],
+          "answer": 1,
+          "use": "circle the correct word"
+        },
+        {
+          "id": "rq7-05",
+          "q": "They ____ eating pizza at the moment.",
+          "choices": [
+            "aren't",
+            "weren't",
+            "don't"
+          ],
+          "answer": 0,
+          "use": "circle the correct word"
+        },
+        {
+          "id": "rq7-06",
+          "q": "(walk, negative) We ____ to the baseball stadium yesterday.",
+          "choices": [
+            "don't walk",
+            "didn't walked",
+            "didn't walk",
+            "weren't walk"
+          ],
+          "answer": 2,
+          "use": "verb form"
+        },
+        {
+          "id": "rq7-07",
+          "q": "(play, question) ____ the team ____ baseball right now?",
+          "choices": [
+            "Does / play",
+            "Is / playing",
+            "Did / play",
+            "Are / playing"
+          ],
+          "answer": 1,
+          "use": "verb form"
+        },
+        {
+          "id": "rq7-08",
+          "q": "(enjoy, affirmative) Jessica ____ the movie yesterday.",
+          "choices": [
+            "enjoyed",
+            "enjoied",
+            "enjoys",
+            "was enjoy"
+          ],
+          "answer": 0,
+          "use": "verb form"
+        },
+        {
+          "id": "rq7-09",
+          "q": "(ask, negative) Sam ____ many questions in class yesterday.",
+          "choices": [
+            "didn't asked",
+            "doesn't ask",
+            "wasn't ask",
+            "didn't ask"
+          ],
+          "answer": 3,
+          "use": "verb form"
+        },
+        {
+          "id": "rq7-10",
+          "q": "(write, affirmative) My mom ____ emails every day.",
+          "choices": [
+            "write",
+            "is write",
+            "writes",
+            "wrote"
+          ],
+          "answer": 2,
+          "use": "verb form"
+        },
+        {
+          "id": "rq7-11",
+          "q": "Find the mistake: She doesn't reads the newspaper.",
+          "choices": [
+            "doesn't → don't",
+            "reads → read",
+            "newspaper → newspapers",
+            "No Mistake"
+          ],
+          "answer": 1,
+          "use": "find the mistake"
+        },
+        {
+          "id": "rq7-12",
+          "q": "Find the mistake: Did your dad wash his car yesterday?",
+          "choices": [
+            "Did → Does",
+            "wash → washed",
+            "his → him",
+            "No Mistake"
+          ],
+          "answer": 3,
+          "use": "find the mistake"
+        },
+        {
+          "id": "rq7-13",
+          "q": "Find the mistake: My brother is walk to the park now.",
+          "choices": [
+            "is walk → is walking",
+            "is → are",
+            "now → yesterday",
+            "No Mistake"
+          ],
+          "answer": 0,
+          "use": "find the mistake"
+        },
+        {
+          "id": "rq7-14",
+          "q": "Find the mistake: The boys are practice soccer at the moment.",
+          "choices": [
+            "are → is",
+            "boys → boy",
+            "are practice → are practicing",
+            "No Mistake"
+          ],
+          "answer": 2,
+          "use": "find the mistake"
+        },
+        {
+          "id": "rq7-15",
+          "q": "Find the mistake: My mom doesn't bake a cake yesterday.",
+          "choices": [
+            "bake → baked",
+            "doesn't → didn't",
+            "a cake → cakes",
+            "No Mistake"
+          ],
+          "answer": 1,
+          "use": "find the mistake"
+        }
+      ]
+    },
+    {
+      "id": "mng-review-quiz8",
+      "title": "My Next Grammar Review Quiz 8 (p. 101)",
+      "description": "The cumulative review quiz from My Next Grammar 2, word for word. Taken before Lesson 9: word-bank verbs, regular and irregular past tense, present continuous, find the mistake.",
+      "items": [
+        {
+          "id": "rq8-01",
+          "q": "Word bank: be, come, help, study, rain. My dad ____ me with my homework every night.",
+          "choices": [
+            "helps",
+            "helped",
+            "help",
+            "is helping"
+          ],
+          "answer": 0,
+          "use": "choose and write"
+        },
+        {
+          "id": "rq8-02",
+          "q": "Word bank: be, come, help, study, rain. Many people ____ to see our new puppies yesterday.",
+          "choices": [
+            "come",
+            "comed",
+            "came",
+            "comes"
+          ],
+          "answer": 2,
+          "use": "choose and write"
+        },
+        {
+          "id": "rq8-03",
+          "q": "Word bank: be, come, help, study, rain. Helen ____ late for school yesterday.",
+          "choices": [
+            "is",
+            "were",
+            "be",
+            "was"
+          ],
+          "answer": 3,
+          "use": "choose and write"
+        },
+        {
+          "id": "rq8-04",
+          "q": "Word bank: be, come, help, study, rain. It ____ outside. We can't go to the park now.",
+          "choices": [
+            "rained",
+            "is raining",
+            "rains",
+            "is rainning"
+          ],
+          "answer": 1,
+          "use": "choose and write"
+        },
+        {
+          "id": "rq8-05",
+          "q": "Word bank: be, come, help, study, rain. We ____ math and science yesterday.",
+          "choices": [
+            "studyed",
+            "study",
+            "studied",
+            "studies"
+          ],
+          "answer": 2,
+          "use": "choose and write"
+        },
+        {
+          "id": "rq8-06",
+          "q": "(make, negative) Steve ____ a cheese sandwich now.",
+          "choices": [
+            "doesn't make",
+            "isn't making",
+            "isn't make",
+            "didn't make"
+          ],
+          "answer": 1,
+          "use": "verb form"
+        },
+        {
+          "id": "rq8-07",
+          "q": "(enjoy, question) ____ you ____ the soccer game yesterday?",
+          "choices": [
+            "Did / enjoy",
+            "Did / enjoyed",
+            "Do / enjoy",
+            "Were / enjoy"
+          ],
+          "answer": 0,
+          "use": "verb form"
+        },
+        {
+          "id": "rq8-08",
+          "q": "(ride, affirmative) My brother ____ his bike to school yesterday.",
+          "choices": [
+            "rided",
+            "rides",
+            "ridden",
+            "rode"
+          ],
+          "answer": 3,
+          "use": "verb form"
+        },
+        {
+          "id": "rq8-09",
+          "q": "(catch, negative) My dad went fishing. But, he ____ any fish.",
+          "choices": [
+            "didn't caught",
+            "didn't catch",
+            "doesn't catch",
+            "wasn't catch"
+          ],
+          "answer": 1,
+          "use": "verb form"
+        },
+        {
+          "id": "rq8-10",
+          "q": "(open, affirmative) The room was hot. So, we ____ the windows.",
+          "choices": [
+            "open",
+            "openned",
+            "opened",
+            "are opening"
+          ],
+          "answer": 2,
+          "use": "verb form"
+        },
+        {
+          "id": "rq8-11",
+          "q": "Find the mistake: There are a little birds in the park now.",
+          "choices": [
+            "are → is",
+            "a little → a few",
+            "birds → bird",
+            "No Mistake"
+          ],
+          "answer": 1,
+          "use": "find the mistake"
+        },
+        {
+          "id": "rq8-12",
+          "q": "Find the mistake: This is a new game. I bought him yesterday.",
+          "choices": [
+            "him → it",
+            "bought → buy",
+            "is → was",
+            "No Mistake"
+          ],
+          "answer": 0,
+          "use": "find the mistake"
+        },
+        {
+          "id": "rq8-13",
+          "q": "Find the mistake: Mike's letter arrive yesterday.",
+          "choices": [
+            "Mike's → Mike",
+            "letter → letters",
+            "arrive → arrived",
+            "No Mistake"
+          ],
+          "answer": 2,
+          "use": "find the mistake"
+        },
+        {
+          "id": "rq8-14",
+          "q": "Find the mistake: My father drank a milkshake yesterday evening.",
+          "choices": [
+            "drank → drink",
+            "drank → drinked",
+            "a → an",
+            "No Mistake"
+          ],
+          "answer": 3,
+          "use": "find the mistake"
+        },
+        {
+          "id": "rq8-15",
+          "q": "Find the mistake: I see you at the bookstore yesterday.",
+          "choices": [
+            "you → your",
+            "see → saw",
+            "at → in",
+            "No Mistake"
+          ],
+          "answer": 1,
+          "use": "find the mistake"
+        }
+      ]
+    },
+    {
+      "id": "mng-review-quiz9",
+      "title": "My Next Grammar Review Quiz 9 (p. 102)",
+      "description": "The cumulative review quiz from My Next Grammar 2, word for word. Taken before Lesson 10: rewrite with will or be going to, past tense, present continuous, find the mistake.",
+      "items": [
+        {
+          "id": "rq9-01",
+          "q": "Rewrite with be going to: We won't call the police. = We ____ the police.",
+          "choices": [
+            "aren't going to call",
+            "isn't going to call",
+            "aren't going call",
+            "don't going to call"
+          ],
+          "answer": 0,
+          "use": "will = be going to"
+        },
+        {
+          "id": "rq9-02",
+          "q": "Rewrite with will: Jack is going to come tonight. = Jack ____ tonight.",
+          "choices": [
+            "will comes",
+            "will come",
+            "is will come",
+            "will coming"
+          ],
+          "answer": 1,
+          "use": "will = be going to"
+        },
+        {
+          "id": "rq9-03",
+          "q": "Rewrite with be going to: The doctor will help you. = The doctor ____ you.",
+          "choices": [
+            "are going to help",
+            "is going help",
+            "is going to help",
+            "is going to helps"
+          ],
+          "answer": 2,
+          "use": "will = be going to"
+        },
+        {
+          "id": "rq9-04",
+          "q": "Rewrite with will: It's going to be cloudy tomorrow. = It ____ cloudy tomorrow.",
+          "choices": [
+            "will is",
+            "will being",
+            "is will be",
+            "will be"
+          ],
+          "answer": 3,
+          "use": "will = be going to"
+        },
+        {
+          "id": "rq9-05",
+          "q": "Rewrite with be going to: Amy won't clean the house. = Amy ____ the house.",
+          "choices": [
+            "isn't going to clean",
+            "aren't going to clean",
+            "isn't going to cleans",
+            "doesn't going to clean"
+          ],
+          "answer": 0,
+          "use": "will = be going to"
+        },
+        {
+          "id": "rq9-06",
+          "q": "(taste, affirmative) The roast chicken ____ great yesterday.",
+          "choices": [
+            "tastes",
+            "tasted",
+            "tasteed",
+            "was taste"
+          ],
+          "answer": 1,
+          "use": "verb form"
+        },
+        {
+          "id": "rq9-07",
+          "q": "(be, question) ____ you at the museum last Sunday?",
+          "choices": [
+            "Was",
+            "Did",
+            "Were",
+            "Are"
+          ],
+          "answer": 2,
+          "use": "verb form"
+        },
+        {
+          "id": "rq9-08",
+          "q": "(build, affirmative) We ____ a sandcastle at the beach yesterday.",
+          "choices": [
+            "builded",
+            "build",
+            "builds",
+            "built"
+          ],
+          "answer": 3,
+          "use": "verb form"
+        },
+        {
+          "id": "rq9-09",
+          "q": "(talk, negative) They ____ to each other at the moment.",
+          "choices": [
+            "aren't talking",
+            "don't talk",
+            "isn't talking",
+            "aren't talk"
+          ],
+          "answer": 0,
+          "use": "verb form"
+        },
+        {
+          "id": "rq9-10",
+          "q": "(meet, affirmative) I ____ my dad's boss yesterday.",
+          "choices": [
+            "meeted",
+            "met",
+            "meet",
+            "mett"
+          ],
+          "answer": 1,
+          "use": "verb form"
+        },
+        {
+          "id": "rq9-11",
+          "q": "Find the mistake: I read an interesting book yesterday.",
+          "choices": [
+            "read → readed",
+            "an → a",
+            "book → books",
+            "No Mistake"
+          ],
+          "answer": 3,
+          "use": "find the mistake"
+        },
+        {
+          "id": "rq9-12",
+          "q": "Find the mistake: This is my sister. He's in third grade.",
+          "choices": [
+            "He's → She's",
+            "is → was",
+            "sister → sisters",
+            "No Mistake"
+          ],
+          "answer": 0,
+          "use": "find the mistake"
+        },
+        {
+          "id": "rq9-13",
+          "q": "Find the mistake: Do they make kites yesterday?",
+          "choices": [
+            "make → made",
+            "kites → kite",
+            "Do → Did",
+            "No Mistake"
+          ],
+          "answer": 2,
+          "use": "find the mistake"
+        },
+        {
+          "id": "rq9-14",
+          "q": "Find the mistake: My mom go to work every day.",
+          "choices": [
+            "go → goes",
+            "go → went",
+            "work → works",
+            "No Mistake"
+          ],
+          "answer": 0,
+          "use": "find the mistake"
+        },
+        {
+          "id": "rq9-15",
+          "q": "Find the mistake: I try on Mike's jacket yesterday.",
+          "choices": [
+            "try → tryed",
+            "Mike's → Mike",
+            "try → tried",
+            "No Mistake"
+          ],
+          "answer": 2,
+          "use": "find the mistake"
+        }
+      ]
+    },
+    {
       "id": "l7-past-regular",
       "title": "Unit 7 — Past Simple: Regular Verbs",
       "description": "-ed spelling rules, did / didn't + base verb, questions, short answers, past time words, and -ed sounds.",
