@@ -1,0 +1,846 @@
+{
+  "title": "Listening Comprehension",
+  "intro": "Listen to a dialogue, then answer multiple choice questions. Listen for days, numbers, reasons, and what a phrase means. Three dialogues are new for Module 4; three come from Quiz 2 practice.",
+  "dialogues": [
+    {
+      "id": "the_railroad_project",
+      "title": "The Railroad Project",
+      "lines": [
+        {
+          "speaker": "Leo",
+          "text": "Anna, our history project is due on Friday, and we still have no topic. I vote for cowboys."
+        },
+        {
+          "speaker": "Anna",
+          "text": "Three other groups already chose cowboys. Let's do the railroad that crossed America. My great-great-grandfather may have worked on it."
+        },
+        {
+          "speaker": "Leo",
+          "text": "Really? You never told me that! What did he do?"
+        },
+        {
+          "speaker": "Anna",
+          "text": "My grandmother says he came from China and worked in the mountains. The workers cut tunnels through solid rock, mostly by hand."
+        },
+        {
+          "speaker": "Leo",
+          "text": "That sounds dangerous. How long did one tunnel take?"
+        },
+        {
+          "speaker": "Anna",
+          "text": "The longest one took more than a year. On many days they moved forward only about thirty centimeters."
+        },
+        {
+          "speaker": "Leo",
+          "text": "Thirty centimeters? That is as long as my ruler! We should show people that. We could put a ruler on our poster."
+        },
+        {
+          "speaker": "Anna",
+          "text": "I love that idea. We can write, \"One day of work\" right beside it."
+        },
+        {
+          "speaker": "Leo",
+          "text": "Great. I will draw the map tonight. Can you ask your grandmother for a photograph?"
+        },
+        {
+          "speaker": "Anna",
+          "text": "She has one, but it is very old, and she never lets it leave the house. I will take a picture of it with my phone."
+        },
+        {
+          "speaker": "Leo",
+          "text": "Perfect. Then let's meet at the library on Wednesday after school and put everything together."
+        },
+        {
+          "speaker": "Anna",
+          "text": "I have piano on Wednesday. How about Thursday at four?"
+        },
+        {
+          "speaker": "Leo",
+          "text": "That is cutting it close, but it works. I will bring the poster paper and the ruler."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why does Anna not want to do a project about cowboys?",
+          "choices": [
+            "Other groups have already picked that topic.",
+            "The library has no books about cowboys.",
+            "She thinks that cowboys are boring.",
+            "Her grandmother told her not to do it."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What did Anna's great-great-grandfather probably do?",
+          "choices": [
+            "He led cattle across the plains.",
+            "He taught history in China.",
+            "He helped build a railroad.",
+            "He drew maps for the army."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "On many days, about how far did the workers move forward in one day?",
+          "choices": [
+            "Three meters",
+            "Thirty centimeters",
+            "Thirteen centimeters",
+            "Thirty meters"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why does Leo want to put a ruler on the poster?",
+          "choices": [
+            "To show the real size of an old photograph",
+            "To prove that the tunnel was very short",
+            "To help him draw straight lines on the map",
+            "To show how little rock was cut in a day"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "Why will Anna take a picture of the photograph?",
+          "choices": [
+            "Her grandmother keeps the old photograph at home.",
+            "The photograph is too large to fit on the poster.",
+            "Leo asked for a photograph with brighter colors.",
+            "Her grandmother has lost the real photograph."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "When will Leo and Anna meet?",
+          "choices": [
+            "Friday morning",
+            "Tuesday at five",
+            "Wednesday after school",
+            "Thursday at four"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "What does Leo mean by \"That is cutting it close\"?",
+          "choices": [
+            "He does not want to work with Anna.",
+            "They will have very little time left.",
+            "The library is close to their school.",
+            "They will have to cut the paper carefully."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What will Leo do tonight?",
+          "choices": [
+            "Practice the piano",
+            "Visit Anna's grandmother",
+            "Draw the map",
+            "Buy a new ruler"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "the_sod_house_visit",
+      "title": "A Night at the Homestead Museum",
+      "lines": [
+        {
+          "speaker": "Guide",
+          "text": "Welcome to the homestead museum! Tonight your class will sleep in a real sod house. Any questions before we go in?"
+        },
+        {
+          "speaker": "Mei",
+          "text": "Yes. What is a sod house? Is it a kind of tent?"
+        },
+        {
+          "speaker": "Guide",
+          "text": "Good question. There were very few trees on the plains, so settlers cut thick blocks of grass and dirt and stacked them like bricks."
+        },
+        {
+          "speaker": "Mei",
+          "text": "A house made of dirt? Doesn't it get freezing cold inside?"
+        },
+        {
+          "speaker": "Guide",
+          "text": "Actually, the thick walls keep it warm in winter and cool in summer. The primary problem was the roof. When it rained, it leaked for days."
+        },
+        {
+          "speaker": "Mei",
+          "text": "I checked the weather. It is going to rain at midnight! Will we get wet?"
+        },
+        {
+          "speaker": "Guide",
+          "text": "Don't worry. We put a modern roof under the grass ten years ago. The snakes don't come in anymore, either."
+        },
+        {
+          "speaker": "Mei",
+          "text": "Snakes? You are pulling my leg!"
+        },
+        {
+          "speaker": "Guide",
+          "text": "I am serious. Snakes and mice lived in the walls, so families hung cloth under the ceiling to catch whatever fell."
+        },
+        {
+          "speaker": "Mei",
+          "text": "Now I understand why settlers needed to be brave. What will we eat for supper?"
+        },
+        {
+          "speaker": "Guide",
+          "text": "A typical homestead supper: beans, corn bread, and milk. But first, everybody has a chore. You can carry water or feed the chickens."
+        },
+        {
+          "speaker": "Mei",
+          "text": "I am a little afraid of chickens, so I will take the other job."
+        },
+        {
+          "speaker": "Guide",
+          "text": "Fine. The well is behind the barn. Take two buckets, but fill them only halfway, or you will spill it all."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why did settlers build houses out of sod?",
+          "choices": [
+            "Sod houses were easy to move to new land.",
+            "The government gave them blocks of sod.",
+            "There were not many trees on the plains.",
+            "Wooden houses were not allowed there."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does the guide say was the biggest problem with a sod house?",
+          "choices": [
+            "The roof leaked when it rained.",
+            "The door was too small for adults.",
+            "The rooms were too hot in summer.",
+            "The walls were too thin in winter."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why will the class probably stay dry tonight?",
+          "choices": [
+            "They will sleep inside the barn.",
+            "The weather report says no rain.",
+            "They will hang cloth on the walls.",
+            "The museum added a modern roof."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "What does Mei mean by \"You are pulling my leg\"?",
+          "choices": [
+            "She wants the guide to walk faster.",
+            "She thinks the guide is joking.",
+            "She thinks the guide has hurt her.",
+            "She is asking the guide for help."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why did families hang cloth under the ceiling?",
+          "choices": [
+            "To make the dark room look bright",
+            "To keep the smoke inside the house",
+            "To catch things that fell down",
+            "To dry their clothes after washing"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Which food is <b>not</b> part of the supper?",
+          "choices": [
+            "Beans",
+            "Corn bread",
+            "Milk",
+            "Chicken"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "What job will Mei do?",
+          "choices": [
+            "Cook beans for supper",
+            "Carry water from the well",
+            "Feed the chickens",
+            "Fix the roof of the house"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why should Mei fill the buckets only halfway?",
+          "choices": [
+            "So that the water does not spill",
+            "Because the buckets have small holes",
+            "So that there is enough for the hens",
+            "Because the well is nearly empty"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "the_slogan_contest",
+      "title": "The Slogan Contest",
+      "lines": [
+        {
+          "speaker": "Ben",
+          "text": "Did you hear? The town museum is holding a slogan contest for its Wild West show. First prize is ten free tickets!"
+        },
+        {
+          "speaker": "Grace",
+          "text": "I heard. The slogan has to be seven words or fewer, and we must hand it in by noon on Saturday."
+        },
+        {
+          "speaker": "Ben",
+          "text": "I already have one: \"Come and see the big, exciting, amazing Wild West show next month!\""
+        },
+        {
+          "speaker": "Grace",
+          "text": "Count the words, Ben. That is twelve. You are over the limit."
+        },
+        {
+          "speaker": "Ben",
+          "text": "Oh. I got carried away. What about \"Ride Back in Time\"?"
+        },
+        {
+          "speaker": "Grace",
+          "text": "That is only four words, and it is easy to remember. But does it tell people what the show is about?"
+        },
+        {
+          "speaker": "Ben",
+          "text": "Not really. It could be about dinosaurs or knights."
+        },
+        {
+          "speaker": "Grace",
+          "text": "Then add a clue. How about \"Ride Back in Time to the Wild West\"?"
+        },
+        {
+          "speaker": "Ben",
+          "text": "Let me count. Eight words. One too many!"
+        },
+        {
+          "speaker": "Grace",
+          "text": "Take out \"Back in Time\" and say it another way. \"Saddle Up for the Wild West!\" That is six."
+        },
+        {
+          "speaker": "Ben",
+          "text": "I love it! \"Saddle up\" makes me think of horses right away. Let's hand it in now."
+        },
+        {
+          "speaker": "Grace",
+          "text": "Wait. The rules say that each slogan needs a drawing, too. You are better at art than I am."
+        },
+        {
+          "speaker": "Ben",
+          "text": "Then I will draw a cowgirl on a horse tonight, and you can write the slogan in neat letters tomorrow. If we win, we will split the tickets evenly."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the first prize in the contest?",
+          "choices": [
+            "A ride on a horse",
+            "A drawing lesson",
+            "A visit to a ranch",
+            "Ten free tickets"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "Which rule does Ben's first slogan break?",
+          "choices": [
+            "It was handed in late.",
+            "It does not name the show.",
+            "It has too many words.",
+            "It has no drawing."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Ben mean by \"I got carried away\"?",
+          "choices": [
+            "He was so excited that he did too much.",
+            "Somebody took him away from the museum.",
+            "He carried his poster to the wrong place.",
+            "He was too tired to finish his slogan."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is the problem with \"Ride Back in Time\"?",
+          "choices": [
+            "Another team has already used it.",
+            "It does not say what the show is about.",
+            "It uses more than seven words.",
+            "It is very hard to remember."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How many words are in the slogan that they choose?",
+          "choices": [
+            "Six",
+            "Seven",
+            "Four",
+            "Eight"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why does Ben like the words \"Saddle up\"?",
+          "choices": [
+            "They sound like a dinosaur.",
+            "They were his own idea.",
+            "They rhyme with \"Wild West.\"",
+            "They make him think of horses."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "What must they add before they hand it in?",
+          "choices": [
+            "A photograph",
+            "A drawing",
+            "Their teacher's name",
+            "A second slogan"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How many tickets will each of them get if they win?",
+          "choices": [
+            "Ten",
+            "Two",
+            "Five",
+            "Four"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "the_emergency_kit",
+      "title": "The Emergency Kit",
+      "lines": [
+        {
+          "speaker": "Dad",
+          "text": "Maya, the news says the hurricane is going to reach our region by Saturday night. We must pack the emergency kit today."
+        },
+        {
+          "speaker": "Maya",
+          "text": "Today? But I promised Jenny I would go to her birthday party at two o'clock."
+        },
+        {
+          "speaker": "Dad",
+          "text": "I know, but this is more important. If the storm causes widespread power outages, we might not have electricity for days."
+        },
+        {
+          "speaker": "Maya",
+          "text": "Okay. What do we need? I already put my flashlight and my comic books in the box."
+        },
+        {
+          "speaker": "Dad",
+          "text": "Comic books are fine, but first we need water. The guide says one gallon for each person, each day, for at least three days."
+        },
+        {
+          "speaker": "Maya",
+          "text": "There are four of us, so that is twelve gallons. We only have five bottles in the garage."
+        },
+        {
+          "speaker": "Dad",
+          "text": "Then I will drive to the store after lunch. You should check the batteries in the flashlight and the radio."
+        },
+        {
+          "speaker": "Maya",
+          "text": "I just tested them. The radio works, but the flashlight is dead. I used it on our camping trip last month and never changed the batteries."
+        },
+        {
+          "speaker": "Dad",
+          "text": "That is a good catch. Add batteries to the shopping list. What about Biscuit's food?"
+        },
+        {
+          "speaker": "Maya",
+          "text": "Oh no, I forgot about Biscuit! A dog cannot go three days without food. I will pack his bowl and two bags of food."
+        },
+        {
+          "speaker": "Dad",
+          "text": "Good thinking. And if the town orders an evacuation, we will drive to Aunt Rosa's house in the hills."
+        },
+        {
+          "speaker": "Maya",
+          "text": "Then I should text Jenny now. I will tell her I can't come, and I will bring her present to school on Monday."
+        },
+        {
+          "speaker": "Dad",
+          "text": "That is very mature of you. When I get back from the store, we will finish the kit together this afternoon."
+        }
+      ],
+      "questions": [
+        {
+          "q": "When does Dad say the hurricane will reach their region?",
+          "choices": [
+            "By Friday morning",
+            "By Saturday night",
+            "By Sunday afternoon",
+            "By Monday morning"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why does Maya not want to pack the kit today at first?",
+          "choices": [
+            "She wants to read her comic books.",
+            "She thinks the storm will miss them.",
+            "She has to walk Biscuit at two.",
+            "She promised to go to Jenny's party."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "How many gallons of water does the family need?",
+          "choices": [
+            "Twelve",
+            "Five",
+            "Four",
+            "Fifteen"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What problem does Maya find when she checks the supplies?",
+          "choices": [
+            "The radio does not work at all anymore.",
+            "Two of the water bottles are leaking.",
+            "The flashlight batteries are dead.",
+            "Biscuit's big bag of food is empty."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Dad mean when he says, \"That is a good catch\"?",
+          "choices": [
+            "Maya caught something that fell.",
+            "Maya played well in a ball game.",
+            "Maya noticed a problem in time.",
+            "Maya found Biscuit hiding."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where will the family go if the town orders an evacuation?",
+          "choices": [
+            "Aunt Rosa's house",
+            "Jenny's house",
+            "The school gym",
+            "A hotel at the beach"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why does Dad call Maya \"very mature\"?",
+          "choices": [
+            "She remembers to buy Jenny a birthday present.",
+            "She offers to go to the store by herself to shop.",
+            "She packs every one of her comic books in the box.",
+            "She puts her family's safety before the party."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "What will Dad most likely do after lunch?",
+          "choices": [
+            "Drive to Aunt Rosa's house",
+            "Buy water and batteries",
+            "Take Maya to the party",
+            "Test the radio again"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "tracking_the_storm",
+      "title": "Tracking the Storm",
+      "lines": [
+        {
+          "speaker": "Elena",
+          "text": "Carlos, turn up the TV. The weather reporter is talking about Hurricane Dora again."
+        },
+        {
+          "speaker": "Carlos",
+          "text": "She said Dora is a Category Two storm right now, with winds of about one hundred miles per hour."
+        },
+        {
+          "speaker": "Elena",
+          "text": "Yesterday it was only a tropical storm. It is getting stronger so fast. That's alarming."
+        },
+        {
+          "speaker": "Carlos",
+          "text": "The reporter says it is moving over warm water, and warm water gives a hurricane more energy. She thinks it will become a Category Three by tomorrow morning."
+        },
+        {
+          "speaker": "Elena",
+          "text": "Look at the map. The red line shows the storm's track. Is it heading toward us?"
+        },
+        {
+          "speaker": "Carlos",
+          "text": "Right now it is heading toward the islands in the south. But the cone is very wide, and our town is at the edge of it."
+        },
+        {
+          "speaker": "Elena",
+          "text": "What does the cone mean?"
+        },
+        {
+          "speaker": "Carlos",
+          "text": "It shows all the places where the center of the storm might go. The storm could still turn, so nobody knows the exact path yet."
+        },
+        {
+          "speaker": "Elena",
+          "text": "So we might be safe, or we might not. I hate waiting."
+        },
+        {
+          "speaker": "Carlos",
+          "text": "Me too. But Dad said we shouldn't panic. We should keep watching the updates and be ready to leave if they order an evacuation."
+        },
+        {
+          "speaker": "Elena",
+          "text": "The reporter just said the next update is at six o'clock tonight. Should we tell Dad now?"
+        },
+        {
+          "speaker": "Carlos",
+          "text": "He is still at work, so let's send him a message. I will write down the category and the track, so we can tell him exactly what the reporter said."
+        },
+        {
+          "speaker": "Elena",
+          "text": "Good idea. And I will fill the water bottles, just in case."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What category is Hurricane Dora right now?",
+          "choices": [
+            "Category One",
+            "Category Two",
+            "Category Three",
+            "A tropical storm"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why is the storm getting stronger?",
+          "choices": [
+            "It is getting close to the islands.",
+            "The cone on the map is getting wider.",
+            "It is moving slowly over dry land.",
+            "It is moving over warm ocean water."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "What does Elena mean when she says, \"That's alarming\"?",
+          "choices": [
+            "The news is worrying.",
+            "The TV is too loud.",
+            "An alarm is ringing.",
+            "The map is confusing."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where is the storm heading right now?",
+          "choices": [
+            "Straight toward their own town",
+            "Toward the mountains far up north",
+            "Toward the islands in the south",
+            "Out into the open ocean to the east"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "According to Carlos, what does the cone on the map show?",
+          "choices": [
+            "Where the storm has already been this week",
+            "How fast the winds are blowing right now",
+            "Where the storm's center might go",
+            "Which towns must leave their homes tonight"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How does Elena feel about waiting for news?",
+          "choices": [
+            "Impatient and uneasy",
+            "Calm and relaxed",
+            "Proud and very excited",
+            "Bored and a little sleepy"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why do they send Dad a message instead of telling him in person?",
+          "choices": [
+            "He is asleep upstairs.",
+            "He told them to text him.",
+            "He is at the store.",
+            "He is still at work."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "What will Carlos most likely do next?",
+          "choices": [
+            "Turn off the TV and go to bed",
+            "Write down what the reporter said",
+            "Fill all of the water bottles",
+            "Pack the car so they can leave now"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "grandma_at_the_coast",
+      "title": "Grandma at the Coast",
+      "lines": [
+        {
+          "speaker": "Grandma",
+          "text": "Lily, it's Grandma. I'm at the beach house, and the radio just announced a tsunami warning for the whole coast."
+        },
+        {
+          "speaker": "Lily",
+          "text": "A tsunami warning? Grandma, are you okay? What happened?"
+        },
+        {
+          "speaker": "Grandma",
+          "text": "There was a big earthquake far out in the ocean about an hour ago. The magnitude was very high, so the officials think it might trigger large waves."
+        },
+        {
+          "speaker": "Lily",
+          "text": "We learned about that in class. The waves can cross the ocean as fast as a jet plane. You have to leave right now!"
+        },
+        {
+          "speaker": "Grandma",
+          "text": "I know, sweetie, but I can't find my car keys. I've looked everywhere in the kitchen."
+        },
+        {
+          "speaker": "Lily",
+          "text": "Grandma, forget the keys. Mister Torres next door has a car. Can you ride with him?"
+        },
+        {
+          "speaker": "Grandma",
+          "text": "That's a good idea. He is already loading his car. But what about my photo albums? I don't want to lose them."
+        },
+        {
+          "speaker": "Lily",
+          "text": "Please don't go back for them. Things can be replaced, but you can't. The surge could flood the whole street."
+        },
+        {
+          "speaker": "Grandma",
+          "text": "You sound just like your mother. All right, I will take only my purse and my medicine."
+        },
+        {
+          "speaker": "Lily",
+          "text": "Where will you go?"
+        },
+        {
+          "speaker": "Grandma",
+          "text": "The evacuation route goes up to the high school on the hill. They are opening the gym as a shelter."
+        },
+        {
+          "speaker": "Lily",
+          "text": "Call me as soon as you get there. I'll keep my phone right next to me until you do."
+        },
+        {
+          "speaker": "Grandma",
+          "text": "I promise. Now let me go, so I can catch Mister Torres before he leaves."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What caused the tsunami warning?",
+          "choices": [
+            "A hurricane moving close to the beach",
+            "An earthquake far out in the ocean",
+            "A volcano erupting on the hill nearby",
+            "Heavy rain falling all over the coast"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why can't Grandma drive herself?",
+          "choices": [
+            "Her car is out of gas.",
+            "The road is already flooded.",
+            "Mister Torres borrowed her car.",
+            "She cannot find her car keys."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "Who will Grandma ride with?",
+          "choices": [
+            "Her neighbor, Mister Torres",
+            "Lily's mother",
+            "A police officer",
+            "Her friend from the shelter"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Lily mean by \"Things can be replaced, but you can't\"?",
+          "choices": [
+            "Grandma should buy some new photo albums later.",
+            "The photo albums are already ruined by water.",
+            "Grandma's safety matters more than her things.",
+            "Grandma should ask Mister Torres to carry them."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "When Grandma says, \"You sound just like your mother,\" what does she mean?",
+          "choices": [
+            "Lily's voice is hard to hear on the phone today.",
+            "Lily's mother is also on the phone and talking.",
+            "Lily is telling her what to do, like Mom does.",
+            "Lily is very worried about her own mother now."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What will Grandma take with her?",
+          "choices": [
+            "Her purse and her medicine",
+            "Her photo albums from the shelf",
+            "Her car keys and her radio",
+            "Some food and water from the kitchen"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where will Grandma go?",
+          "choices": [
+            "To Lily's house in the city",
+            "Back to the beach house for the albums",
+            "To the hospital in the middle of town",
+            "To a shelter at the high school"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "What will Grandma most likely do when she reaches the shelter?",
+          "choices": [
+            "Look for her keys",
+            "Call Lily to say she is safe",
+            "Go back for the albums",
+            "Help Mister Torres unpack"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1199,9 +1199,9 @@ test('new authored repairs, evidence, and comic art are valid and match their so
   assert.equal(fs.readFileSync(config.comic.image).subarray(8,12).toString(), 'WEBP');
 });
 
-test('Quiz 2 is the current test and uses its own 4 missions and 10 badges', () => {
+test('Quiz 2 uses its own 4 missions and 10 badges', () => {
   const index = JSON.parse(fs.readFileSync('data/exams.json'));
-  assert.equal(index.currentExamId, '2026-12-quiz2');
+  assert.ok(index.exams.some(e => e.id === '2026-12-quiz2' && e.available));
   assert.equal(index.defaultExamId, '2026-04-midterm');
   const h = quiz2Harness();
   h.run('renderHome()');
@@ -1315,4 +1315,80 @@ test('Evidence Detective accepts every sentence that proves the answer, and each
       assert.doesNotMatch(h.element('app').innerHTML, /That needs another look/, `${c.id}: ${ev}`);
     }
   }
+});
+
+// ---------- Fall Final (Module 3 W1-3 + Module 4 W1-2) ----------
+const final = Object.fromEntries(['vocabulary', 'spelling', 'grammar', 'reading', 'listening', 'game'].map(k => [k, JSON.parse(fs.readFileSync(`data/exams/2027-01-final/${k}.json`))]));
+function finalHarness(day = '2026-12-25') {
+  const h = harness();
+  h.context.finalData = final;
+  h.context.finalEntry = JSON.parse(fs.readFileSync('data/exams.json')).exams.find(e => e.id === '2027-01-final');
+  h.run(`currentExam = finalEntry; Object.assign(data, finalData); todayString = () => '${day}';`);
+  return h;
+}
+
+test('the Fall Final is the current test, with its own missions and badges on the standard home', () => {
+  const index = JSON.parse(fs.readFileSync('data/exams.json'));
+  assert.equal(index.currentExamId, '2027-01-final');
+  const h = finalHarness(); h.run('renderHome()');
+  const html = h.element('app').innerHTML;
+  assert.match(html, /Module 3 W1-3 \+ Module 4 W1-2 words/);
+  assert.equal((html.match(/class="badge locked"/g) || []).length, 10);
+  assert.equal((html.match(/data-mission-topic=/g) || []).length, 4);
+  const spell = new Set(final.spelling.lists.flatMap(l => [l.id, `${l.id}:type`]).map(id => `spell:${id}`));
+  const grammar = new Set(final.grammar.practiceSets.map(s => `grammar:${s.id}`));
+  const keys = [...final.game.badges.flatMap(b => [...(b.rule.keys || []), ...(b.rule.groups || []).flat()]), ...final.game.missions.flatMap(m => m.match || [])];
+  for (const k of keys) assert.ok(k.endsWith(':') || spell.has(k) || grammar.has(k), k);
+  for (const b of final.game.badges) assert.ok(fs.existsSync(b.image), b.id);
+  for (const fn of ['vocabularyTopic', 'spellingTopic', 'grammarTopic', 'readingTopic', 'listeningTopic', 'showAnchorCharts']) {
+    h.run(`${fn}()`); assert.ok(h.element('app').innerHTML.length > 200, fn);
+  }
+});
+
+test('the Fall Final covers every Module 3 and Module 4 word on the teacher list', () => {
+  const m4Vocab = ['consist','handy','hardship','knowledge','post','slogan','typical','patriotic','complaint','domain','employ','primary','residence','sacrifice','celestial','homestead'];
+  const m4Spell = ['basic','cousin','credit','deserve','evil','exact','human','modern','nation','panic','prefer','select','anchor','arctic','childhood','complex','conflict','dolphin','employ','instant','laundry','merchant','mischief','partner'];
+  const dictated = s => s.lists.filter(l => !l.sortGame && !l.quiz).flatMap(l => l.words.map(w => w.word));
+  assert.deepEqual(final.vocabulary.words.map(w => w.word).sort(), [...quiz2.vocabulary.words.map(w => w.word), ...m4Vocab].sort());
+  assert.deepEqual(dictated(final.spelling).sort(), [...dictated(quiz2.spelling), ...m4Spell].sort());
+});
+
+test('Fall Final authored data is valid and has no length giveaway', () => {
+  const all = [];
+  const mcq = (q, where) => {
+    assert.ok(Number.isInteger(q.answer) && q.answer >= 0 && q.answer < q.choices.length, where);
+    assert.equal(new Set(q.choices).size, q.choices.length, where + ' duplicate choice');
+    all.push(q);
+  };
+  const unique = (ids, where) => assert.equal(new Set(ids).size, ids.length, where + ' unique ids');
+  for (const w of final.vocabulary.words) {
+    for (const s of [w.example, ...w.examples]) {
+      assert.match(s, new RegExp(`\\b${w.word}\\w*`, 'i'), `${w.word}: ${s}`);
+      if (w.module === 4) assert.equal(s.match(new RegExp(`\\b${w.word}`, 'gi')).length, 1, `${w.word} appears twice: ${s}`);
+    }
+    if (w.image) assert.ok(fs.existsSync(w.image), w.word);
+  }
+  for (const s of final.vocabulary.practiceSets) { unique(s.items.map(i => i.q), s.id); s.items.forEach(q => mcq(q, `${s.id}: ${q.q}`)); }
+  for (const l of final.spelling.lists) {
+    if (l.quiz) { unique(l.items.map(i => i.q), l.id); l.items.forEach(q => mcq(q, `${l.id}: ${q.q}`)); assert.doesNotMatch(l.intro, /<[a-z]/); }
+    else if (l.sortGame) unique(Object.values(l.groups).flat(), l.id);
+    else for (const w of l.words) assert.match(w.sentence, new RegExp(`\\b${w.word}\\b`, 'i'), w.word);
+  }
+  unique(final.grammar.practiceSets.flatMap(s => s.items.map(i => i.id)), 'grammar');
+  final.grammar.practiceSets.forEach(s => s.items.forEach(q => mcq(q, q.id)));
+  for (const p of final.reading.passages) {
+    unique(p.questions.map(q => q.q), p.id);
+    if (p.image) assert.ok(fs.existsSync(p.image), p.id);
+    for (const q of p.questions) {
+      assert.ok(final.reading.skills[q.skill], `${p.id}: ${q.skill}`);
+      if (q.type === 'short') assert.ok(q.sampleAnswer, p.id); else mcq(q, `${p.id}: ${q.q}`);
+      // Quoted evidence must be in the passage word for word.
+      for (const c of q.choices || []) if (p.id.startsWith('fin_') && /^".*"$/.test(c)) for (const part of c.split('" and "'))
+        assert.ok(p.body.includes(part.replace(/^"|"$/g, '')), `${p.id} quote: ${part}`);
+    }
+  }
+  for (const d of final.listening.dialogues) { unique(d.questions.map(q => q.q), d.id); d.questions.forEach(q => mcq(q, `${d.id}: ${q.q}`)); }
+  const qs = all.filter(q => q.choices.length >= 3);
+  const longest = qs.filter(q => { const L = q.choices.map(c => c.length), max = Math.max(...L); return L[q.answer] === max && L.filter(l => l === max).length === 1; }).length;
+  assert.ok(longest / qs.length <= 0.35, `${longest}/${qs.length}`);
 });

@@ -1,0 +1,1815 @@
+{
+  "title": "Grammar — Adjectives and Adverbs (My Next Grammar, Lessons 11-12)",
+  "intro": "Final grammar: adjectives and adverbs.",
+  "explanation": {
+    "title": "Adjectives and Adverbs Quick Guide",
+    "intro": "期末考文法範圍是 My Next Grammar 第 11 課 Adjectives（形容詞）和第 12 課 Adverbs（副詞）。先問自己：這個字在形容「名詞」還是「動詞」？形容名詞用形容詞，形容動詞用副詞。",
+    "cards": [
+      {
+        "term": "L11 Adjective + Noun",
+        "formula": "adjective + noun · a tired horse · two red boots",
+        "meaning": "形容詞描述名詞，放在名詞前面。英文的形容詞沒有複數，不能加 s（two red boots，不是 reds）。",
+        "examples": [
+          "The clever girl solved a difficult puzzle."
+        ],
+        "verbs": [
+          "tired",
+          "brave",
+          "narrow"
+        ]
+      },
+      {
+        "term": "L11 Be Verb + Adjective",
+        "formula": "subject + be + adjective · The streets were wet.",
+        "meaning": "形容詞也可以放在 be 動詞後面，描述主詞。",
+        "examples": [
+          "The desert is dry.",
+          "The children were hungry."
+        ],
+        "verbs": [
+          "is",
+          "are",
+          "was",
+          "were"
+        ]
+      },
+      {
+        "term": "L11 Linking Verbs + Adjective",
+        "formula": "look · smell · taste · feel · sound · become · seem + adjective",
+        "meaning": "這些動詞後面如果是在描述主詞，要用形容詞，不用副詞。但是 look at 是動作，要用副詞：She looked angrily at the class.",
+        "examples": [
+          "The bread smells delicious.",
+          "The bridge looks dangerous."
+        ],
+        "verbs": [
+          "look",
+          "smell",
+          "taste",
+          "feel"
+        ]
+      },
+      {
+        "term": "L12 Verb + Adverb",
+        "formula": "verb + adverb · verb + object + adverb · She reads Chinese easily.",
+        "meaning": "副詞描述動詞，告訴我們「怎麼做」。有受詞時，副詞通常放在受詞後面，不能插在動詞和受詞中間。有些副詞也可以放在動詞前面。",
+        "examples": [
+          "He closed the door quietly.",
+          "He quietly closed the door."
+        ],
+        "verbs": [
+          "slowly",
+          "clearly",
+          "carefully"
+        ]
+      },
+      {
+        "term": "L12 -ly Spelling",
+        "formula": "quick → quickly · careful → carefully · happy → happily (y → i) · gentle → gently (le → ly)",
+        "meaning": "大部分形容詞加 -ly。子音＋y 結尾：去 y 加 ily。子音＋le 結尾：去 e 加 y。careful 本來就有一個 l，加 ly 變兩個 l。",
+        "examples": [
+          "The rain fell heavily.",
+          "The boys played noisily."
+        ],
+        "verbs": [
+          "-ly",
+          "-ily",
+          "-y"
+        ]
+      },
+      {
+        "term": "L12 Special Adverbs",
+        "formula": "good → well · fast → fast · hard → hard · late → late",
+        "meaning": "這幾個字不能直接加 -ly。hardly 是「幾乎不」，lately 是「最近」，意思完全不同。",
+        "examples": [
+          "Leo swims well.",
+          "They worked hard all day."
+        ],
+        "verbs": [
+          "well",
+          "fast",
+          "hard",
+          "late"
+        ]
+      },
+      {
+        "term": "Tricky -ly Words",
+        "formula": "friendly · lovely · lonely · silly = adjectives",
+        "meaning": "有些字結尾是 -ly 卻是形容詞，因為它們描述名詞。",
+        "examples": [
+          "The friendly farmer waved."
+        ],
+        "verbs": [
+          "friendly",
+          "lovely",
+          "lonely"
+        ]
+      }
+    ],
+    "tips": [
+      "先找空格在形容誰：名詞 → 形容詞；動詞 → 副詞。",
+      "看到 look, smell, taste, feel, sound，先問：是在描述主詞的樣子，還是在描述動作？",
+      "標示題（underline and label）要看清楚句子裡可能沒有副詞，也可能有兩個形容詞。"
+    ]
+  },
+  "items": [],
+  "practiceSets": [
+    {
+      "id": "l11-adjectives",
+      "title": "Lesson 11 — Adjectives",
+      "description": "Find adjectives, use them before nouns and after be and linking verbs, opposites, word order, and error spotting.",
+      "items": [
+        {
+          "id": "l11-01",
+          "q": "Which word is the adjective? \"The tired horse stopped beside the river.\"",
+          "choices": [
+            "horse",
+            "stopped",
+            "tired",
+            "beside"
+          ],
+          "answer": 2,
+          "use": "find the adjective"
+        },
+        {
+          "id": "l11-02",
+          "q": "Which word is the adjective? \"Our wagon was heavy after the storm.\"",
+          "choices": [
+            "storm",
+            "wagon",
+            "after",
+            "heavy"
+          ],
+          "answer": 3,
+          "use": "find the adjective"
+        },
+        {
+          "id": "l11-03",
+          "q": "Which word is the adjective? \"They finally reached a narrow bridge.\"",
+          "choices": [
+            "narrow",
+            "reached",
+            "finally",
+            "bridge"
+          ],
+          "answer": 0,
+          "use": "find the adjective"
+        },
+        {
+          "id": "l11-04",
+          "q": "Which two words are adjectives? \"The brave workers cut through hard rock.\"",
+          "choices": [
+            "cut, through",
+            "brave, hard",
+            "brave, workers",
+            "workers, rock"
+          ],
+          "answer": 1,
+          "use": "find the adjectives"
+        },
+        {
+          "id": "l11-05",
+          "q": "\"The soup in the big pot smells wonderful.\" Which noun does <b>wonderful</b> describe?",
+          "choices": [
+            "pot",
+            "soup",
+            "big",
+            "smells"
+          ],
+          "answer": 1,
+          "use": "what it describes"
+        },
+        {
+          "id": "l11-06",
+          "q": "\"The children, after a long walk, were hungry.\" Which noun does <b>hungry</b> describe?",
+          "choices": [
+            "long",
+            "walk",
+            "after",
+            "children"
+          ],
+          "answer": 3,
+          "use": "what it describes"
+        },
+        {
+          "id": "l11-07",
+          "q": "The desert is very ____. It almost never rains there.",
+          "choices": [
+            "dry",
+            "wet",
+            "drying",
+            "dryly"
+          ],
+          "answer": 0,
+          "use": "choose the word"
+        },
+        {
+          "id": "l11-08",
+          "q": "The box was too ____ for me, so Dad lifted it.",
+          "choices": [
+            "heavily",
+            "weight",
+            "heavy",
+            "light"
+          ],
+          "answer": 2,
+          "use": "choose the word"
+        },
+        {
+          "id": "l11-09",
+          "q": "The bread in the oven smells ____.",
+          "choices": [
+            "more deliciously",
+            "delicious",
+            "deliciousness",
+            "deliciously"
+          ],
+          "answer": 1,
+          "use": "after the verb"
+        },
+        {
+          "id": "l11-10",
+          "q": "After the long trip, everyone looked ____.",
+          "choices": [
+            "tired",
+            "tiredly",
+            "tiredness",
+            "tire"
+          ],
+          "answer": 0,
+          "use": "after the verb"
+        },
+        {
+          "id": "l11-11",
+          "q": "The river water felt ____ on my feet.",
+          "choices": [
+            "coldness",
+            "colder than",
+            "cold",
+            "coldly"
+          ],
+          "answer": 2,
+          "use": "after the verb"
+        },
+        {
+          "id": "l11-12",
+          "q": "Mom became ____ when she read the letter.",
+          "choices": [
+            "anger",
+            "angers",
+            "angrily",
+            "angry"
+          ],
+          "answer": 3,
+          "use": "after the verb"
+        },
+        {
+          "id": "l11-13",
+          "q": "Which is the opposite of <b>shallow</b>?",
+          "choices": [
+            "low",
+            "deep",
+            "wet",
+            "narrow"
+          ],
+          "answer": 1,
+          "use": "opposites"
+        },
+        {
+          "id": "l11-14",
+          "q": "Which is the opposite of <b>ancient</b>?",
+          "choices": [
+            "modern",
+            "famous",
+            "old",
+            "huge"
+          ],
+          "answer": 0,
+          "use": "opposites"
+        },
+        {
+          "id": "l11-15",
+          "q": "Which pair are opposite adjectives?",
+          "choices": [
+            "big / large",
+            "wide / widely",
+            "easy / easily",
+            "wide / narrow"
+          ],
+          "answer": 3,
+          "use": "opposites"
+        },
+        {
+          "id": "l11-16",
+          "q": "The first test was difficult, but the second one was ____.",
+          "choices": [
+            "hard",
+            "difficulty",
+            "easy",
+            "easily"
+          ],
+          "answer": 2,
+          "use": "opposites"
+        },
+        {
+          "id": "l11-17",
+          "q": "Put the words in order: house / they / a / built / small",
+          "choices": [
+            "They built a small house.",
+            "They built a house small.",
+            "They built small a house.",
+            "They small built a house."
+          ],
+          "answer": 0,
+          "use": "word order"
+        },
+        {
+          "id": "l11-18",
+          "q": "Put the words in order: were / the / muddy / roads",
+          "choices": [
+            "Were the muddy roads.",
+            "The roads were muddy.",
+            "The were muddy roads.",
+            "The roads muddy were."
+          ],
+          "answer": 1,
+          "use": "word order"
+        },
+        {
+          "id": "l11-19",
+          "q": "\"The trail was dangerous.\" Which phrase means the same thing?",
+          "choices": [
+            "a trail of dangerous",
+            "a trail danger",
+            "a dangerous trail",
+            "a dangerously trail"
+          ],
+          "answer": 2,
+          "use": "rewrite"
+        },
+        {
+          "id": "l11-20",
+          "q": "Which sentence is correct?",
+          "choices": [
+            "She has two reds boots.",
+            "She has two redly boots.",
+            "She has two boots reds.",
+            "She has two red boots."
+          ],
+          "answer": 3,
+          "use": "find the mistake"
+        },
+        {
+          "id": "l11-21",
+          "q": "Find the mistake: \"The mountain snow is very beautifully in winter.\"",
+          "choices": [
+            "very → much",
+            "winter → winters",
+            "beautifully → beautiful",
+            "mountain → mountains"
+          ],
+          "answer": 2,
+          "use": "find the mistake"
+        },
+        {
+          "id": "l11-22",
+          "q": "Find the mistake: \"He gave the horse a gently pat on the neck.\"",
+          "choices": [
+            "gently → gentle",
+            "gave → give",
+            "neck → necks",
+            "horse → horses"
+          ],
+          "answer": 0,
+          "use": "find the mistake"
+        },
+        {
+          "id": "l11-23",
+          "q": "One of the wagons ____.",
+          "choices": [
+            "are broken",
+            "is broken",
+            "are breaking it",
+            "is brokenly"
+          ],
+          "answer": 1,
+          "use": "hidden subject"
+        },
+        {
+          "id": "l11-24",
+          "q": "In \"The <b>loud</b> whistle scared the birds,\" what does <b>loud</b> do?",
+          "choices": [
+            "It shows an action.",
+            "It names a thing.",
+            "It describes a verb.",
+            "It describes a noun."
+          ],
+          "answer": 3,
+          "use": "label"
+        }
+      ]
+    },
+    {
+      "id": "l12-adverbs",
+      "title": "Lesson 12 — Adverbs",
+      "description": "Find adverbs, -ly spelling, well / fast / hard / late, word order, and error spotting.",
+      "items": [
+        {
+          "id": "l12-01",
+          "q": "Which word is the adverb? \"The train climbed slowly up the steep mountain.\"",
+          "choices": [
+            "slowly",
+            "up",
+            "climbed",
+            "steep"
+          ],
+          "answer": 0,
+          "use": "find the adverb"
+        },
+        {
+          "id": "l12-02",
+          "q": "Which word is the adverb? \"She carefully carried the full bucket to the barn.\"",
+          "choices": [
+            "carried",
+            "carefully",
+            "full",
+            "bucket"
+          ],
+          "answer": 1,
+          "use": "find the adverb"
+        },
+        {
+          "id": "l12-03",
+          "q": "Which word is an adverb? \"The friendly farmer greeted the lonely boy warmly.\"",
+          "choices": [
+            "farmer",
+            "friendly",
+            "lonely",
+            "warmly"
+          ],
+          "answer": 3,
+          "use": "find the adverb"
+        },
+        {
+          "id": "l12-04",
+          "q": "\"The workers quickly fixed the broken track.\" Which word does <b>quickly</b> describe?",
+          "choices": [
+            "workers",
+            "broken",
+            "fixed",
+            "track"
+          ],
+          "answer": 2,
+          "use": "what it describes"
+        },
+        {
+          "id": "l12-05",
+          "q": "\"The old dog slept peacefully by the warm fire.\" Which word does <b>peacefully</b> describe?",
+          "choices": [
+            "slept",
+            "dog",
+            "fire",
+            "warm"
+          ],
+          "answer": 0,
+          "use": "what it describes"
+        },
+        {
+          "id": "l12-06",
+          "q": "Change to an adverb: <b>noisy</b>",
+          "choices": [
+            "noisly",
+            "noisily",
+            "noisyly",
+            "noisiely"
+          ],
+          "answer": 1,
+          "use": "-ly spelling"
+        },
+        {
+          "id": "l12-07",
+          "q": "Change to an adverb: <b>gentle</b>",
+          "choices": [
+            "gentily",
+            "gentlely",
+            "gentley",
+            "gently"
+          ],
+          "answer": 3,
+          "use": "-ly spelling"
+        },
+        {
+          "id": "l12-08",
+          "q": "Change to an adverb: <b>careful</b>",
+          "choices": [
+            "carefuley",
+            "carefilly",
+            "carefully",
+            "carefuly"
+          ],
+          "answer": 2,
+          "use": "-ly spelling"
+        },
+        {
+          "id": "l12-09",
+          "q": "Change to an adverb: <b>lucky</b>",
+          "choices": [
+            "luckyly",
+            "luckely",
+            "luckily",
+            "luckly"
+          ],
+          "answer": 2,
+          "use": "-ly spelling"
+        },
+        {
+          "id": "l12-10",
+          "q": "Change to an adverb: <b>simple</b>",
+          "choices": [
+            "simplily",
+            "simplely",
+            "simpley",
+            "simply"
+          ],
+          "answer": 3,
+          "use": "-ly spelling"
+        },
+        {
+          "id": "l12-11",
+          "q": "Change to an adverb: <b>brave</b>",
+          "choices": [
+            "bravly",
+            "bravely",
+            "bravily",
+            "bravelly"
+          ],
+          "answer": 1,
+          "use": "-ly spelling"
+        },
+        {
+          "id": "l12-12",
+          "q": "The baby is sleeping, so please talk ____.",
+          "choices": [
+            "quietly",
+            "quieted",
+            "quiet",
+            "quietness"
+          ],
+          "answer": 0,
+          "use": "choose the word"
+        },
+        {
+          "id": "l12-13",
+          "q": "The boys ate their supper ____ because they were very hungry.",
+          "choices": [
+            "quicken",
+            "quickly",
+            "quick",
+            "quickness"
+          ],
+          "answer": 1,
+          "use": "choose the word"
+        },
+        {
+          "id": "l12-14",
+          "q": "The girl smiled ____ at the camera.",
+          "choices": [
+            "brightest",
+            "brightness",
+            "brighten",
+            "brightly"
+          ],
+          "answer": 3,
+          "use": "choose the word"
+        },
+        {
+          "id": "l12-15",
+          "q": "Everyone at the station waited ____ for the late train.",
+          "choices": [
+            "patients",
+            "patient",
+            "patiently",
+            "patience"
+          ],
+          "answer": 2,
+          "use": "choose the word"
+        },
+        {
+          "id": "l12-16",
+          "q": "Rosa is a good singer. She sings ____.",
+          "choices": [
+            "well",
+            "good",
+            "nice",
+            "goodly"
+          ],
+          "answer": 0,
+          "use": "special adverbs"
+        },
+        {
+          "id": "l12-17",
+          "q": "The horse is fast. It runs ____.",
+          "choices": [
+            "fast",
+            "quick",
+            "fastly",
+            "fastness"
+          ],
+          "answer": 0,
+          "use": "special adverbs"
+        },
+        {
+          "id": "l12-18",
+          "q": "The workers worked ____ all day, so they were tired at night.",
+          "choices": [
+            "hardly",
+            "hardness",
+            "hard",
+            "harden"
+          ],
+          "answer": 2,
+          "use": "special adverbs"
+        },
+        {
+          "id": "l12-19",
+          "q": "The bus came ____, so we missed the first part of the show.",
+          "choices": [
+            "latest",
+            "lately",
+            "lateness",
+            "late"
+          ],
+          "answer": 3,
+          "use": "special adverbs"
+        },
+        {
+          "id": "l12-20",
+          "q": "Put the words in order: English / speaks / clearly / he",
+          "choices": [
+            "He English speaks clearly.",
+            "He speaks English clearly.",
+            "He speaks clearly English.",
+            "He speaks English clear."
+          ],
+          "answer": 1,
+          "use": "word order"
+        },
+        {
+          "id": "l12-21",
+          "q": "Put the words in order: opened / the letter / she / slowly",
+          "choices": [
+            "She opened the letter slowly.",
+            "She opened the slowly letter.",
+            "She the letter opened slowly.",
+            "She opened slowly the letter."
+          ],
+          "answer": 0,
+          "use": "word order"
+        },
+        {
+          "id": "l12-22",
+          "q": "Find the mistake: \"The children sang beautiful at the concert last night.\"",
+          "choices": [
+            "sang → sing",
+            "last → next",
+            "children → childrens",
+            "beautiful → beautifully"
+          ],
+          "answer": 3,
+          "use": "find the mistake"
+        },
+        {
+          "id": "l12-23",
+          "q": "Find the mistake: \"My brother plays the piano very good.\"",
+          "choices": [
+            "plays → play",
+            "good → well",
+            "very → much",
+            "piano → pianos"
+          ],
+          "answer": 1,
+          "use": "find the mistake"
+        },
+        {
+          "id": "l12-24",
+          "q": "Which sentence is correct?",
+          "choices": [
+            "The heavily rain fell on the roof.",
+            "The rain heavy fell on the roof.",
+            "The rain fell heavily on the roof.",
+            "The rain fell heavy on the roof."
+          ],
+          "answer": 2,
+          "use": "find the mistake"
+        },
+        {
+          "id": "l12-25",
+          "q": "\"Ben is a careful driver.\" Which sentence means the same thing?",
+          "choices": [
+            "Ben is driving a car.",
+            "Ben drives careful.",
+            "Ben carefully a driver.",
+            "Ben drives carefully."
+          ],
+          "answer": 3,
+          "use": "rewrite"
+        },
+        {
+          "id": "l12-26",
+          "q": "\"They gave a brave answer.\" Which sentence means the same thing?",
+          "choices": [
+            "They bravely an answer.",
+            "They answered bravely.",
+            "They were answered bravely.",
+            "They answered brave."
+          ],
+          "answer": 1,
+          "use": "rewrite"
+        }
+      ]
+    },
+    {
+      "id": "adj-adv-mix",
+      "title": "Lessons 11-12 — Adjective or Adverb? (Challenge)",
+      "description": "Both in one sentence, tricky -ly words, -ed / -ing, and adjective order. Some items go a little beyond the lessons.",
+      "items": [
+        {
+          "id": "aa-01",
+          "q": "The ____ girl smiled ____ at her new classmates.",
+          "choices": [
+            "shy / shyly",
+            "shyly / shy",
+            "shy / shy",
+            "shyly / shyly"
+          ],
+          "answer": 0,
+          "use": "adjective or adverb?"
+        },
+        {
+          "id": "aa-02",
+          "q": "The room was ____, so we could hear the clock tick ____.",
+          "choices": [
+            "quiet / soft",
+            "quietly / softly",
+            "quiet / softly",
+            "quietly / soft"
+          ],
+          "answer": 2,
+          "use": "adjective or adverb?"
+        },
+        {
+          "id": "aa-03",
+          "q": "He is a ____ worker, and he finishes every job ____.",
+          "choices": [
+            "carefully / perfect",
+            "careful / perfectly",
+            "carefully / perfectly",
+            "careful / perfect"
+          ],
+          "answer": 1,
+          "use": "adjective or adverb?"
+        },
+        {
+          "id": "aa-04",
+          "q": "The cook tasted the soup ____. It tasted ____.",
+          "choices": [
+            "slowly / great",
+            "slow / greatly",
+            "slow / great",
+            "slowly / greatly"
+          ],
+          "answer": 0,
+          "use": "adjective or adverb?"
+        },
+        {
+          "id": "aa-05",
+          "q": "The teacher looked ____ at the noisy class. She looked ____.",
+          "choices": [
+            "angry / angry",
+            "angry / angrily",
+            "angrily / angrily",
+            "angrily / angry"
+          ],
+          "answer": 3,
+          "use": "adjective or adverb?"
+        },
+        {
+          "id": "aa-06",
+          "q": "The storm ended ____, and the sky looked ____ again.",
+          "choices": [
+            "sudden / clearly",
+            "suddenly / clearly",
+            "suddenly / clear",
+            "sudden / clear"
+          ],
+          "answer": 2,
+          "use": "adjective or adverb?"
+        },
+        {
+          "id": "aa-07",
+          "q": "That was an ____ question, and she answered it ____.",
+          "choices": [
+            "easily / easy",
+            "easily / easily",
+            "easy / easy",
+            "easy / easily"
+          ],
+          "answer": 3,
+          "use": "adjective or adverb?"
+        },
+        {
+          "id": "aa-08",
+          "q": "Grandpa told the story so ____ that everyone felt ____.",
+          "choices": [
+            "sad / unhappily",
+            "sadly / unhappy",
+            "sad / unhappy",
+            "sadly / unhappily"
+          ],
+          "answer": 1,
+          "use": "adjective or adverb?"
+        },
+        {
+          "id": "aa-09",
+          "q": "Which sentence means that Tom did almost no work?",
+          "choices": [
+            "Tom did hard work today.",
+            "Tom is a hard worker.",
+            "Tom hardly worked today.",
+            "Tom worked hard today."
+          ],
+          "answer": 2,
+          "use": "meaning"
+        },
+        {
+          "id": "aa-10",
+          "q": "Which sentence is about something that happened recently?",
+          "choices": [
+            "I have felt sleepy lately.",
+            "We ate a late lunch.",
+            "I arrived late to school.",
+            "The late bus was full."
+          ],
+          "answer": 0,
+          "use": "meaning"
+        },
+        {
+          "id": "aa-11",
+          "q": "Which word ends in <b>-ly</b> but is an adjective?",
+          "choices": [
+            "quickly",
+            "happily",
+            "friendly",
+            "softly"
+          ],
+          "answer": 2,
+          "use": "tricky -ly words"
+        },
+        {
+          "id": "aa-12",
+          "q": "Which word is an adjective? \"The lovely lady spoke politely and slowly.\"",
+          "choices": [
+            "lovely",
+            "spoke",
+            "slowly",
+            "politely"
+          ],
+          "answer": 0,
+          "use": "tricky -ly words"
+        },
+        {
+          "id": "aa-13",
+          "q": "The story about the lost wagon was ____, so nobody fell asleep.",
+          "choices": [
+            "excited",
+            "excitedly",
+            "excites",
+            "exciting"
+          ],
+          "answer": 3,
+          "use": "-ed or -ing"
+        },
+        {
+          "id": "aa-14",
+          "q": "The children were ____ when they saw the first train.",
+          "choices": [
+            "amaze",
+            "amazed",
+            "amazingly",
+            "amazing"
+          ],
+          "answer": 1,
+          "use": "-ed or -ing"
+        },
+        {
+          "id": "aa-15",
+          "q": "Choose the correct order.",
+          "choices": [
+            "an old wooden big house",
+            "a wooden big old house",
+            "a big old wooden house",
+            "a wooden old big house"
+          ],
+          "answer": 2,
+          "use": "adjective order"
+        },
+        {
+          "id": "aa-16",
+          "q": "Choose the correct order.",
+          "choices": [
+            "small two brown horses",
+            "two small brown horses",
+            "brown small two horses",
+            "two brown small horses"
+          ],
+          "answer": 1,
+          "use": "adjective order"
+        },
+        {
+          "id": "aa-17",
+          "q": "Find the mistake: \"The happy children played noisy in the snow.\"",
+          "choices": [
+            "happy → happily",
+            "played → play",
+            "snow → snowy",
+            "noisy → noisily"
+          ],
+          "answer": 3,
+          "use": "find the mistake"
+        },
+        {
+          "id": "aa-18",
+          "q": "Find the mistake: \"Each of the boys runs very fastly.\"",
+          "choices": [
+            "fastly → fast",
+            "very → much",
+            "runs → run",
+            "boys → boy"
+          ],
+          "answer": 0,
+          "use": "find the mistake"
+        },
+        {
+          "id": "aa-19",
+          "q": "Find the mistake: \"The flowers in the garden smell sweetly today.\"",
+          "choices": [
+            "garden → gardens",
+            "smell → smells",
+            "flowers → flower",
+            "sweetly → sweet"
+          ],
+          "answer": 3,
+          "use": "find the mistake"
+        },
+        {
+          "id": "aa-20",
+          "q": "Which sentence has <b>NO</b> mistake?",
+          "choices": [
+            "The old bridge looked dangerously.",
+            "The oldly bridge looked dangerous.",
+            "The old bridge looked dangerous.",
+            "The bridge old looked dangerous."
+          ],
+          "answer": 2,
+          "use": "find the mistake"
+        },
+        {
+          "id": "aa-21",
+          "q": "How many adjectives are in this sentence? \"The hungry young wolf howled loudly at the full moon.\"",
+          "choices": [
+            "one",
+            "three",
+            "four",
+            "two"
+          ],
+          "answer": 1,
+          "use": "count them"
+        },
+        {
+          "id": "aa-22",
+          "q": "How many adverbs are in this sentence? \"Lily quickly wrote a long letter and folded it neatly.\"",
+          "choices": [
+            "two",
+            "none",
+            "one",
+            "three"
+          ],
+          "answer": 0,
+          "use": "count them"
+        },
+        {
+          "id": "aa-23",
+          "q": "In \"The runners were <b>fast</b>, and they ran <b>fast</b>,\" what are the two bold words?",
+          "choices": [
+            "adverb, then adjective",
+            "adverb, then adverb",
+            "adjective, then adverb",
+            "adjective, then adjective"
+          ],
+          "answer": 2,
+          "use": "label"
+        },
+        {
+          "id": "aa-24",
+          "q": "Change the adjective to an adverb: \"Mia is a quiet speaker.\"",
+          "choices": [
+            "Mia quiet speaks.",
+            "Mia speaks quiet.",
+            "Mia is quietly.",
+            "Mia speaks quietly."
+          ],
+          "answer": 3,
+          "use": "rewrite"
+        }
+      ]
+    },
+    {
+      "id": "label-adj-adv-sheet",
+      "title": "Review Sheet 1 — Label the Adjective and the Adverb",
+      "description": "From the spring My Next Grammar review sheet on the same topic. Some sentences have no adverb.",
+      "items": [
+        {
+          "id": "label-01",
+          "q": "The happy children laughed happily during the party. Which label is correct?",
+          "choices": [
+            "adjective: happy / adverb: happily",
+            "adjective: children / adverb: party",
+            "adjective: happily / adverb: happy",
+            "adjective: laughed / adverb: during"
+          ],
+          "answer": 0,
+          "use": "label adjective / adverb"
+        },
+        {
+          "id": "label-02",
+          "q": "Kevin carefully carried the heavy box upstairs. Which label is correct?",
+          "choices": [
+            "adjective: carefully / adverb: heavy",
+            "adjective: heavy / adverb: carefully",
+            "adjective: Kevin / adverb: upstairs",
+            "adjective: carried / adverb: box"
+          ],
+          "answer": 1,
+          "use": "label adjective / adverb"
+        },
+        {
+          "id": "label-03",
+          "q": "The bright sun shined strongly in the sky. Which label is correct?",
+          "choices": [
+            "adjective: sun / adverb: sky",
+            "adjective: strongly / adverb: bright",
+            "adjective: bright / adverb: strongly",
+            "adjective: shined / adverb: bright"
+          ],
+          "answer": 2,
+          "use": "label adjective / adverb"
+        },
+        {
+          "id": "label-04",
+          "q": "Sarah quickly answered the difficult question. Which label is correct?",
+          "choices": [
+            "adjective: difficult / adverb: quickly",
+            "adjective: quickly / adverb: difficult",
+            "adjective: Sarah / adverb: question",
+            "adjective: answered / adverb: difficult"
+          ],
+          "answer": 0,
+          "use": "label adjective / adverb"
+        },
+        {
+          "id": "label-05",
+          "q": "The old man walked slowly down the street. Which label is correct?",
+          "choices": [
+            "adjective: slowly / adverb: old",
+            "adjective: street / adverb: down",
+            "adjective: old / adverb: slowly",
+            "adjective: walked / adverb: man"
+          ],
+          "answer": 2,
+          "use": "label adjective / adverb"
+        },
+        {
+          "id": "label-06",
+          "q": "Jenny wore a beautiful dress to the concert. Which label is correct?",
+          "choices": [
+            "adjective: beautiful / adverb: none",
+            "adjective: concert / adverb: beautiful",
+            "adjective: Jenny / adverb: wore",
+            "adjective: dress / adverb: to"
+          ],
+          "answer": 0,
+          "use": "label adjective / adverb"
+        },
+        {
+          "id": "label-07",
+          "q": "The baby slept peacefully in the quiet room. Which label is correct?",
+          "choices": [
+            "adjective: baby / adverb: room",
+            "adjective: quietly / adverb: peaceful",
+            "adjective: peaceful / adverb: quiet",
+            "adjective: quiet / adverb: peacefully"
+          ],
+          "answer": 3,
+          "use": "label adjective / adverb"
+        },
+        {
+          "id": "label-08",
+          "q": "My brother is a careful driver on busy roads. Which label is correct?",
+          "choices": [
+            "adjectives: careful, busy / adverb: none",
+            "adjective: carefully / adverb: busy",
+            "adjective: brother / adverb: roads",
+            "adjective: driver / adverb: careful"
+          ],
+          "answer": 0,
+          "use": "label adjective / adverb"
+        },
+        {
+          "id": "label-09",
+          "q": "The tall basketball player jumped high for the ball. Which label is correct?",
+          "choices": [
+            "adjective: high / adverb: tall",
+            "adjective: tall / adverb: high",
+            "adjective: player / adverb: ball",
+            "adjective: jumped / adverb: basketball"
+          ],
+          "answer": 1,
+          "use": "label adjective / adverb"
+        },
+        {
+          "id": "label-10",
+          "q": "Cindy quietly opened the wooden door. Which label is correct?",
+          "choices": [
+            "adjective: quietly / adverb: wooden",
+            "adjective: opened / adverb: door",
+            "adjective: wooden / adverb: quietly",
+            "adjective: Cindy / adverb: wooden"
+          ],
+          "answer": 2,
+          "use": "label adjective / adverb"
+        },
+        {
+          "id": "label-11",
+          "q": "The brave firefighter rescued the cat quickly. Which label is correct?",
+          "choices": [
+            "adjective: cat / adverb: brave",
+            "adjective: quickly / adverb: brave",
+            "adjective: rescued / adverb: firefighter",
+            "adjective: brave / adverb: quickly"
+          ],
+          "answer": 3,
+          "use": "label adjective / adverb"
+        },
+        {
+          "id": "label-12",
+          "q": "Dad cooked a delicious meal for our family. Which label is correct?",
+          "choices": [
+            "adjective: delicious / adverb: none",
+            "adjective: cooked / adverb: delicious",
+            "adjective: family / adverb: meal",
+            "adjective: Dad / adverb: our"
+          ],
+          "answer": 0,
+          "use": "label adjective / adverb"
+        },
+        {
+          "id": "label-13",
+          "q": "The angry teacher spoke loudly to the class. Which label is correct?",
+          "choices": [
+            "adjective: angry / adverb: loudly",
+            "adjective: loudly / adverb: angry",
+            "adjective: teacher / adverb: class",
+            "adjective: spoke / adverb: angry"
+          ],
+          "answer": 0,
+          "use": "label adjective / adverb"
+        },
+        {
+          "id": "label-14",
+          "q": "The turtle moved very slowly across the sand. Which label is correct?",
+          "choices": [
+            "adjective: turtle / adverb: sand",
+            "adjective: slow / adverb: very",
+            "adjective: none / adverb: slowly",
+            "adjective: moved / adverb: across"
+          ],
+          "answer": 2,
+          "use": "label adjective / adverb"
+        },
+        {
+          "id": "label-15",
+          "q": "Mike completed the hard test easily. Which label is correct?",
+          "choices": [
+            "adjective: hard / adverb: easily",
+            "adjective: easily / adverb: hard",
+            "adjective: completed / adverb: test",
+            "adjective: Mike / adverb: hard"
+          ],
+          "answer": 0,
+          "use": "label adjective / adverb"
+        },
+        {
+          "id": "label-16",
+          "q": "The colorful bird sang sweetly in the tree. Which label is correct?",
+          "choices": [
+            "adjective: bird / adverb: tree",
+            "adjective: colorful / adverb: sweetly",
+            "adjective: sweet / adverb: colorful",
+            "adjective: sang / adverb: bird"
+          ],
+          "answer": 1,
+          "use": "label adjective / adverb"
+        },
+        {
+          "id": "label-17",
+          "q": "The strong wind blew fiercely last night. Which label is correct?",
+          "choices": [
+            "adjective: fiercely / adverb: strong",
+            "adjective: night / adverb: last",
+            "adjective: blew / adverb: wind",
+            "adjective: strong / adverb: fiercely"
+          ],
+          "answer": 3,
+          "use": "label adjective / adverb"
+        },
+        {
+          "id": "label-18",
+          "q": "Amy happily shared her snacks with her friends. Which label is correct?",
+          "choices": [
+            "adjective: happy / adverb: none",
+            "adjective: none / adverb: happily",
+            "adjective: snacks / adverb: friends",
+            "adjective: shared / adverb: Amy"
+          ],
+          "answer": 1,
+          "use": "label adjective / adverb"
+        },
+        {
+          "id": "label-19",
+          "q": "The clever student solved the problem quickly. Which label is correct?",
+          "choices": [
+            "adjective: clever / adverb: quickly",
+            "adjective: quickly / adverb: clever",
+            "adjective: problem / adverb: student",
+            "adjective: solved / adverb: clever"
+          ],
+          "answer": 0,
+          "use": "label adjective / adverb"
+        },
+        {
+          "id": "label-20",
+          "q": "The noisy students talked excitedly after school. Which label is correct?",
+          "choices": [
+            "adjective: excited / adverb: noisy",
+            "adjective: students / adverb: school",
+            "adjective: noisy / adverb: excitedly",
+            "adjective: talked / adverb: after"
+          ],
+          "answer": 2,
+          "use": "label adjective / adverb"
+        },
+        {
+          "id": "label-21",
+          "q": "The friendly clerk smiled warmly at the customers. Which label is correct?",
+          "choices": [
+            "adjective: warmly / adverb: friendly",
+            "adjective: friendly / adverb: warmly",
+            "adjective: clerk / adverb: customers",
+            "adjective: smiled / adverb: friendly"
+          ],
+          "answer": 1,
+          "use": "label adjective / adverb"
+        },
+        {
+          "id": "label-22",
+          "q": "The shiny stars twinkled brightly above us. Which label is correct?",
+          "choices": [
+            "adjective: shiny / adverb: brightly",
+            "adjective: brightly / adverb: shiny",
+            "adjective: stars / adverb: above",
+            "adjective: twinkled / adverb: us"
+          ],
+          "answer": 0,
+          "use": "label adjective / adverb"
+        },
+        {
+          "id": "label-23",
+          "q": "The hungry lion roared loudly in the zoo. Which label is correct?",
+          "choices": [
+            "adjective: hungry / adverb: loudly",
+            "adjective: loudly / adverb: hungry",
+            "adjective: lion / adverb: zoo",
+            "adjective: roared / adverb: hungry"
+          ],
+          "answer": 0,
+          "use": "label adjective / adverb"
+        },
+        {
+          "id": "label-24",
+          "q": "Ben is a quiet student in class. Which label is correct?",
+          "choices": [
+            "adjective: quiet / adverb: none",
+            "adjective: quietly / adverb: quiet",
+            "adjective: Ben / adverb: class",
+            "adjective: student / adverb: quiet"
+          ],
+          "answer": 0,
+          "use": "label adjective / adverb"
+        }
+      ]
+    },
+    {
+      "id": "adj-adv-form-sheet",
+      "title": "Review Sheet 2 — Fill In the Correct Form",
+      "description": "From the spring My Next Grammar review sheet on the same topic. Change the word in parentheses.",
+      "items": [
+        {
+          "id": "form-01",
+          "q": "The baby is sleeping very ____ now. (quiet)",
+          "choices": [
+            "quiet",
+            "quietly",
+            "quieter",
+            "quietness"
+          ],
+          "answer": 1,
+          "use": "adjective or adverb?"
+        },
+        {
+          "id": "form-02",
+          "q": "Tina answered the question ____. (quick)",
+          "choices": [
+            "quick",
+            "quickly",
+            "quicker",
+            "quickness"
+          ],
+          "answer": 1,
+          "use": "adjective or adverb?"
+        },
+        {
+          "id": "form-03",
+          "q": "The movie was really ____. (excite)",
+          "choices": [
+            "excite",
+            "excitedly",
+            "exciting",
+            "excitement"
+          ],
+          "answer": 2,
+          "use": "adjective or adverb?"
+        },
+        {
+          "id": "form-04",
+          "q": "The cat moved ____ across the floor. (slow)",
+          "choices": [
+            "slow",
+            "slowly",
+            "slower",
+            "slowness"
+          ],
+          "answer": 1,
+          "use": "adjective or adverb?"
+        },
+        {
+          "id": "form-05",
+          "q": "This puzzle is too ____ for young children. (difficult)",
+          "choices": [
+            "difficult",
+            "difficultly",
+            "difficulty",
+            "difficultness"
+          ],
+          "answer": 0,
+          "use": "adjective or adverb?"
+        },
+        {
+          "id": "form-06",
+          "q": "Ryan cleaned his room ____. (careful)",
+          "choices": [
+            "careful",
+            "carefully",
+            "careless",
+            "care"
+          ],
+          "answer": 1,
+          "use": "adjective or adverb?"
+        },
+        {
+          "id": "form-07",
+          "q": "The soup smells ____. (wonderful)",
+          "choices": [
+            "wonderful",
+            "wonderfully",
+            "wonder",
+            "wondering"
+          ],
+          "answer": 0,
+          "use": "adjective or adverb?"
+        },
+        {
+          "id": "form-08",
+          "q": "The students listened ____ to the teacher. (attentive)",
+          "choices": [
+            "attentive",
+            "attentively",
+            "attention",
+            "attending"
+          ],
+          "answer": 1,
+          "use": "adjective or adverb?"
+        },
+        {
+          "id": "form-09",
+          "q": "The little boy shouted ____ for help. (angry)",
+          "choices": [
+            "angry",
+            "angrily",
+            "anger",
+            "angrier"
+          ],
+          "answer": 1,
+          "use": "adjective or adverb?"
+        },
+        {
+          "id": "form-10",
+          "q": "My backpack is very ____ to carry. (heavy)",
+          "choices": [
+            "heavy",
+            "heavily",
+            "heavier",
+            "heaviness"
+          ],
+          "answer": 0,
+          "use": "adjective or adverb?"
+        },
+        {
+          "id": "form-11",
+          "q": "The birds sang ____ in the morning. (beautiful)",
+          "choices": [
+            "beautiful",
+            "beautifully",
+            "beauty",
+            "beautify"
+          ],
+          "answer": 1,
+          "use": "adjective or adverb?"
+        },
+        {
+          "id": "form-12",
+          "q": "The old bridge looks ____. (dangerous)",
+          "choices": [
+            "dangerous",
+            "dangerously",
+            "danger",
+            "endanger"
+          ],
+          "answer": 0,
+          "use": "adjective or adverb?"
+        },
+        {
+          "id": "form-13",
+          "q": "Olivia danced ____ on the stage. (graceful)",
+          "choices": [
+            "graceful",
+            "gracefully",
+            "grace",
+            "gracious"
+          ],
+          "answer": 1,
+          "use": "adjective or adverb?"
+        },
+        {
+          "id": "form-14",
+          "q": "The test was surprisingly ____. (easy)",
+          "choices": [
+            "easy",
+            "easily",
+            "easier",
+            "ease"
+          ],
+          "answer": 0,
+          "use": "adjective or adverb?"
+        },
+        {
+          "id": "form-15",
+          "q": "Ethan waited ____ outside the office. (patient)",
+          "choices": [
+            "patient",
+            "patiently",
+            "patience",
+            "patients"
+          ],
+          "answer": 1,
+          "use": "adjective or adverb?"
+        },
+        {
+          "id": "form-16",
+          "q": "The fresh bread smells ____. (delicious)",
+          "choices": [
+            "delicious",
+            "deliciously",
+            "delight",
+            "deliciousness"
+          ],
+          "answer": 0,
+          "use": "adjective or adverb?"
+        },
+        {
+          "id": "form-17",
+          "q": "The soccer players practiced ____ after school. (serious)",
+          "choices": [
+            "serious",
+            "seriously",
+            "series",
+            "seriousness"
+          ],
+          "answer": 1,
+          "use": "adjective or adverb?"
+        },
+        {
+          "id": "form-18",
+          "q": "The classroom became very ____ after lunch. (messy)",
+          "choices": [
+            "messy",
+            "messily",
+            "mess",
+            "messes"
+          ],
+          "answer": 0,
+          "use": "adjective or adverb?"
+        },
+        {
+          "id": "form-19",
+          "q": "The teacher explained the lesson ____. (clear)",
+          "choices": [
+            "clear",
+            "clearly",
+            "clearer",
+            "clearness"
+          ],
+          "answer": 1,
+          "use": "adjective or adverb?"
+        },
+        {
+          "id": "form-20",
+          "q": "The excited fans cheered ____ at the concert. (wild)",
+          "choices": [
+            "wild",
+            "wildly",
+            "wilder",
+            "wildness"
+          ],
+          "answer": 1,
+          "use": "adjective or adverb?"
+        }
+      ]
+    },
+    {
+      "id": "q2-grammar-refresh",
+      "title": "Extra — Quiz 2 Grammar Refresh (Lessons 7-10)",
+      "description": "Past tense, future, and modal verbs. These are not listed on the final notice, so do Lessons 11-12 first.",
+      "items": [
+        {
+          "id": "x-01",
+          "q": "Yesterday the wind ____ so hard that a tree fell.",
+          "choices": [
+            "blew",
+            "blows",
+            "is blowing",
+            "will blow"
+          ],
+          "answer": 0,
+          "use": "time clue"
+        },
+        {
+          "id": "x-02",
+          "q": "Right now the rescue workers ____ people out of the flooded houses.",
+          "choices": [
+            "help",
+            "will helped",
+            "helped",
+            "are helping"
+          ],
+          "answer": 3,
+          "use": "time clue"
+        },
+        {
+          "id": "x-03",
+          "q": "Next week our class ____ a fire drill.",
+          "choices": [
+            "has had",
+            "is going to have",
+            "had",
+            "having"
+          ],
+          "answer": 1,
+          "use": "time clue"
+        },
+        {
+          "id": "x-05",
+          "q": "Two days ago the volcano ____ ash into the sky.",
+          "choices": [
+            "sends",
+            "sent",
+            "is sending",
+            "will send"
+          ],
+          "answer": 1,
+          "use": "time clue"
+        },
+        {
+          "id": "x-07",
+          "q": "Last night we ____ use the lights because the power was out.",
+          "choices": [
+            "can't",
+            "won't",
+            "couldn't",
+            "don't have to"
+          ],
+          "answer": 2,
+          "use": "time clue + modal"
+        },
+        {
+          "id": "x-09",
+          "q": "Look! The firefighters ____ water on the burning house.",
+          "choices": [
+            "are spraying",
+            "sprayed",
+            "spray",
+            "will spray"
+          ],
+          "answer": 0,
+          "use": "time clue"
+        },
+        {
+          "id": "x-10",
+          "q": "Did you ____ the earthquake last night?",
+          "choices": [
+            "feel",
+            "feels",
+            "felt",
+            "feeling"
+          ],
+          "answer": 0,
+          "use": "time clue"
+        },
+        {
+          "id": "x-11",
+          "q": "We ____ go to school yesterday because of the typhoon.",
+          "choices": [
+            "don't have to",
+            "doesn't have to",
+            "won't have to",
+            "didn't have to"
+          ],
+          "answer": 3,
+          "use": "time clue + modal"
+        },
+        {
+          "id": "x-13",
+          "q": "Which sentence is correct?",
+          "choices": [
+            "She didn't went to the beach.",
+            "She not went to the beach.",
+            "She didn't go to the beach.",
+            "She doesn't went to the beach."
+          ],
+          "answer": 2,
+          "use": "find the mistake"
+        },
+        {
+          "id": "x-14",
+          "q": "Make it a question: \"The hurricane destroyed many houses.\"",
+          "choices": [
+            "Did the hurricane destroyed many houses?",
+            "Does the hurricane destroyed many houses?",
+            "Did the hurricane destroy many houses?",
+            "Was the hurricane destroy many houses?"
+          ],
+          "answer": 2,
+          "use": "rewrite"
+        },
+        {
+          "id": "x-15",
+          "q": "Make it negative: \"Tom is going to build a sandcastle.\"",
+          "choices": [
+            "Tom isn't going to built a sandcastle.",
+            "Tom not is going to build a sandcastle.",
+            "Tom doesn't going to build a sandcastle.",
+            "Tom isn't going to build a sandcastle."
+          ],
+          "answer": 3,
+          "use": "rewrite"
+        },
+        {
+          "id": "x-16",
+          "q": "Make it negative: \"The people had to leave their homes.\"",
+          "choices": [
+            "The people didn't have to leave their homes.",
+            "The people didn't had to leave their homes.",
+            "The people don't have to leave their homes.",
+            "The people hadn't to leave their homes."
+          ],
+          "answer": 0,
+          "use": "rewrite"
+        },
+        {
+          "id": "x-18",
+          "q": "Last year Leo ____ swim, but now he ____ swim across the pool.",
+          "choices": [
+            "couldn't / can",
+            "can't / could",
+            "can / can't",
+            "couldn't / could"
+          ],
+          "answer": 0,
+          "use": "two time clues"
+        },
+        {
+          "id": "x-22",
+          "q": "Find the mistake: \"The scientists will studied the volcano next month.\"",
+          "choices": [
+            "the volcano → a volcano",
+            "next → this",
+            "scientists → scientist",
+            "will studied → will study"
+          ],
+          "answer": 3,
+          "use": "find the mistake"
+        },
+        {
+          "id": "ch2-01",
+          "q": "Find the mistake: \"One of the volcanoes are going to erupt soon.\"",
+          "choices": [
+            "soon → yesterday",
+            "are → is",
+            "volcanoes → volcano",
+            "erupt → erupts"
+          ],
+          "answer": 1,
+          "use": "find the mistake"
+        },
+        {
+          "id": "ch2-04",
+          "q": "Find the mistake: \"Did the storm knocked down the old tree last night?\"",
+          "choices": [
+            "down → over",
+            "last night → next night",
+            "knocked → knock",
+            "Did → Does"
+          ],
+          "answer": 2,
+          "use": "find the mistake"
+        },
+        {
+          "id": "ch2-09",
+          "q": "Find the mistake: \"You don't have to touch the power lines after the storm. They are very dangerous.\"",
+          "choices": [
+            "after → before",
+            "touch → touching",
+            "don't have to → mustn't",
+            "are → is"
+          ],
+          "answer": 2,
+          "use": "meaning"
+        },
+        {
+          "id": "ch2-14",
+          "q": "Change to the past: \"I can't find my flashlight.\"",
+          "choices": [
+            "I didn't can find my flashlight.",
+            "I can't found my flashlight.",
+            "I couldn't found my flashlight.",
+            "I couldn't find my flashlight."
+          ],
+          "answer": 3,
+          "use": "rewrite"
+        },
+        {
+          "id": "ch2-20",
+          "q": "Which sentence means the same as \"It isn't necessary to bring an umbrella\"?",
+          "choices": [
+            "You mustn't bring an umbrella.",
+            "You can't bring an umbrella.",
+            "You don't have to bring an umbrella.",
+            "You shouldn't bring an umbrella."
+          ],
+          "answer": 2,
+          "use": "meaning"
+        },
+        {
+          "id": "ch2-21",
+          "q": "Which sentence means the same as \"It is against the rules to swim here\"?",
+          "choices": [
+            "You mustn't swim here.",
+            "You don't need to swim here.",
+            "You can swim here.",
+            "You don't have to swim here."
+          ],
+          "answer": 0,
+          "use": "meaning"
+        }
+      ]
+    }
+  ]
+}

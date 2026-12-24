@@ -1,0 +1,189 @@
+{
+  "_comment": "Missions and badges for the Fall Final only. Rules are evaluated by evaluateBadgeRule() in app.js. Badge art is reused from the midterm and Quiz 2.",
+  "missionHelp": "Four missions a day for the final. Spelling, phonics, grammar, and listening are tested first (12/29), then the oral test (12/31), writing (1/5), and vocabulary and reading (1/6). Missions reset every day; badges stay.",
+  "missions": [
+    {
+      "id": "spell",
+      "topic": "spell",
+      "text": "Type a dictation list or finish a phonics game",
+      "match": [
+        "spell:"
+      ]
+    },
+    {
+      "id": "grammar",
+      "topic": "grammar",
+      "text": "Score 70% or more on an adjective or adverb set",
+      "match": [
+        "grammar:l11-adjectives",
+        "grammar:l12-adverbs",
+        "grammar:adj-adv-mix",
+        "grammar:label-adj-adv-sheet",
+        "grammar:adj-adv-form-sheet"
+      ],
+      "minPct": 70
+    },
+    {
+      "id": "read",
+      "topic": "reading",
+      "text": "Finish one passage, the oral practice, or the essay practice",
+      "match": [
+        "reading:"
+      ]
+    },
+    {
+      "id": "bonus",
+      "rotate": [
+        {
+          "id": "bonus-vocab",
+          "topic": "vocab",
+          "text": "Bonus: finish one vocabulary round",
+          "match": [
+            "vocab:"
+          ]
+        },
+        {
+          "id": "bonus-listen",
+          "topic": "listen",
+          "text": "Bonus: finish one listening dialogue",
+          "match": [
+            "listen:"
+          ]
+        }
+      ]
+    }
+  ],
+  "badgeIntro": "Ten badges for the last stretch of the semester. Ride west with your cat and fox companions!",
+  "badges": [
+    {
+      "id": "final_launch",
+      "name": "Final Launch",
+      "desc": "Complete your first practice round.",
+      "image": "assets/badges/2026-11-midterm/sky_launch.webp",
+      "rule": {
+        "type": "rounds",
+        "count": 1
+      }
+    },
+    {
+      "id": "camp_ready",
+      "name": "Camp Ready",
+      "desc": "Finish all of today's missions.",
+      "image": "assets/badges/2026-12-quiz2/safe_shelter.webp",
+      "rule": {
+        "type": "todayMissions"
+      }
+    },
+    {
+      "id": "strong_foundation",
+      "name": "Strong Foundation",
+      "desc": "Finish all of the daily missions on 3 different days.",
+      "image": "assets/badges/2026-12-quiz2/steady_foundation.webp",
+      "rule": {
+        "type": "missionDays",
+        "count": 3
+      }
+    },
+    {
+      "id": "word_collector",
+      "name": "Word Collector",
+      "desc": "Score 90% or more in 3 different vocabulary activities.",
+      "image": "assets/badges/2026-11-midterm/word_collector.webp",
+      "rule": {
+        "type": "scores",
+        "keys": [
+          "vocab:"
+        ],
+        "min": 90,
+        "count": 3
+      }
+    },
+    {
+      "id": "syllable_splitter",
+      "name": "Syllable Splitter",
+      "desc": "Get 100% on a VCV, VCCV, or VCCCV sort or quiz.",
+      "image": "assets/badges/2026-11-midterm/sound_sorter.webp",
+      "rule": {
+        "type": "scores",
+        "min": 100,
+        "count": 1,
+        "keys": [
+          "spell:m4_w1_vcv_sort",
+          "spell:m4_vcv_syllables",
+          "spell:m4_w2_vcccv_sort",
+          "spell:m4_vcccv_syllables",
+          "spell:final_syllable_patterns",
+          "spell:m3_w3_vccv_sort",
+          "spell:m3_vccv_syllables"
+        ]
+      }
+    },
+    {
+      "id": "dictation_ace",
+      "name": "Dictation Ace",
+      "desc": "Type every word right on a whole dictation list (100%).",
+      "image": "assets/badges/2026-12-quiz2/dictation_ace.webp",
+      "rule": {
+        "type": "scores",
+        "min": 100,
+        "count": 1,
+        "keys": [
+          "spell:m4_w1_vcv:type",
+          "spell:m4_w2_vcccv:type",
+          "spell:m3_w1_ur_ir:type",
+          "spell:m3_w2_compound:type",
+          "spell:m3_w3_vccv:type"
+        ]
+      }
+    },
+    {
+      "id": "grammar_pair",
+      "name": "Perfect Pair",
+      "desc": "Score 90% or more on the Lesson 11 (adjectives) set and the Lesson 12 (adverbs) set.",
+      "image": "assets/badges/2026-11-midterm/time_traveler.webp",
+      "rule": {
+        "type": "groups",
+        "min": 90,
+        "groups": [
+          [
+            "grammar:l11-adjectives"
+          ],
+          [
+            "grammar:l12-adverbs"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "trail_reader",
+      "name": "Trail Reader",
+      "desc": "Complete 8 reading activities.",
+      "image": "assets/badges/2026-11-midterm/story_navigator.webp",
+      "rule": {
+        "type": "activities",
+        "category": "reading",
+        "count": 8
+      }
+    },
+    {
+      "id": "sharp_listener",
+      "name": "Sharp Listener",
+      "desc": "Complete every listening dialogue.",
+      "image": "assets/badges/2026-12-quiz2/alert_listener.webp",
+      "rule": {
+        "type": "activities",
+        "category": "listen",
+        "count": "all"
+      }
+    },
+    {
+      "id": "final_boss",
+      "name": "Storm Tamer",
+      "desc": "Clear Boss Review: answer every saved missed question correctly.",
+      "image": "assets/badges/2026-12-quiz2/storm_tamer_q2.webp",
+      "rule": {
+        "type": "bossClear"
+      }
+    }
+  ]
+}

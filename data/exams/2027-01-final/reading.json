@@ -1,0 +1,1911 @@
+{
+  "skills": {
+    "text_structure": "Text Structure",
+    "figurative_language": "Figurative Language",
+    "literary_elements": "Literary Elements",
+    "main_idea": "Central Idea",
+    "evidence": "Text Evidence",
+    "vocab_context": "Vocabulary in Context",
+    "content_area_words": "Content-Area Words",
+    "opinion_writing": "Opinion Writing",
+    "oral": "Oral Practice"
+  },
+  "anchorChartsIntro": "Start with the four skills on the final notice: Text Structure, Figurative Language, Literary Elements, and Central Idea. Then use the Opinion Essay chart for the writing test. Text Evidence and Vocabulary in Context are supporting skills. These are original study guides that supplement your classroom charts.",
+  "anchorCharts": [
+    {
+      "skill": "text_structure",
+      "name": "Text Structure",
+      "group": "Final focus",
+      "body": "<b>Text structure</b> is the way an author organizes information. Nonfiction often uses one of five structures. Signal words are clues, but the real test is <i>how the ideas connect</i>. Stories, plays, and poems have structures too: <b>chapters</b>, <b>scenes</b>, and <b>stanzas</b> fit together to build the whole work (RL.5.5).",
+      "guide": [
+        {
+          "label": "Description",
+          "text": "A topic and its details or features. Signal words: for example, such as, including, also, in addition."
+        },
+        {
+          "label": "Sequence / Chronological",
+          "text": "Events or steps in time order. Signal words: first, next, then, after, finally, dates and times."
+        },
+        {
+          "label": "Compare & Contrast",
+          "text": "How two things are alike and different. Signal words: both, similarly, like, however, but, unlike, on the other hand."
+        },
+        {
+          "label": "Cause & Effect",
+          "text": "Why something happens (cause) and what happens as a result (effect). Signal words: because, so, as a result, therefore, since."
+        },
+        {
+          "label": "Problem & Solution",
+          "text": "A problem is described, then one or more ways to solve it. Signal words: problem, challenge, solve, solution, one answer is."
+        },
+        {
+          "label": "Chapters · Scenes · Stanzas",
+          "text": "Literary structure: chapters build a novel, scenes build a play, stanzas build a poem. Each part adds something: a new event, a change in setting, or a new idea."
+        }
+      ],
+      "steps": [
+        "Find the topic. Then ask: what is the author mostly doing with it?",
+        "Circle signal words, but check that they match the whole passage, not just one sentence.",
+        "Sketch a quick organizer: a web, a timeline, a Venn diagram, cause → effect arrows, or problem → solution boxes.",
+        "Explain WHY the author chose that structure: it helps the reader follow steps, compare, or understand a result."
+      ],
+      "tip": "One “because” does not make a whole passage cause and effect. Choose the structure that organizes MOST of the text.",
+      "ex": [
+        "<i>“First, soak the bean seeds overnight. Next, plant them two centimeters deep. After about a week, a curled shoot pushes up through the soil.”</i><br><b>Sequence.</b> Steps in time order: first, next, after about a week.",
+        "<i>“Both airships and airplanes carry passengers. However, an airship floats because it is filled with a light gas, while an airplane needs wings and speed to stay up.”</i><br><b>Compare & contrast.</b> “Both” shows a likeness; “however” and “while” show differences.",
+        "<i>“Because the spring rains came late, the soil stayed dry. As a result, many seeds did not sprout until May.”</i><br><b>Cause & effect.</b> Late rain (cause) → dry soil → late sprouting (effects).",
+        "<i>“Rabbits kept eating the school’s lettuce. The students solved the problem by building a fence of chicken wire around the beds.”</i><br><b>Problem & solution.</b> A problem (rabbits) is followed by how it was fixed (a fence).",
+        "<i>A play has three scenes: Scene 1, Mary finds a locked garden; Scene 2, she discovers the key; Scene 3, the garden blooms.</i><br><b>Scenes as structure.</b> Each scene moves the plot forward: problem → discovery → resolution (RL.5.5)."
+      ],
+      "check": {
+        "question": "“Hot-air balloons and airships both float because they are lighter than the air around them. Unlike a balloon, however, an airship has engines and can be steered.” Which structure is this?",
+        "answer": "Compare and contrast: “both” shows how they are alike, and “unlike” and “however” show how they are different."
+      },
+      "image": "assets/2026-11-midterm/anchor-charts/text_structure-illustrated.webp",
+      "imageAlt": "Illustrated Text Structure study poster with visual examples and key reading strategies. The complete explanation and practice follow below.",
+      "imageLayout": "poster"
+    },
+    {
+      "skill": "figurative_language",
+      "name": "Figurative Language",
+      "group": "Final focus",
+      "body": "<b>Figurative language</b> uses words in an unusual way to create a picture or feeling. The words do NOT mean exactly what they say (that would be <i>literal</i>). For each example: <b>name it → explain what it really means → tell why the author used it</b> (RL.5.4, L.5.5).",
+      "guide": [
+        {
+          "label": "Simile",
+          "text": "Compares two unlike things using like or as. “The airship floated like a silver whale.”"
+        },
+        {
+          "label": "Metaphor",
+          "text": "Compares by saying one thing IS another, without like or as. “The garden was a sleeping giant.”"
+        },
+        {
+          "label": "Personification",
+          "text": "Gives human actions or feelings to an animal, object, or idea. “The wind tugged at my sleeve.”"
+        },
+        {
+          "label": "Hyperbole",
+          "text": "A huge exaggeration for effect, not meant to be believed. “I’ve told you a million times!”"
+        },
+        {
+          "label": "Idiom",
+          "text": "A saying whose meaning can’t be figured out from the words. “Break a leg!” means “Good luck!”"
+        },
+        {
+          "label": "Sound devices",
+          "text": "Alliteration repeats beginning sounds (“silent, silver sky”). Onomatopoeia names a sound (buzz, creak, whoosh)."
+        }
+      ],
+      "steps": [
+        "Notice a phrase that can’t be literally true.",
+        "Name the type: look for like/as (simile), is/was (metaphor), human actions (personification), exaggeration (hyperbole), or a saying (idiom).",
+        "Explain the real meaning in plain words.",
+        "Explain the effect: what does it make you picture or feel?"
+      ],
+      "tip": "Not every “like” is a simile: “I like apples” compares nothing. A simile compares two DIFFERENT kinds of things: “Her voice was like a bell.”",
+      "ex": [
+        "<i>“The clouds swallowed the airship whole.”</i><br><b>Personification / metaphor.</b> Clouds can’t swallow; it means the ship disappeared completely into thick clouds. It makes the clouds seem huge and dangerous.",
+        "<i>“The tendrils clung to the wall like tiny green hands.”</i><br><b>Simile</b> (uses like). The curly stems hold on tightly, the way small hands would grip.",
+        "<i>“Colin’s room was a prison.”</i><br><b>Metaphor.</b> The room is not a real prison; it shows that Colin feels trapped and lonely there.",
+        "<i>“This suitcase weighs a ton!”</i><br><b>Hyperbole.</b> It doesn’t really weigh 1,000 kg; the speaker means it is very heavy and shows how tired he is.",
+        "<i>“Mom said I was skating on thin ice when I came home late.”</i><br><b>Idiom.</b> “Skating on thin ice” means being close to getting in trouble; it has nothing to do with real ice."
+      ],
+      "check": {
+        "question": "“The old floorboards groaned as we tiptoed through the silent house.” Name the figurative language and explain its effect.",
+        "answer": "Personification: floorboards can’t groan like a person, so the creaking sounds tired and spooky. It builds a nervous, mysterious mood."
+      },
+      "image": "assets/2026-11-midterm/anchor-charts/figurative_language-illustrated.webp",
+      "imageAlt": "Illustrated Figurative Language study poster with visual examples and key reading strategies. The complete explanation and practice follow below.",
+      "imageLayout": "poster"
+    },
+    {
+      "skill": "literary_elements",
+      "name": "Literary Elements",
+      "group": "Final focus",
+      "body": "<b>Literary elements</b> are the parts every story or play is built from: <b>characters</b>, <b>setting</b>, <b>conflict</b>, <b>plot</b>, and the <b>narrator’s point of view</b>. The genre changes how these elements are used.",
+      "guide": [
+        {
+          "label": "Characters",
+          "text": "The people or animals in the story. The main character (protagonist) faces the problem; an antagonist works against him or her."
+        },
+        {
+          "label": "Setting",
+          "text": "Where and when the story happens. A setting can cause the problem (a storm) or create a mood (a dark, quiet house)."
+        },
+        {
+          "label": "Conflict",
+          "text": "The main problem. Character vs. character, vs. nature, vs. society, or vs. self (an inner struggle)."
+        },
+        {
+          "label": "Plot",
+          "text": "Exposition (introduce characters and setting) → rising action → climax (turning point) → falling action → resolution."
+        },
+        {
+          "label": "Point of View",
+          "text": "Who tells the story. First person (I, we: a character tells it) or third person (he, she, they: an outside narrator)."
+        },
+        {
+          "label": "Genre",
+          "text": "Fantasy/adventure (exciting action, unusual worlds), realistic fiction, myth, drama (dialogue and stage directions), poetry. Each genre tells a story in a different way."
+        }
+      ],
+      "steps": [
+        "Name the main character and the setting (time and place).",
+        "Identify the conflict and its type.",
+        "Put the key events on a plot mountain and mark the climax.",
+        "Explain how the resolution settles the conflict and how the genre shaped the telling."
+      ],
+      "tip": "The climax is the TURNING POINT where the conflict is decided, not just the loudest moment. Everything after it is falling action and resolution.",
+      "ex": [
+        "<i>“High above the clouds in 1910, the airship Aurora hummed through the night.”</i><br><b>Setting:</b> in the sky, at night, in 1910. It suggests an adventure far from help.",
+        "<i>“Nell had to choose: tell the captain she broke the compass, or let the cook take the blame.”</i><br><b>Conflict: character vs. self.</b> Nell struggles with an inner choice about honesty.",
+        "<i>“The storm tore the sail loose, and the ship began to spin toward the sea.”</i><br><b>Conflict: character vs. nature.</b> The storm is the force the characters must fight.",
+        "<i>Mary finds a key (rising action), opens the hidden door (climax: the turning point), and plants seeds with Dickon (falling action); by summer the garden is alive (resolution).</i><br><b>Plot</b> mapped onto the plot mountain.",
+        "<i>“I gripped the rail and stared down at the waves.”</i> vs. <i>“Matt gripped the rail and stared down at the waves.”</i><br><b>Point of view:</b> the first uses <i>I</i> (first person); the second uses <i>Matt</i> (third person)."
+      ],
+      "check": {
+        "question": "Sam is too shy to sing in the school show. He practices in front of his dog every night. On show night his hands shake, but he steps onto the stage and sings his solo. Afterward, he signs up for choir. Which event is the climax, and what type of conflict is it?",
+        "answer": "Climax: Sam steps onto the stage and sings. That is the turning point where his problem is decided. Conflict: character vs. self, because his struggle is with his own shyness. Signing up for choir is the resolution."
+      },
+      "image": "assets/2026-11-midterm/anchor-charts/literary_elements-illustrated.webp",
+      "imageAlt": "Illustrated Literary Elements study poster with visual examples and key reading strategies. The complete explanation and practice follow below.",
+      "imageLayout": "poster"
+    },
+    {
+      "skill": "main_idea",
+      "name": "Central Idea",
+      "group": "Final focus",
+      "body": "The <b>central idea</b> (also called the <b>main idea</b>) is the most important point the author wants you to understand about the topic. The <b>topic</b> is a word or two (<i>owls</i>). The main idea is a <b>full sentence</b> about the topic (<i>Owls have special features that help them hunt at night.</i>). <b>Key details</b> are the facts and examples that hold it up, like legs under a tabletop. A longer text can have two or more main ideas, and a good summary tells the main ideas with the key details, not every fact (RI.5.2).",
+      "guide": [
+        {
+          "label": "Topic",
+          "text": "Who or what the text is about, in a word or two: owls, honeybees, Bessie Coleman."
+        },
+        {
+          "label": "Main idea",
+          "text": "A complete sentence that tells the most important point about the topic. It covers MOST of the text, not one part."
+        },
+        {
+          "label": "Key details",
+          "text": "Facts, examples, numbers, and quotes that support the main idea. Each one is true, but each one is only a piece."
+        },
+        {
+          "label": "Stated or implied",
+          "text": "Stated: one sentence says it (often a topic sentence or the thesis). Implied: no sentence says it, so you put the details together and write it yourself."
+        },
+        {
+          "label": "Summary",
+          "text": "A short retelling in your own words: the main idea plus the most important details, in order, with no opinions."
+        }
+      ],
+      "steps": [
+        "Read the introduction. Look for the thesis statement: the sentence that tells what the whole text will prove or explain.",
+        "Read the topic sentence of each paragraph. It is often the first sentence and tells that paragraph's main idea.",
+        "Look for key words or phrases that repeat or are emphasized throughout the text.",
+        "Read the conclusion. The central idea is often summed up or restated at the end.",
+        "Test your sentence: does every important detail support it? If a detail does not fit, your idea is too small. If it could describe almost any text, it is too big."
+      ],
+      "tip": "A choice can be TRUE and appear in the text and still be wrong. A single fact is a detail. The main idea is the one choice that covers MOST of the text.",
+      "ex": [
+        "<i>Topic:</i> owls. <i>Main idea:</i> “Owls have special features that help them hunt at night.” <i>Key details:</i> big eyes see in the dark; soft feathers fly silently; sharp ears hear tiny sounds.<br><b>Topic vs. main idea.</b> “Owls” is only the topic. The main idea is a full sentence, and all three details support it.",
+        "<i>“Sea otters use tools. They float on their backs and crack shells with rocks. Some otters even keep a favorite rock in a pocket of loose skin under their arm.”</i><br><b>Stated at the start.</b> The first sentence is the topic sentence. The other two sentences are details that prove it.",
+        "<i>“Weeds covered the paths. The gate hung from one hinge. Nobody had watered the roses in weeks. The old garden badly needed someone to care for it.”</i><br><b>Stated at the end.</b> The last sentence sums up the details, like a conclusion does.",
+        "<i>“Kites rose over the field. Families spread blankets on the grass. A band played near the lake while children lined up for ice cream.”</i><br><b>Implied.</b> No sentence says it, so put the details together: <i>The park was full of people enjoying a festival.</i>",
+        "<i>An article explains that city trees give shade, clean the air, and soften traffic noise.</i><br><b>Too small:</b> “Trees give shade.” (one detail) · <b>Too big:</b> “Plants are important.” (could be any text) · <b>Just right:</b> “Planting trees makes city streets cooler, cleaner, and quieter.”"
+      ],
+      "check": {
+        "question": "“Camels are built for life in the desert. Their wide feet keep them from sinking into sand. Long, thick eyelashes block blowing dust. A camel can also go many days without drinking.” What is the main idea, and which strategy finds it fastest?",
+        "answer": "Camels have body features that help them live in the desert. The first sentence is the topic sentence (strategy 2), and every other sentence is a key detail that supports it."
+      },
+      "image": "assets/2026-11-midterm/anchor-charts/main_idea-illustrated.webp",
+      "imageAlt": "Illustrated Central (Main) Idea poster: an owl sits on a table whose top holds the main idea and whose three legs hold the key details, with four ways to find the main idea below. The complete explanation and practice follow below.",
+      "imageLayout": "poster"
+    },
+    {
+      "skill": "opinion_writing",
+      "name": "Opinion Essay",
+      "group": "Writing test",
+      "body": "An <b>opinion essay</b> tells what you think about a question and gives <b>reasons</b> and <b>examples</b> to support it. Plan for five minutes before you write.",
+      "guide": [
+        {
+          "label": "Introduction · 開頭",
+          "text": "Hook the reader, then state your opinion clearly: I believe that..."
+        },
+        {
+          "label": "Body paragraphs · 主體段落",
+          "text": "One reason in each paragraph. Explain it, and give an example or a fact."
+        },
+        {
+          "label": "Other side · 反方意見",
+          "text": "Some people say... However, ... This is optional, but it makes your essay stronger."
+        },
+        {
+          "label": "Conclusion · 結論",
+          "text": "Say your opinion again in new words, and end with a strong sentence."
+        }
+      ],
+      "steps": [
+        "Read the prompt twice and underline what it asks.",
+        "Choose the side that you have more reasons for.",
+        "Write three reasons and one example for each.",
+        "Write the essay in order: introduction, reasons, conclusion.",
+        "Save five minutes to check spelling, punctuation, and verb tenses."
+      ],
+      "tip": "\"I like it\" is not a strong reason. Ask yourself \"Why?\" until you reach a reason that would convince someone else.",
+      "ex": [
+        "<i>“I believe that our school should plant more trees.”</i><br><b>Opinion.</b> It takes a side, and someone could disagree.",
+        "<i>“First, trees make the playground cooler.”</i><br><b>Reason</b> with a linking word.",
+        "<i>“For example, the bench under our one big tree is always full on hot days.”</i><br><b>Example.</b> It proves the reason.",
+        "<i>“Some people say that trees cost too much. However, a small tree is cheaper than one new bench.”</i><br><b>Other side,</b> with an answer.",
+        "<i>“In conclusion, trees would give every student a cooler, greener place to play.”</i><br><b>Conclusion.</b> The same opinion in new words."
+      ],
+      "check": {
+        "question": "“Pizza was invented in Italy.” Could this be the opinion sentence of an essay? Why or why not?",
+        "answer": "No. It is a fact, not an opinion, so nobody needs to be persuaded. An opinion would be: “Our cafeteria should serve pizza every Friday.”"
+      }
+    },
+    {
+      "skill": "evidence",
+      "name": "Text Evidence",
+      "group": "Supporting skill",
+      "body": "Text evidence is a specific detail from the text that supports an answer. You can quote exactly or paraphrase accurately.",
+      "guide": [
+        {
+          "label": "Answer",
+          "text": "Make a clear statement that answers the question."
+        },
+        {
+          "label": "Evidence",
+          "text": "Choose a relevant action, fact, line, or stage direction. Name the paragraph, scene, or stanza when helpful."
+        },
+        {
+          "label": "Explain",
+          "text": "Show how the detail supports your answer: “This shows … because …”."
+        }
+      ],
+      "steps": [
+        "Underline the important words in the question.",
+        "Return to the text and choose the strongest matching detail.",
+        "Connect the evidence to your answer in your own words."
+      ],
+      "tip": "In “Which sentence best supports…” questions, several choices may be true. Pick the one that PROVES the idea in the question, not just one that is about the same topic.",
+      "ex": [
+        "Answer: Grandma Ines has changed. Evidence: “I have been sitting still for far too long. Bring me that packet of seeds.” Explanation: she was always in her chair, and now she joins the work.",
+        "To show that dormancy protects a seed, use “the next hard frost would kill the tender young plant,” not a sentence that only defines dormancy."
+      ],
+      "check": {
+        "question": "Question: Is Captain Osei calm? Text: “The captain did not panic. ‘Every hand I have is holding this ship steady,’ he said.” Write an answer with evidence.",
+        "answer": "Yes, Captain Osei is calm. The text says he “did not panic,” and he explains the situation clearly instead of shouting, even in a storm."
+      },
+      "image": "assets/2026-11-midterm/anchor-charts/evidence-illustrated.webp",
+      "imageAlt": "Illustrated Text Evidence study poster with visual examples and key reading strategies. The complete explanation and practice follow below.",
+      "imageLayout": "poster"
+    },
+    {
+      "skill": "vocab_context",
+      "name": "Vocabulary in Context",
+      "group": "Supporting skill",
+      "body": "Use nearby words, sentences, and events to infer the meaning of an unfamiliar word. Then test that meaning in the sentence.",
+      "guide": [
+        {
+          "label": "Definition or restatement",
+          "text": "“A seed begins to grow, or germinate…” The words after “or” give the meaning."
+        },
+        {
+          "label": "Example",
+          "text": "“A plant without enough nitrogen often develops pale yellow leaves.” The example explains deficiency as a lack."
+        },
+        {
+          "label": "Contrast",
+          "text": "“The vines are matted on top, but look underneath.” The contrast hints at a thick, tangled surface."
+        },
+        {
+          "label": "Situation",
+          "text": "Nell grips the rail at the first post before moving on. Her actions explain hesitated: paused because she was unsure or afraid."
+        }
+      ],
+      "steps": [
+        "Read before and after the unfamiliar word.",
+        "Find a clue and suggest a meaning that fits the context.",
+        "Substitute your meaning and reread; check word parts if useful."
+      ],
+      "tip": "Choose the meaning used in THIS text. “Project” can mean a school assignment or to throw a light or voice outward.",
+      "ex": [
+        "In How a Seed Wakes Up, seeds planted too densely “crowd one another.” The clue shows densely means packed closely together.",
+        "“A seed begins to grow… only when conditions are favorable” and then lists what it needs. Favorable means helpful or just right."
+      ],
+      "check": {
+        "question": "“The kitten was restless; it paced, pawed at the door, and would not settle on its blanket.” What does restless mean, and what is the clue?",
+        "answer": "Restless means unable to stay still or relax. Pacing, pawing, and refusing to settle all show it cannot rest."
+      },
+      "image": "assets/2026-11-midterm/anchor-charts/vocab_context-illustrated.webp",
+      "imageAlt": "Illustrated Vocabulary in Context study poster with visual examples and key reading strategies. The complete explanation and practice follow below.",
+      "imageLayout": "poster"
+    }
+  ],
+  "passages": [
+    {
+      "id": "fin_iron_road",
+      "title": "Through the Granite: Chinese Workers and the Railroad",
+      "skills": [
+        "evidence",
+        "text_structure",
+        "figurative_language",
+        "vocab_context",
+        "main_idea"
+      ],
+      "body": "An informational article. Paragraphs are numbered.\n\n<b>Through the Granite: Chinese Workers and the Railroad</b>\n\n1 In 1863, two companies began a race to join the two sides of the United States by rail. The Union Pacific built west across the flat plains. The Central Pacific started in Sacramento, California, and built east. It soon faced a wall: the Sierra Nevada, a range of steep mountains made of granite, one of the hardest rocks on Earth.\n\n<b>A Shortage of Workers</b>\n2 The Central Pacific had a serious problem. It needed thousands of workers, but many men it hired soon quit to look for gold or silver. In 1865, the company decided to employ a small group of Chinese workers as a test. They did so well that the company hired thousands more, many of them directly from southern China. Before long, most of its workers were Chinese.\n\n<b>Cutting Through the Mountains</b>\n3 To pass the highest mountains, the workers had to cut fifteen tunnels. The longest, called the Summit Tunnel, ran through about 500 meters of solid granite. Workers drilled holes by hand, filled them with explosive powder, lit the fuse, and ran. On many days, all of that work moved the tunnel forward only about thirty centimeters.\n\n4 The winter of 1866 to 1867 made the job even harder. Storm after storm buried the camps, so workers dug passages under the snow to walk from their huts to the tunnel. Avalanches swept some men away. No one wrote down exactly how many workers died.\n\n<b>Asking for Fair Treatment</b>\n5 Chinese workers were paid less than white workers, and they had to buy their own food. In June 1867, thousands of them put down their tools. They asked for higher pay and shorter hours. The strike was peaceful, but the company cut off their food supplies. After about a week, the hungry men went back to work.\n\n<b>A Nation Joined</b>\n6 On May 10, 1869, the two railroads met at Promontory Summit, Utah, and a golden spike marked the spot. Because of the railroad, a trip across the country that had once taken months now took about a week. Yet the speeches that day said little about the Chinese workers, and a famous photograph of the celebration does not seem to show them. For many years, their part in the story was left out.\n\n7 Today that is changing. Museums, books, and the workers' own great-great-grandchildren are telling the story of the people who cut a path through the granite.",
+      "questions": [
+        {
+          "q": "True or False: The Central Pacific began building in California and moved east.",
+          "choices": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "skill": "evidence"
+        },
+        {
+          "q": "True or False: The strike of 1867 ended because the company agreed to raise the workers' pay.",
+          "choices": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "skill": "evidence"
+        },
+        {
+          "q": "How is paragraph 2 mainly organized?",
+          "choices": [
+            "Description: it gives details about what a railroad camp looked like",
+            "Compare and contrast: it shows how gold miners and railroad workers were different from each other",
+            "Sequence: it lists the steps that workers followed to lay one mile of track",
+            "Problem and solution: the company lacks workers and finds a way to get them"
+          ],
+          "answer": 3,
+          "skill": "text_structure"
+        },
+        {
+          "q": "What was the <b>effect</b> of the railroad on travel?",
+          "choices": [
+            "Travelers had to cross the Sierra Nevada on foot.",
+            "People stopped traveling through the mountains.",
+            "A trip across the country took about a week.",
+            "A trip across the country took several months."
+          ],
+          "answer": 2,
+          "skill": "text_structure"
+        },
+        {
+          "q": "Why does the author include dates such as 1863, 1865, 1867, and 1869?",
+          "choices": [
+            "To help readers follow the order of events",
+            "To show how old the workers were in each part",
+            "To compare the prices of tickets in each year",
+            "To prove that the railroad was finished late"
+          ],
+          "answer": 0,
+          "skill": "text_structure"
+        },
+        {
+          "q": "\"It soon faced a <b>wall</b>: the Sierra Nevada.\" What does the author mean by calling the mountains a wall?",
+          "choices": [
+            "The mountains were flat and smooth.",
+            "The mountains blocked the way.",
+            "Workers had built the mountains.",
+            "The mountains kept the camps warm."
+          ],
+          "answer": 1,
+          "skill": "figurative_language"
+        },
+        {
+          "q": "In paragraph 5, what does <b>strike</b> mean?",
+          "choices": [
+            "a bad throw of the ball in a baseball game",
+            "the discovery of gold or silver under the ground",
+            "a sudden, hard hit with a hammer or another heavy tool",
+            "a time when workers stop working to ask for something"
+          ],
+          "answer": 3,
+          "skill": "vocab_context"
+        },
+        {
+          "q": "In paragraph 2, what does <b>employ</b> mean?",
+          "choices": [
+            "give jobs to",
+            "race against",
+            "send home",
+            "teach"
+          ],
+          "answer": 0,
+          "skill": "vocab_context"
+        },
+        {
+          "q": "Which sentence best supports the idea that progress in the tunnels was very slow?",
+          "choices": [
+            "\"Storm after storm buried the camps, so workers dug passages under the snow to walk from their huts to the tunnel.\"",
+            "\"To pass the highest mountains, the workers had to cut fifteen tunnels.\"",
+            "\"On many days, all of that work moved the tunnel forward only about thirty centimeters.\"",
+            "\"The Union Pacific built west across the flat plains.\""
+          ],
+          "answer": 2,
+          "skill": "evidence"
+        },
+        {
+          "q": "What is the central idea of the whole article?",
+          "choices": [
+            "Two companies raced to build a railroad, and the Union Pacific had the easier job because the plains are flat.",
+            "Chinese workers did dangerous, important work on the railroad, but for years their story was left out.",
+            "The railroad was finished in 1869, and a golden spike marked the place in Utah where the two lines met.",
+            "The winter of 1866 to 1867 brought so many storms that the railroad camps were buried under deep snow."
+          ],
+          "answer": 1,
+          "skill": "main_idea"
+        },
+        {
+          "q": "What is paragraph 6 mostly about?",
+          "choices": [
+            "Travelers liked the new trains better than they liked wagons.",
+            "Photographs in 1869 were hard to take on a sunny day.",
+            "The railroad was finished, but the workers were not given credit.",
+            "A golden spike was used because gold is stronger than granite."
+          ],
+          "answer": 2,
+          "skill": "main_idea"
+        },
+        {
+          "q": "What problems did the Chinese workers face? Use at least three details from the article.",
+          "type": "short",
+          "sampleAnswer": "They had to cut tunnels through hard granite by hand, and they used explosives, which was dangerous. In the winter of 1866 to 1867, storms buried their camps, and avalanches killed some men. They were also paid less than white workers and had to buy their own food. When they went on strike, the company cut off their food.",
+          "skill": "evidence"
+        }
+      ]
+    },
+    {
+      "id": "fin_free_land",
+      "title": "Free Land? The Hard Bargain of Homesteading",
+      "skills": [
+        "evidence",
+        "text_structure",
+        "figurative_language",
+        "vocab_context",
+        "main_idea"
+      ],
+      "body": "An informational article. Paragraphs are numbered.\n\n<b>Free Land? The Hard Bargain of Homesteading</b>\n\n1 \"Free land!\" In 1862, those words sounded like a dream. That year, the United States passed the <b>Homestead Act</b>. It offered settlers 160 acres of land, about the size of ninety soccer fields. A settler paid a small fee, but the real price was hard work: he or she had to live on the land, build a home, and farm it for five years. Women who were not married could claim land, and so could people who had been freed from slavery and newcomers from other countries.\n\n<b>A House Made of Grass</b>\n2 On the Great Plains, settlers looked around and saw grass, sky, and almost no trees. Without wood, how could they build? They used what lay under their feet. They cut strips of <b>sod</b>, a thick mat of grass, roots, and dirt, and stacked the strips like bricks. The thick walls kept a \"soddy\" warm in winter and cool in summer. However, the roof dripped mud when it rained, and snakes and mice moved in without being invited.\n\n<b>Trouble from the Sky</b>\n3 Farming was no easier. In dry years, the wheat turned brown and died. In winter, blizzards could hide the barn from a farmer standing only a few steps away. Then, in 1874, a cloud drifted across the sun, and it was not made of rain. It was made of grasshoppers. Millions of them fell on the fields and chewed everything green. They even ate clothes and the wooden handles of tools.\n\n<b>Who Paid the Price?</b>\n4 Because of hardships like these, many families gave up before their five years were over. Those who stayed learned to help one another. Neighbors shared tools, raised barns together, and hurried over when someone was sick.\n\n5 There is another side to the story, too. The land was called \"free,\" but it was not empty. Native American nations had lived and hunted there for a very long time. As settlers arrived, the government forced these nations off much of their land. What was a new beginning for one family was a terrible loss for another.\n\n6 In the end, homesteading turned grassland into farms and towns, and it changed millions of lives. Whether it was a good bargain depends on whom you ask.",
+      "questions": [
+        {
+          "q": "True or False: An unmarried woman could claim land under the Homestead Act.",
+          "choices": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "skill": "evidence"
+        },
+        {
+          "q": "True or False: Settlers built sod houses because sod was prettier than wood.",
+          "choices": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "skill": "evidence"
+        },
+        {
+          "q": "How is the section \"A House Made of Grass\" mainly organized?",
+          "choices": [
+            "Problem and solution",
+            "Question and answer about animals",
+            "Compare and contrast of two towns",
+            "Chronological order"
+          ],
+          "answer": 0,
+          "skill": "text_structure"
+        },
+        {
+          "q": "Which word in paragraph 2 signals that the author will turn from good points to bad points?",
+          "choices": [
+            "Without",
+            "stacked",
+            "under",
+            "However"
+          ],
+          "answer": 3,
+          "skill": "text_structure"
+        },
+        {
+          "q": "According to paragraph 4, what <b>caused</b> many families to give up?",
+          "choices": [
+            "trees that grew so quickly that they covered the wheat",
+            "hardships such as dry years, blizzards, and grasshoppers",
+            "a new law that made every settler pay a much higher price",
+            "neighbors who refused to share tools or raise barns with them"
+          ],
+          "answer": 1,
+          "skill": "text_structure"
+        },
+        {
+          "q": "\"Snakes and mice moved in <b>without being invited</b>.\" What kind of figurative language is this?",
+          "choices": [
+            "hyperbole",
+            "simile",
+            "onomatopoeia",
+            "personification"
+          ],
+          "answer": 3,
+          "skill": "figurative_language"
+        },
+        {
+          "q": "\"A cloud drifted across the sun, and it was not made of rain.\" What was the \"cloud\"?",
+          "choices": [
+            "smoke from burning wheat fields",
+            "a huge group of grasshoppers",
+            "dust blown up by a blizzard",
+            "a storm that brought no rain"
+          ],
+          "answer": 1,
+          "skill": "figurative_language"
+        },
+        {
+          "q": "In paragraph 1, what does <b>claim</b> mean?",
+          "choices": [
+            "say that something is not true",
+            "sell something to a neighbor",
+            "ask for something as your own",
+            "leave something behind"
+          ],
+          "answer": 2,
+          "skill": "vocab_context"
+        },
+        {
+          "q": "A <b>bargain</b> can be a low price or an agreement. What does the \"hard bargain\" in the title mean?",
+          "choices": [
+            "an agreement that asked a lot of the settlers",
+            "a low price that made every settler rich",
+            "a store where settlers could buy cheap land",
+            "a fight between two farmers over a field"
+          ],
+          "answer": 0,
+          "skill": "vocab_context"
+        },
+        {
+          "q": "What is the central idea of paragraph 5?",
+          "choices": [
+            "The government gave every family the same amount.",
+            "The land already belonged to people, and they lost it.",
+            "Settlers and hunters agreed to share all of the land.",
+            "Native American nations taught settlers how to farm."
+          ],
+          "answer": 1,
+          "skill": "main_idea"
+        },
+        {
+          "q": "Which statement best tells the central idea of the whole article?",
+          "choices": [
+            "In 1874, millions of grasshoppers fell on the fields and ate crops, clothes, and wooden handles.",
+            "Every settler who worked hard for five years became wealthy and built a town on the plains.",
+            "Sod houses were warm in winter and cool in summer, but their roofs dripped mud when it rained.",
+            "Homesteading gave many people a chance, but it came at a high cost to settlers and Native nations."
+          ],
+          "answer": 3,
+          "skill": "main_idea"
+        },
+        {
+          "q": "Why does the author say that the land was not really \"free\"? Use details from the article.",
+          "type": "short",
+          "sampleAnswer": "Settlers paid a small fee, but they also had to live on the land, build a home, and farm it for five years. They faced dry years, blizzards, and grasshoppers. The land also cost Native American nations a lot, because the government forced them off land where they had lived for a very long time.",
+          "skill": "evidence"
+        }
+      ]
+    },
+    {
+      "id": "fin_rope_in_the_snow",
+      "title": "The Rope in the Snow",
+      "skills": [
+        "evidence",
+        "literary_elements",
+        "figurative_language",
+        "main_idea"
+      ],
+      "body": "A historical fiction story. Paragraphs are numbered.\n\n<b>The Rope in the Snow</b>\n\n1 The morning was so warm that Clara Miller hung her coat on a fence post and forgot about it. It was January 1888, and the snow around the family's sod house was melting into mud.\n\n2 \"Pa won't be back from town until tomorrow,\" Ma said from her bed. She had been coughing for three days. \"You're in charge of the animals, Clara. And of Will.\"\n\n3 Clara was eleven. Will was six, and he was about as easy to look after as a grasshopper. She sighed. Back in Ohio, she had been in charge of nothing but her spelling words. She missed the sidewalks, the library, and her friend Ruth. <i>Pa's homestead,</i> she always called this place. Never <i>ours</i>.\n\n4 A little after noon, the light changed. Clara looked up from the well. A gray wall was racing across the prairie, and it swallowed the Olsens' farm in one bite. Then the wind hit. It screamed around the house and threw snow as fine as flour into her eyes.\n\n5 She pushed Will through the door and slammed it. Outside, the barn, only forty steps away, had disappeared.\n\n6 \"Daisy!\" Will cried. \"She hasn't been fed!\"\n\n7 Clara's stomach turned to ice. If the cow froze, there would be no milk, and Ma needed milk to get well. But Pa had told them about a farmer who had walked out to his barn in a blizzard and lost his way. They had found him in spring.\n\n8 She stood with her hand on the latch. <i>Go,</i> said one voice in her head. <i>Stay,</i> said another.\n\n9 Then she saw Ma's clothesline, coiled on its hook. Her own coat was still out on the fence post, so she pulled on Pa's old one. Then she tied one end of the rope to the door handle and the other around her waist. \"Will, hold the rope where it leaves the door,\" she said. \"If I pull three times, you and Ma pull me back. Can you do that?\" For once, Will stood perfectly still. He nodded.\n\n10 The snow took everything: the sky, the ground, her own hands. Clara counted her steps out loud. At forty, she touched nothing. At forty-five, still nothing. Her heart hammered. She stretched out her arms, moved to the left, and hit something hard. Wood. The barn!\n\n11 She fed Daisy, filled half a pail with milk, hooked the pail over her arm, and followed the rope home, hand over hand. When she fell through the door, Will threw his arms around her frozen skirt.\n\n12 The storm blew all night. Pa came home two days later, his beard white with frost, and found all three of them drinking warm milk by the stove. He looked at the rope, still tied to the door handle. He did not say anything for a long moment.\n\n13 \"Who took care of the place?\" he asked at last.\n\n14 \"I did,\" said Clara. She poured him a cup. \"It's our homestead, isn't it?\"",
+      "questions": [
+        {
+          "q": "True or False: Clara's father was at home when the blizzard began.",
+          "choices": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "skill": "evidence"
+        },
+        {
+          "q": "True or False: Clara used Ma's clothesline to find her way back to the house.",
+          "choices": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "skill": "evidence"
+        },
+        {
+          "q": "What is the setting of the story?",
+          "choices": [
+            "a sod house on the prairie in January 1888",
+            "a railroad camp in the mountains in spring",
+            "a town on the coast during a hurricane",
+            "a library in Ohio in the summer of 1888"
+          ],
+          "answer": 0,
+          "skill": "literary_elements"
+        },
+        {
+          "q": "What is the <b>main</b> conflict when Clara goes outside?",
+          "choices": [
+            "character vs. society",
+            "character vs. technology",
+            "character vs. nature",
+            "character vs. character"
+          ],
+          "answer": 2,
+          "skill": "literary_elements"
+        },
+        {
+          "q": "Paragraph 8 says that one voice in her head told Clara to go and another told her to stay. What conflict does this show?",
+          "choices": [
+            "character vs. self",
+            "character vs. society",
+            "character vs. character",
+            "character vs. nature"
+          ],
+          "answer": 0,
+          "skill": "literary_elements"
+        },
+        {
+          "q": "Which event is the climax, or turning point, of the story?",
+          "choices": [
+            "Pa comes home with frost in his beard.",
+            "Ma tells Clara to take care of the animals.",
+            "Clara hangs her coat on a fence post in the morning.",
+            "Clara reaches out in the storm and finds the barn."
+          ],
+          "answer": 3,
+          "skill": "literary_elements"
+        },
+        {
+          "q": "From which point of view is the story told?",
+          "choices": [
+            "first person, by her little brother Will",
+            "third person, by a narrator outside the story",
+            "first person, by Clara herself",
+            "second person, speaking to the reader as \"you\""
+          ],
+          "answer": 1,
+          "skill": "literary_elements"
+        },
+        {
+          "q": "\"It <b>swallowed</b> the Olsens' farm in one bite.\" What does this tell readers about the storm?",
+          "choices": [
+            "It passed by the farm without touching it.",
+            "It left the farm with nothing to eat.",
+            "It covered the farm suddenly and completely.",
+            "It moved slowly and gently over the fields."
+          ],
+          "answer": 2,
+          "skill": "figurative_language"
+        },
+        {
+          "q": "\"Clara's stomach turned to ice.\" What does this sentence mean?",
+          "choices": [
+            "Clara had eaten too much snow.",
+            "Clara was angry with her brother.",
+            "Clara suddenly felt very afraid.",
+            "Clara was sick, just like Ma."
+          ],
+          "answer": 2,
+          "skill": "figurative_language"
+        },
+        {
+          "q": "Which phrase from the story is a <b>simile</b>?",
+          "choices": [
+            "\"Her heart hammered\"",
+            "\"A gray wall was racing\"",
+            "\"The snow took everything\"",
+            "\"snow as fine as flour\""
+          ],
+          "answer": 3,
+          "skill": "figurative_language"
+        },
+        {
+          "q": "What is a theme of this story?",
+          "choices": [
+            "It is always better to live in a city than on a farm.",
+            "Facing a hard challenge can make a place feel like home.",
+            "People should not keep animals where winters are cold.",
+            "Younger brothers should never be trusted with a hard job."
+          ],
+          "answer": 1,
+          "skill": "main_idea"
+        },
+        {
+          "q": "How do Clara's feelings about the homestead change? Use details from the beginning and the end of the story.",
+          "type": "short",
+          "sampleAnswer": "At the beginning, Clara misses Ohio and calls the farm \"Pa's homestead,\" never \"ours.\" During the blizzard, she ties a rope around her waist, finds the barn, and saves the cow. At the end, she tells Pa, \"It's our homestead, isn't it?\" This shows that she now feels that she belongs there and is proud of it.",
+          "skill": "literary_elements"
+        }
+      ]
+    },
+    {
+      "id": "fin_movie_cowboys",
+      "title": "Cowboys: The Movie and the Real Thing",
+      "skills": [
+        "evidence",
+        "text_structure",
+        "vocab_context",
+        "figurative_language",
+        "main_idea"
+      ],
+      "body": "An informational article. Paragraphs are numbered.\n\n<b>Cowboys: The Movie and the Real Thing</b>\n\n1 Picture a cowboy. You probably see a man on a white horse who wins a gunfight before lunch and rides alone into the sunset. Movies have shown that picture for more than a hundred years. The real cowboys of the American West, who worked mostly from the 1860s to the 1880s, would hardly recognize it.\n\n<b>The Job</b>\n2 In movies, cowboys chase outlaws. In real life, they chased cows. A cowboy's primary job was to move a herd of cattle hundreds of miles north to a railroad town, where the animals were shipped to cities in the East. The drive could take three months or longer. A typical day lasted from before sunrise until after dark, and most of it was spent in dust and heat, at the speed of a walking cow. The biggest dangers were not outlaws. They were deep rivers, lightning, and <b>stampedes</b>, when frightened cattle suddenly run all at once.\n\n<b>The People</b>\n3 Movie cowboys used to look and sound almost the same. Real cowboys did not. Many were Black, and many others were Mexican or Native American. In fact, the first cowboys in North America were Mexican riders called <b>vaqueros</b>. American cowboys learned roping from them, and they borrowed their tools and many of their words. \"Lasso,\" \"ranch,\" and \"rodeo\" all come from Spanish.\n\n<b>The Towns</b>\n4 What about those gunfights? They did happen, but far less often than movies suggest. Several cattle towns had strict rules: visitors had to leave their guns with an officer when they arrived. A quiet town was better for business.\n\n<b>What the Movies Got Right</b>\n5 The two kinds of cowboys are alike in some ways. Both wore wide hats, which kept off sun and rain. Both depended on their horses. And both sang, although real cowboys often sang for a practical reason: a slow song at night kept nervous cattle calm.\n\n6 By the late 1880s, railroads reached more places, and wire fences closed off the open land. The long drives came to an end. The working cowboy's great age had lasted only about twenty years, but the movie cowboy is still riding.",
+      "questions": [
+        {
+          "q": "True or False: \"Lasso\" and \"ranch\" are words that come from Spanish.",
+          "choices": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "skill": "evidence"
+        },
+        {
+          "q": "True or False: Most of the danger on a cattle drive came from outlaws.",
+          "choices": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "skill": "evidence"
+        },
+        {
+          "q": "How is most of this article organized?",
+          "choices": [
+            "Compare and contrast",
+            "Cause and effect only",
+            "Problem and solution",
+            "Steps in a process"
+          ],
+          "answer": 0,
+          "skill": "text_structure"
+        },
+        {
+          "q": "Which pair of phrases in paragraph 2 best signals the article's text structure?",
+          "choices": [
+            "\"In movies\" and \"In real life\"",
+            "\"before sunrise\" and \"after dark\"",
+            "\"deep rivers\" and \"lightning\"",
+            "\"hundreds of miles\" and \"three months\""
+          ],
+          "answer": 0,
+          "skill": "text_structure"
+        },
+        {
+          "q": "How is paragraph 5 different from paragraphs 2, 3, and 4?",
+          "choices": [
+            "It gives reasons why cattle drives came to an end.",
+            "It explains how a movie about the West is made.",
+            "It tells a story about one cowboy and his favorite horse.",
+            "It explains how movie cowboys and real cowboys are alike."
+          ],
+          "answer": 3,
+          "skill": "text_structure"
+        },
+        {
+          "q": "What is a <b>stampede</b>?",
+          "choices": [
+            "a long trip to a railroad town",
+            "a rider from Mexico who ropes cattle",
+            "a sudden rush of frightened animals",
+            "a rule about guns in a cattle town"
+          ],
+          "answer": 2,
+          "skill": "vocab_context"
+        },
+        {
+          "q": "In paragraph 2, what does <b>primary</b> mean?",
+          "choices": [
+            "first in time",
+            "main",
+            "secret",
+            "easiest"
+          ],
+          "answer": 1,
+          "skill": "vocab_context"
+        },
+        {
+          "q": "Why did real cowboys often sing at night?",
+          "choices": [
+            "To practice for shows in the East",
+            "To warn the town that they were coming",
+            "To keep the cattle calm",
+            "To stay awake on the train"
+          ],
+          "answer": 2,
+          "skill": "evidence"
+        },
+        {
+          "q": "According to paragraph 6, what helped end the long cattle drives?",
+          "choices": [
+            "strict rules about singing",
+            "movies about the Wild West",
+            "a lack of trained horses",
+            "new railroads and wire fences"
+          ],
+          "answer": 3,
+          "skill": "evidence"
+        },
+        {
+          "q": "\"The movie cowboy is <b>still riding</b>.\" What does the author mean?",
+          "choices": [
+            "People still enjoy the movie version of cowboys.",
+            "Cowboys still lead long cattle drives today.",
+            "One old actor still rides a horse every day.",
+            "Movies are still filmed only on horseback."
+          ],
+          "answer": 0,
+          "skill": "figurative_language"
+        },
+        {
+          "q": "What is the central idea of this article?",
+          "choices": [
+            "Cattle had to be moved to railroad towns so that they could be shipped to the East.",
+            "Real cowboys were quite different from the cowboys in movies.",
+            "Movie cowboys were braver than the real cowboys of the past.",
+            "Wide hats were useful because they protected cowboys from sun and rain."
+          ],
+          "answer": 1,
+          "skill": "main_idea"
+        },
+        {
+          "q": "Explain two ways in which real cowboys were different from movie cowboys. Use details from the article.",
+          "type": "short",
+          "sampleAnswer": "Movie cowboys chase outlaws and win gunfights, but real cowboys spent long, dusty days moving cattle to railroad towns. Movie cowboys used to look almost the same, but real cowboys included many Black, Mexican, and Native American riders. Gunfights were also much rarer than in movies, because some towns made visitors leave their guns with an officer.",
+          "skill": "evidence"
+        }
+      ]
+    },
+    {
+      "id": "fin_two_voices_rail",
+      "title": "Two Voices from the Iron Road: A Letter and a Poem",
+      "skills": [
+        "evidence",
+        "figurative_language",
+        "literary_elements",
+        "text_structure",
+        "main_idea"
+      ],
+      "body": "A paired reading: a made-up letter and a poem. Read both texts.\n\n<b>Text 1: A Letter Home</b>\n<i>An imagined letter from a young railroad worker</i>\n\nSierra Nevada, January 1867\n\nDear Mother,\n\nI am well, so please do not worry. You asked what winter is like here. Imagine that the sky has fallen and nobody has come to pick it up. The snow is deeper than our house is tall. We dug a tunnel through it, and for many days I have walked to work and back without once seeing the sun.\n\nThe mountain is a stubborn old man. All day we knock on his door with hammers, and all day he refuses to let us in. Yesterday twelve of us worked until our arms shook, and at night my friend Ah Lin measured the hole. \"One foot,\" he said. We laughed until we cried. Then we drank hot tea, and I felt like a king.\n\nI am sending twenty dollars with this letter. Use it to pay a teacher for Little Sister. I know that few girls in our village learn to read, but I want her to. When she can, let her read this to you, and tell her that her brother is making a road through a mountain.\n\nYour son,\nWing\n\n<b>Text 2: The Iron Road</b>\n\nThe iron road goes humming, humming\nover the plain where the tall grass grew.\nA whistle calls, \"I'm coming, coming!\"\nand the hills call back, \"We're listening, too.\"\n\nWho laid these rails like a silver ladder\nflat on the land from sea to sea?\nThe names are gone like smoke in the morning;\nthe wheels keep asking, \"Where can they be?\"\n\nLean your ear to the granite tunnel.\nUnder the drip and the dark and the cold,\na thousand hammers are ringing, ringing,\ntelling the story that nobody told.",
+      "questions": [
+        {
+          "q": "True or False: In Text 1, Wing wants the money to help his sister learn to read.",
+          "choices": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "skill": "evidence"
+        },
+        {
+          "q": "True or False: In Text 1, Wing tells his mother that the work is quick and easy.",
+          "choices": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "skill": "evidence"
+        },
+        {
+          "q": "\"The mountain is a stubborn old man.\" What does this metaphor show?",
+          "choices": [
+            "An old man lives inside the mountain.",
+            "The mountain is not very high.",
+            "The rock is very hard to break through.",
+            "Wing misses his grandfather at home."
+          ],
+          "answer": 2,
+          "skill": "figurative_language"
+        },
+        {
+          "q": "\"Imagine that the sky has fallen and nobody has come to pick it up.\" What is Wing describing?",
+          "choices": [
+            "a heavy rock slide",
+            "a broken tent roof",
+            "a dark, starry night",
+            "very deep snow"
+          ],
+          "answer": 3,
+          "skill": "figurative_language"
+        },
+        {
+          "q": "\"I felt like a king.\" What does this simile tell us about Wing?",
+          "choices": [
+            "A simple cup of tea made him feel happy and lucky.",
+            "He wore warm and expensive clothes in the snow.",
+            "He was the leader of all the workers in the camp.",
+            "He thought that he was better than his friend Ah Lin."
+          ],
+          "answer": 0,
+          "skill": "figurative_language"
+        },
+        {
+          "q": "In Text 2, which line contains a <b>simile</b>?",
+          "choices": [
+            "\"The iron road goes humming, humming\"",
+            "\"The names are gone like smoke in the morning\"",
+            "\"telling the story that nobody told\"",
+            "\"Lean your ear to the granite tunnel\""
+          ],
+          "answer": 1,
+          "skill": "figurative_language"
+        },
+        {
+          "q": "\"A whistle calls, 'I'm coming, coming!' and the hills call back.\" What kind of figurative language is this?",
+          "choices": [
+            "idiom",
+            "hyperbole",
+            "personification",
+            "simile"
+          ],
+          "answer": 2,
+          "skill": "figurative_language"
+        },
+        {
+          "q": "What is the setting of Text 1?",
+          "choices": [
+            "a train station on the flat plains",
+            "a ship sailing from China to America",
+            "a school in a village in southern China",
+            "a snowy railroad camp in the mountains"
+          ],
+          "answer": 3,
+          "skill": "literary_elements"
+        },
+        {
+          "q": "Who is the speaker in Text 1?",
+          "choices": [
+            "Wing, a railroad worker",
+            "Wing's mother",
+            "Ah Lin, Wing's friend",
+            "Little Sister"
+          ],
+          "answer": 0,
+          "skill": "literary_elements"
+        },
+        {
+          "q": "How is Text 2 organized?",
+          "choices": [
+            "in paragraphs, with headings",
+            "in stanzas, with rhyming lines",
+            "in steps, with numbers",
+            "in scenes, with stage directions"
+          ],
+          "answer": 1,
+          "skill": "text_structure"
+        },
+        {
+          "q": "What message do <b>both</b> texts share?",
+          "choices": [
+            "The people who built the railroad worked hard and should be remembered.",
+            "Trains are the fastest and most comfortable way to cross a country.",
+            "Snow is beautiful, so people should visit the mountains in winter.",
+            "Children should learn to read so that they can write letters home."
+          ],
+          "answer": 0,
+          "skill": "main_idea"
+        },
+        {
+          "q": "What does the last stanza of the poem mean when it says that hammers are \"telling the story that nobody told\"? Use a detail from the poem.",
+          "type": "short",
+          "sampleAnswer": "The poem means that the workers' story was forgotten, but the tunnel they made still reminds us of them. Earlier, the poem says \"the names are gone like smoke in the morning.\" If you listen in the tunnel, it is as if you can still hear a thousand hammers and remember the people who did the work.",
+          "skill": "evidence"
+        }
+      ]
+    },
+    {
+      "id": "fin_oral_practice",
+      "title": "Oral Test Practice: Talk About Modules 3 and 4",
+      "skills": [
+        "oral"
+      ],
+      "body": "In the oral test, your teacher asks questions about the Module 3 and Module 4 stories. Practice <b>out loud</b> with a parent.\n\n<b>Stories to review in your Into Reading book</b>\nModule 3: Eruption! Volcanoes · Quaking Earth, Racing Waves · Hurricanes\nModule 4: Explore the Wild West · The Celestials' Railroad · Homesteading\n\n<b>How to give a strong answer</b>\n1. Answer in a full sentence. Use words from the question.\n2. Give a reason or a detail from the story: \"In the text, it says...\"\n3. Add one more sentence: an example, or what you think.\n\n<b>Weak:</b> \"Because it is dangerous.\"\n<b>Strong:</b> \"People leave before a hurricane because the storm surge can flood their homes. I read that the water is often more dangerous than the wind. I think leaving early is smart.\"\n\n<b>If you need time to think, say:</b>\n\"That is a good question. Let me think.\" · \"Could you repeat the question, please?\" · \"I think... because...\"\n\n<b>For each story, be ready to say</b>\nWhat is it mostly about? · What are two important details? · What did you learn? · What was the most interesting part, and why?\n\n<b>How to use this page:</b> For each question below, say your answer aloud first. Then type a few key words, submit, and compare your answer with the sample. The samples use general facts, so add details from your own book.",
+      "questions": [
+        {
+          "q": "Which is the strongest answer to \"Why was life hard for homesteaders?\"",
+          "choices": [
+            "Life was hard because they had few trees, bad storms, and insects that ate their crops.",
+            "Homesteaders lived a long time ago in America, and my book has many pictures of them.",
+            "Because of the weather.",
+            "It was hard, and I would not like it at all, because it sounds really, really hard to me."
+          ],
+          "answer": 0,
+          "skill": "oral"
+        },
+        {
+          "q": "You did not hear the question clearly. What is the best thing to say?",
+          "choices": [
+            "Could you repeat the question, please?",
+            "I don't know. Next question, please.",
+            "Nothing. Just wait quietly.",
+            "What? Say it again, louder!"
+          ],
+          "answer": 0,
+          "skill": "oral"
+        },
+        {
+          "q": "<b>Volcanoes:</b> What happens when a volcano erupts?",
+          "type": "short",
+          "sampleAnswer": "When a volcano erupts, melted rock called magma rises and comes out of the ground as lava. Ash and gas can also shoot into the air. This is dangerous because lava can burn forests, and ash can cover towns.",
+          "skill": "oral"
+        },
+        {
+          "q": "<b>Earthquakes and tsunamis:</b> How can an earthquake cause a tsunami?",
+          "type": "short",
+          "sampleAnswer": "An earthquake under the ocean can suddenly move the sea floor. The sea floor pushes the water, and big waves race toward the land. That is why people near the beach should go to high ground after a strong earthquake.",
+          "skill": "oral"
+        },
+        {
+          "q": "<b>Hurricanes:</b> How can people stay safe in a hurricane?",
+          "type": "short",
+          "sampleAnswer": "People should listen to the news and prepare food, water, and flashlights. If they live near the coast, they should leave when there is an evacuation order. If they stay inside, they should keep away from windows.",
+          "skill": "oral"
+        },
+        {
+          "q": "<b>The Wild West:</b> Why did many people move west? Was it a good idea?",
+          "type": "short",
+          "sampleAnswer": "Many people moved west to find gold, own land, or start a new life. The trip was long and full of hardships, such as sickness and bad weather. I think they were brave, but their moving there also hurt Native Americans, who lost their land.",
+          "skill": "oral"
+        },
+        {
+          "q": "<b>The railroad:</b> What did the Chinese workers do, and why was their work important?",
+          "type": "short",
+          "sampleAnswer": "Chinese workers helped build the railroad through the mountains. They cut tunnels through hard rock in freezing weather, and they were paid less than other workers. Their work was important because the railroad joined the country and made travel much faster.",
+          "skill": "oral"
+        },
+        {
+          "q": "<b>Homesteading:</b> What did homesteaders have to do to keep their land?",
+          "type": "short",
+          "sampleAnswer": "They had to live on the land for five years, build a house, and farm the land. Many of them built houses out of sod because there were few trees. It was hard work, but in the end the land was theirs.",
+          "skill": "oral"
+        },
+        {
+          "q": "<b>Connect:</b> Choose one Module 3 story and one Module 4 story. How are the challenges people face alike or different?",
+          "type": "short",
+          "sampleAnswer": "In the hurricane story, people face a dangerous storm for a few days. In the homesteading story, people also face bad weather, but their hardships last for years. In both, people stay safer when they prepare and help one another.",
+          "skill": "oral"
+        }
+      ]
+    },
+    {
+      "id": "fin_opinion_essay",
+      "title": "Writing Practice: The Opinion Essay",
+      "skills": [
+        "opinion_writing"
+      ],
+      "body": "The final has an opinion essay. Read the model essay first. Then answer the questions and plan your own.\n\n<b>Model prompt:</b> Should every student learn what to do in an emergency? Write an opinion essay. Give reasons and examples.\n\n<b>Be Ready Before the Ground Shakes</b>\n\n1 What would you do if the floor began to shake right now? Many students would not know. I believe that every student should learn what to do in an emergency, because it saves lives, keeps people calm, and helps whole families.\n\n2 First, emergency lessons save lives. In an earthquake, there is no time to look for a teacher or search for answers online. Students who have practiced \"drop, cover, and hold on\" can protect themselves in seconds. For example, a desk can shield a child from falling books and lights.\n\n3 Second, practice keeps people calm. When we do not know what to do, we panic, and people who panic may push others or run the wrong way. At my school, the first drill was noisy and slow. By the third drill, everyone lined up quietly, because we knew the plan.\n\n4 Finally, students take these lessons home. After our fire safety class, I asked my parents where our flashlight was. Nobody knew! That night we packed an emergency bag together. One lesson at school made four people safer.\n\n5 Some people say that drills waste class time or scare young children. However, a drill takes only ten minutes, and knowing a plan makes children feel less afraid, not more.\n\n6 In conclusion, every student should learn emergency skills. They save lives, prevent panic, and protect families. We cannot choose when an emergency will come, but we can choose to be ready.\n\n<b>More prompts to practice (write one a day, 20-30 minutes)</b>\nA. Would you rather be a homesteader or a railroad worker? Explain why.\nB. Should people be allowed to live near a volcano?\nC. Is it better to live in the past or in modern times?\nD. Which is more dangerous, a hurricane or an earthquake?\nE. Should students have homework every day?\n\n<b>Check your essay</b>\n☐ Paragraph 1 says my opinion clearly.\n☐ I have three reasons, and each one has its own paragraph.\n☐ Every reason has an example or a fact.\n☐ I used linking words: first, second, finally, for example, because, however.\n☐ My conclusion says my opinion again in new words.\n☐ I checked capital letters, periods, spelling, and verb tenses.",
+      "questions": [
+        {
+          "q": "Which words state the writer's opinion?",
+          "choices": [
+            "\"However, a drill takes only ten minutes, and knowing a plan makes children feel less afraid, not more.\"",
+            "\"every student should learn what to do in an emergency\"",
+            "\"What would you do if the floor began to shake right now?\"",
+            "\"At my school, the first drill was noisy and slow.\""
+          ],
+          "answer": 1,
+          "skill": "opinion_writing"
+        },
+        {
+          "q": "Why does the writer begin with a question?",
+          "choices": [
+            "To show that the writer has no opinion",
+            "To end the essay politely",
+            "To get readers interested in the topic",
+            "To give the third reason"
+          ],
+          "answer": 2,
+          "skill": "opinion_writing"
+        },
+        {
+          "q": "What is the job of the example about the emergency bag in paragraph 4?",
+          "choices": [
+            "It introduces a new opinion about schools.",
+            "It gives the opposite side of the argument.",
+            "It repeats the first sentence of the essay.",
+            "It supports the reason that lessons help families."
+          ],
+          "answer": 3,
+          "skill": "opinion_writing"
+        },
+        {
+          "q": "What does paragraph 5 do?",
+          "choices": [
+            "It explains how to pack a bag.",
+            "It tells the end of the drill story.",
+            "It answers people who disagree.",
+            "It adds a fourth reason about cost."
+          ],
+          "answer": 2,
+          "skill": "opinion_writing"
+        },
+        {
+          "q": "Which linking word would best begin this sentence? \"____, my cousin stayed calm in a real fire because her class had practiced.\"",
+          "choices": [
+            "In conclusion",
+            "Instead",
+            "However",
+            "For example"
+          ],
+          "answer": 3,
+          "skill": "opinion_writing"
+        },
+        {
+          "q": "Which sentence is the strongest <b>reason</b> for the opinion \"Our school needs a longer recess\"?",
+          "choices": [
+            "I like recess, and so does my friend.",
+            "Exercise helps students pay attention in class.",
+            "Recess is at ten o'clock every day.",
+            "Our school has a very large playground."
+          ],
+          "answer": 1,
+          "skill": "opinion_writing"
+        },
+        {
+          "q": "Choose prompt A, B, C, D, or E. Write your opinion in one sentence, and include three short reasons.",
+          "type": "short",
+          "sampleAnswer": "Prompt A: I would rather be a homesteader than a railroad worker, because I could own land, live with my family, and grow my own food.",
+          "skill": "opinion_writing"
+        },
+        {
+          "q": "Now write one body paragraph for your essay: a reason, an explanation, and an example.",
+          "type": "short",
+          "sampleAnswer": "First, homesteaders could own their own land. A railroad worker was paid for his work, but the tracks belonged to the company. For example, after five years on the land, a homesteader could keep 160 acres and pass it on to his or her children.",
+          "skill": "opinion_writing"
+        },
+        {
+          "q": "Write a conclusion. Say your opinion again in new words, and end with a strong last sentence.",
+          "type": "short",
+          "sampleAnswer": "In conclusion, life on a homestead would suit me better than life on the railroad. I would have land, my family, and my own food. Hard work feels lighter when you are building something of your own.",
+          "skill": "opinion_writing"
+        }
+      ]
+    },
+    {
+      "id": "q2_night_before_mara",
+      "title": "The Night Before Hurricane Mara",
+      "skills": [
+        "figurative_language",
+        "text_structure",
+        "vocab_context",
+        "main_idea",
+        "evidence",
+        "literary_elements"
+      ],
+      "body": "A realistic story. Paragraphs are numbered.\n\n<b>The Night Before Hurricane Mara</b>\n\n1 By Tuesday morning, the sky over Palm Key had turned the color of an old bruise, and the palm trees were bowing to the wind like tired dancers. On TV, a forecaster pointed at a red swirl the size of a dinner plate. \"Hurricane Mara has strengthened to a Category 4,\" she said. \"Residents of Zone A must evacuate by six o'clock tonight.\"\n\n2 Our house was in Zone A, three blocks from the beach.\n\n3 Mom switched off the TV and became a general. \"Nina, pack your go-bag. Teo, find Biscuit's leash. Dad, start on the windows.\" Within minutes, our house was a beehive. Dad and Teo hammered boards over the windows, and I stuffed clothes, a flashlight, and my water bottle into my backpack.\n\n4 Only Grandpa didn't move. He sat in his chair on the porch with his arms folded. \"I've ridden out a dozen storms in this house,\" he said. \"This old place is anchored to the ground like a rock. I'm not going anywhere.\"\n\n5 Mom sighed. Once Grandpa dug in his heels, a hundred horses couldn't pull him out of that chair.\n\n6 Then I remembered the poster in our science classroom: <i>Run from water, hide from wind.</i> I found the storm surge map on Mom's phone and sat down next to him. \"Grandpa, look. The wind isn't the biggest problem here. The surge could push the ocean right up our street, higher than the porch. Boards can't stop water.\"\n\n7 He studied the map for a long time. A gust rattled the screen door, as if the storm itself were knocking to come in. Finally, Grandpa let out a long breath. \"When did my granddaughter get so smart?\" He stood up slowly. \"Get my photo albums, then. And my heart pills.\"\n\n8 By four o'clock, the five of us and Biscuit were squeezed into the car. The highway out of town was a parking lot. Red taillights stretched ahead of us for miles, a glowing necklace across the dark. It took us six hours to drive what usually took two, but eventually we pulled into Aunt Rosa's driveway, a hundred miles inland.\n\n9 That night the wind howled around Aunt Rosa's house, but it was far weaker than on the coast. I lay awake listening, thinking about our kitchen, my bedroom, and the swing on our porch.\n\n10 Three days later, we drove home. A brown line ran across the walls of our living room, as high as my shoulders, where the seawater had stopped. The couch was ruined, and the porch swing was gone. Grandpa ran his hand along the brown line without a word. Then he turned and pulled me into a hug so tight I could barely breathe.\n\n11 \"Chairs can be replaced,\" he said quietly. \"Granddaughters can't.\"",
+      "questions": [
+        {
+          "q": "True or False: Grandpa agreed to leave as soon as Mom told everyone to pack.",
+          "choices": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "skill": "evidence"
+        },
+        {
+          "q": "True or False: When the family came home, the seawater had left a line on the living-room walls.",
+          "choices": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "skill": "evidence"
+        },
+        {
+          "q": "\"Once Grandpa dug in his heels, a hundred horses couldn't pull him out of that chair.\" What does this sentence show about Grandpa?",
+          "choices": [
+            "He was very stubborn once he had made up his mind.",
+            "He had hurt his feet and could not stand up from his chair.",
+            "He was too tired to move after boarding up the windows.",
+            "He was afraid the horses on the street would hurt him."
+          ],
+          "answer": 0,
+          "skill": "figurative_language"
+        },
+        {
+          "q": "Which sentence from the story contains personification?",
+          "choices": [
+            "\"The highway out of town was a parking lot.\"",
+            "\"Mom switched off the TV and became a general.\"",
+            "\"It took us six hours to drive what usually took two, but eventually we pulled into Aunt Rosa's driveway, a hundred miles inland.\"",
+            "\"A gust rattled the screen door, as if the storm itself were knocking to come in.\""
+          ],
+          "answer": 3,
+          "skill": "figurative_language"
+        },
+        {
+          "q": "\"Within minutes, our house was a beehive.\" What does this metaphor mean?",
+          "choices": [
+            "Bees had built a nest inside one of the house's walls.",
+            "Everyone in the house was busy and moving quickly.",
+            "The family was arguing loudly about whether to leave.",
+            "The house was small, sticky, and smelled like honey."
+          ],
+          "answer": 1,
+          "skill": "figurative_language"
+        },
+        {
+          "q": "\"The highway out of town was a parking lot.\" What does the author want readers to understand?",
+          "choices": [
+            "The family stopped to park and rest on the way to Aunt Rosa's house.",
+            "The highway had been closed so that cars could park on it during the storm.",
+            "Traffic was so heavy that the cars could barely move along the road.",
+            "Most families left their cars on the highway and walked the rest of the way."
+          ],
+          "answer": 2,
+          "skill": "figurative_language"
+        },
+        {
+          "q": "In paragraph 8, what does eventually mean in \"eventually we pulled into Aunt Rosa's driveway\"?",
+          "choices": [
+            "after a long time",
+            "right away",
+            "by accident",
+            "for a short while"
+          ],
+          "answer": 0,
+          "skill": "vocab_context"
+        },
+        {
+          "q": "What problem does Nina solve, and how does she solve it?",
+          "choices": [
+            "The windows are not covered, so Nina helps Dad hammer up boards.",
+            "Biscuit is lost, so Nina searches the neighborhood with his leash.",
+            "The highway is crowded, so Nina finds a shorter road on the map.",
+            "Grandpa refuses to leave, so Nina shows him the storm surge map."
+          ],
+          "answer": 3,
+          "skill": "text_structure"
+        },
+        {
+          "q": "Which detail best shows that Nina's warning about the surge was correct?",
+          "choices": [
+            "\"That night the wind howled around Aunt Rosa's house, but it was far weaker than on the coast.\"",
+            "\"A brown line ran across the walls of our living room, as high as my shoulders, where the seawater had stopped.\"",
+            "\"Dad and Teo hammered boards over the windows, and I stuffed clothes, a flashlight, and my water bottle into my backpack.\"",
+            "\"Red taillights stretched ahead of us for miles, a glowing necklace across the dark.\""
+          ],
+          "answer": 1,
+          "skill": "evidence"
+        },
+        {
+          "q": "Which choice is the best summary of the story?",
+          "choices": [
+            "As Hurricane Mara nears, Nina convinces her stubborn grandfather to evacuate, and the flooded house later proves leaving was right.",
+            "Nina's family boards up the windows and packs their bags, then waits out Hurricane Mara together inside their house near the beach.",
+            "Grandpa has lived through a dozen storms in his house, so he teaches Nina how to stay safe by hiding from the wind indoors.",
+            "The family drives for six hours to Aunt Rosa's house, listens to the wind all night, and comes home to find the porch swing gone."
+          ],
+          "answer": 0,
+          "skill": "main_idea"
+        },
+        {
+          "q": "At the end, Grandpa says, \"Chairs can be replaced. Granddaughters can't.\" What central message does this show?",
+          "choices": [
+            "Old furniture should always be replaced after a big storm.",
+            "Grandchildren should listen to their grandparents' advice.",
+            "Families should move inland so their houses never flood.",
+            "Things can be replaced, but the people we love cannot."
+          ],
+          "answer": 3,
+          "skill": "main_idea"
+        },
+        {
+          "q": "Who tells this story, and from what point of view?",
+          "choices": [
+            "Mom, in the first person",
+            "Nina, in the first person",
+            "Grandpa, in the first person",
+            "an outside narrator, in the third person"
+          ],
+          "answer": 1,
+          "skill": "literary_elements"
+        },
+        {
+          "q": "Before Nina shows him the map, what conflict does Grandpa cause for the family?",
+          "choices": [
+            "He wants to drive to Aunt Rosa's house alone.",
+            "He forgets to board up the living-room windows.",
+            "He has lost the dog and will not look for it.",
+            "He refuses to leave a house that is in danger."
+          ],
+          "answer": 3,
+          "skill": "literary_elements"
+        },
+        {
+          "q": "How does Grandpa change from the beginning of the story to the end? Use at least two details from the story.",
+          "type": "short",
+          "sampleAnswer": "At first Grandpa refuses to leave. He sits on the porch with his arms folded and says he has ridden out a dozen storms and is not going anywhere. After Nina shows him the storm surge map, he agrees to go. At the end, after he sees the flood line, he hugs Nina and says chairs can be replaced but granddaughters can't, which shows he now knows leaving was right and cares more about his family than his house.",
+          "skill": "evidence"
+        }
+      ],
+      "image": "assets/2026-12-quiz2/passages/night-before-mara.webp",
+      "imageAlt": "On a windy porch, Nina shows Grandpa the storm surge map on a phone while her dad and brother board up the windows."
+    },
+    {
+      "id": "q2_two_views_eruption",
+      "title": "Two Views of an Eruption: A Field Journal and a Poem",
+      "skills": [
+        "figurative_language",
+        "content_area_words",
+        "vocab_context",
+        "text_structure",
+        "main_idea",
+        "evidence"
+      ],
+      "body": "A paired reading: a descriptive field journal and a poem. Read both texts.\n\n<b>Text 1: Night Watch on the Ridge</b>\n<i>Entries from a volcano scientist's field journal</i>\n\n9:40 p.m. From our camp on the ridge, five kilometers from the crater, the volcano looks like a black tent pitched against the stars. For three days, the seismograph in our tent has scribbled small, nervous lines. Tonight the lines are no longer small.\n\n10:15 p.m. The first burst comes without warning. A fountain of orange lava leaps from the crater, higher than a twenty-story building, and falls back in glowing drops. A moment later the sound arrives: a deep boom that I feel in my chest before I hear it with my ears.\n\n10:30 p.m. A river of lava spills over the crater's lip and creeps down the eastern slope. Where it touches the forest, trees burst into flame like matches. Through my binoculars, I watch waves of heat shimmer above the flow. Heat radiates from the lava in every direction, so nothing can survive close to it.\n\n11:50 p.m. The fountain has died down, but the mountain is not finished. Every few minutes it coughs up a cloud of ash that hides the stars. We record each burst, check the gas readings, and confer by radio with the team in town. The roads below are already closed. No one lives on the eastern slope, so tonight the lava threatens only trees.\n\nI have watched many eruptions, but each one makes me feel very small, and very lucky to see Earth building itself.\n\n<b>Text 2: The Giant Wakes</b>\n\nFor a hundred years the giant slept,\na blanket of green pulled up to his chin;\nthe village grew in his long, cool shadow,\nand children forgot the fire within.\n\nThen deep in his belly a grumble began,\na rumble that rattled the cups on the shelves.\nThe ground gave a shiver, the wells gave a sigh,\nand the birds left the forest all by themselves.\n\nAt midnight he woke with a thunderous roar\nand flung his red jewels high into the night;\nhis breath was a storm of ash and stone,\nhis tears were rivers of molten light.\n\nThe village was empty. The people had gone,\nfor they'd listened at last when the mountain spoke.\nThey watched from the hills as the giant raged,\nthen slowly lay down in a blanket of smoke.",
+      "questions": [
+        {
+          "q": "True or False: In Text 1, people live on the eastern slope where the lava is flowing.",
+          "choices": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "skill": "evidence"
+        },
+        {
+          "q": "True or False: In Text 2, the villagers stayed in their homes while the giant raged.",
+          "choices": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "skill": "evidence"
+        },
+        {
+          "q": "In Text 2, what does the giant's \"blanket of green\" most likely stand for?",
+          "choices": [
+            "a quilt that the villagers made to keep the giant warm",
+            "the forest and plants that cover the volcano's slopes",
+            "the green lava that flows out of the volcano's crater",
+            "the smoke that covers the mountain after it erupts"
+          ],
+          "answer": 1,
+          "skill": "figurative_language"
+        },
+        {
+          "q": "In Text 2, what is described by the line \"his tears were rivers of molten light\"?",
+          "choices": [
+            "rain falling on the village after the eruption",
+            "the villagers crying as they left their homes",
+            "lava flowing down the sides of the mountain",
+            "sunlight shining on the streams near the village"
+          ],
+          "answer": 2,
+          "skill": "figurative_language"
+        },
+        {
+          "q": "In Text 1, the seismograph \"has scribbled small, nervous lines.\" What does this personification suggest?",
+          "choices": [
+            "The seismograph recorded small, uneven shaking that hinted at danger.",
+            "The scientists were so nervous that their handwriting was shaky.",
+            "The seismograph was broken and drew lines that made no sense.",
+            "The seismograph was afraid of the volcano and wanted to escape."
+          ],
+          "answer": 0,
+          "skill": "figurative_language"
+        },
+        {
+          "q": "In Text 1, the scientists \"confer by radio with the team in town.\" What does confer mean here?",
+          "choices": [
+            "give an award or a prize",
+            "argue loudly with one another",
+            "turn on a warning siren",
+            "talk together and share ideas"
+          ],
+          "answer": 3,
+          "skill": "vocab_context"
+        },
+        {
+          "q": "In Text 1, \"Heat radiates from the lava in every direction.\" The root radi- means \"ray\" or \"spoke of a wheel.\" What does radiates mean?",
+          "choices": [
+            "collects in one place and stays",
+            "spreads outward from a center",
+            "changes into light and sound",
+            "cools down quickly and disappears"
+          ],
+          "answer": 1,
+          "skill": "content_area_words"
+        },
+        {
+          "q": "How is Text 1 organized?",
+          "choices": [
+            "As a comparison of two different volcanoes erupting on the same night",
+            "As a problem and solution about how scientists stopped a lava flow",
+            "In time order, with each journal entry marked by the time it was written",
+            "As a list of reasons why volcanoes are most likely to erupt at night"
+          ],
+          "answer": 2,
+          "skill": "text_structure"
+        },
+        {
+          "q": "How is the structure of Text 2 different from the structure of Text 1?",
+          "choices": [
+            "Text 2 is written in rhyming stanzas, but Text 1 uses timed entries.",
+            "Text 2 uses numbered paragraphs, but Text 1 is written in stanzas.",
+            "Text 2 has no beginning or end, but Text 1 has a clear conclusion.",
+            "Text 2 tells events in time order, but Text 1 tells them backward."
+          ],
+          "answer": 0,
+          "skill": "text_structure"
+        },
+        {
+          "q": "Which idea do both texts share?",
+          "choices": [
+            "Volcanoes erupt only at midnight, when nearby villages are fast asleep.",
+            "An eruption is powerful, and people stay safe by heeding signs and keeping away.",
+            "Scientists can always tell the exact hour that a volcano is going to erupt.",
+            "Lava flows are slow, so it is safe to watch an eruption from close to the crater."
+          ],
+          "answer": 1,
+          "skill": "main_idea"
+        },
+        {
+          "q": "Which line from Text 2 best shows that the villagers paid attention to warning signs?",
+          "choices": [
+            "\"and children forgot the fire within.\"",
+            "\"the village grew in his long, cool shadow,\"",
+            "\"for they'd listened at last when the mountain spoke.\"",
+            "\"They watched from the hills as the giant raged,\""
+          ],
+          "answer": 2,
+          "skill": "evidence"
+        },
+        {
+          "q": "Both texts describe the lava. Choose one detail about lava from each text and explain what each detail helps you picture.",
+          "type": "short",
+          "sampleAnswer": "In Text 1, \"A fountain of orange lava leaps from the crater, higher than a twenty-story building\" helps me picture lava shooting very high into the air. In Text 2, \"his tears were rivers of molten light\" helps me picture glowing, melted lava running down the mountain's sides the way tears run down a face.",
+          "skill": "evidence"
+        }
+      ],
+      "image": "assets/2026-12-quiz2/passages/two-views-eruption.webp",
+      "imageAlt": "From a camp on a distant ridge at night, a scientist sketches an erupting volcano in a journal while lava glows down its empty slope."
+    },
+    {
+      "id": "q2_when_the_sea_comes_ashore",
+      "title": "When the Sea Comes Ashore: Storm Surge",
+      "skills": [
+        "content_area_words",
+        "main_idea",
+        "text_structure",
+        "vocab_context",
+        "figurative_language",
+        "evidence"
+      ],
+      "body": "A cause-and-effect article. Paragraphs are numbered.\n\n<b>When the Sea Comes Ashore: Storm Surge</b>\n\n1 When people think of hurricanes, they usually picture howling winds. But for people who live along the coast, the greatest danger often comes from the sea itself. It is called <b>storm surge</b>: an abnormal rise of seawater pushed onto land by a storm. In many hurricanes, storm surge has caused more deaths than the wind.\n\n<b>Why the Water Rises</b>\n2 The main cause of storm surge is wind. As a hurricane's powerful winds blow toward the shore for hours, they push the ocean's surface water ahead of them. The water has nowhere to go but up and onto the land. Low air pressure at the center of the storm also lets the sea bulge upward a little, adding to the rise.\n\n3 Several conditions can make a surge even higher. A shallow, gently sloping sea floor near the coast is one. In deep water, some of the pushed water can flow away underneath, but over a shallow sea floor it has no room to escape, so it piles up. Timing matters too. If a surge arrives at high tide, the two add together. Finally, a larger, slower storm pushes water for a longer time across a wider area.\n\n<b>What the Surge Does</b>\n4 As a result of these forces, the sea can rise several meters in just a few hours and rush far inland. Moving water is extremely heavy. Even water that is only knee-deep can knock an adult off their feet, and deeper water can sweep cars away. Waves riding on top of the surge batter buildings, crack foundations, and wash away roads and bridges. Because seawater is salty, it can also ruin farmland and pollute supplies of fresh water.\n\n5 The consequences can last long after the storm. Once the water drains away, it often leaves behind mud, broken trees, and damaged homes that take months or years to repair.\n\n<b>Staying Safe</b>\n6 Because storm surge is so dangerous, many coastal communities draw maps of <b>evacuation zones</b>, the areas that could flood and should be emptied first. Forecasters in some countries now issue special storm surge warnings that show how high the water may rise. Safety experts sum up the plan in a few words: \"Run from water, hide from wind.\" In other words, if you live where the surge could reach, leave before the storm arrives. If you live safely inland, shelter in a strong building away from windows.\n\n7 A hurricane's wind may be the loudest part of the storm, but its surge is often the deadliest. Understanding why the sea rises can help families make the decision that saves lives: getting out of the water's way.",
+      "questions": [
+        {
+          "q": "True or False: Low air pressure is the main cause of storm surge.",
+          "choices": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "skill": "evidence"
+        },
+        {
+          "q": "True or False: When a surge arrives at high tide, the water reaches higher on land than it would at low tide.",
+          "choices": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "skill": "evidence"
+        },
+        {
+          "q": "Which words from paragraph 1 define the content-area term storm surge?",
+          "choices": [
+            "\"an abnormal rise of seawater pushed onto land by a storm\"",
+            "\"for people who live along the coast, the greatest danger often comes from the sea itself\"",
+            "\"In many hurricanes, storm surge has caused more deaths than the wind\"",
+            "\"When people think of hurricanes, they usually picture howling winds\""
+          ],
+          "answer": 0,
+          "skill": "content_area_words"
+        },
+        {
+          "q": "Based on paragraph 6, what are evacuation zones?",
+          "choices": [
+            "strong buildings where people hide from the wind",
+            "maps that show how fast a hurricane is moving",
+            "parts of the ocean where hurricanes first form",
+            "areas that could flood and should be emptied first"
+          ],
+          "answer": 3,
+          "skill": "content_area_words"
+        },
+        {
+          "q": "\"The consequences can last long after the storm.\" What does consequences mean?",
+          "choices": [
+            "warnings given before an event",
+            "results that follow an event",
+            "reasons that an event happens",
+            "people who are hurt by an event"
+          ],
+          "answer": 1,
+          "skill": "vocab_context"
+        },
+        {
+          "q": "How is the section \"Why the Water Rises\" mainly organized?",
+          "choices": [
+            "Sequence: it lists the steps a family should follow to evacuate before a storm",
+            "Compare and contrast: it compares a hurricane's wind with an earthquake's shaking",
+            "Cause and effect: it explains what makes the sea rise and what makes it rise higher",
+            "Problem and solution: it describes how engineers build tall walls to hold back the sea"
+          ],
+          "answer": 2,
+          "skill": "text_structure"
+        },
+        {
+          "q": "Which phrase in paragraph 4 signals that the paragraph will describe effects?",
+          "choices": [
+            "\"As a result of\"",
+            "\"Even water that\"",
+            "\"only knee-deep\"",
+            "\"riding on top of\""
+          ],
+          "answer": 0,
+          "skill": "text_structure"
+        },
+        {
+          "q": "According to paragraph 3, why does a shallow sea floor make a surge higher?",
+          "choices": [
+            "Shallow water is warmer, so it gives the storm more fuel to grow.",
+            "Shallow water has more waves, and the waves slow the storm down.",
+            "The sea floor pushes the water back out toward the deeper ocean.",
+            "The pushed water has no room to escape underneath, so it piles up."
+          ],
+          "answer": 3,
+          "skill": "evidence"
+        },
+        {
+          "q": "Paragraph 4 says \"Waves riding on top of the surge batter buildings.\" What do these words suggest?",
+          "choices": [
+            "The waves carry surfers and small boats safely over the buildings.",
+            "The waves are carried in on the high water and pound buildings hard.",
+            "The waves gently wash the buildings clean once the storm has passed.",
+            "The waves stay far out at sea and never reach the buildings on land."
+          ],
+          "answer": 1,
+          "skill": "figurative_language"
+        },
+        {
+          "q": "What is the central idea of the article?",
+          "choices": [
+            "Seawater that floods farmland can ruin the crops there and pollute supplies of fresh drinking water.",
+            "Forecasters in some countries now issue special warnings that show how high the water may rise.",
+            "A surge that arrives at high tide adds to the tide, so the water rises even higher on the land.",
+            "Storm surge, caused mostly by wind pushing the sea ashore, is often a hurricane's deadliest danger."
+          ],
+          "answer": 3,
+          "skill": "main_idea"
+        },
+        {
+          "q": "Explain two conditions that can make a storm surge higher, and tell why each one matters. Use details from the article.",
+          "type": "short",
+          "sampleAnswer": "One condition is a shallow, gently sloping sea floor. The pushed water cannot flow away underneath, so it piles up higher. Another condition is a surge arriving at high tide, because the tide and the surge add together. A larger, slower storm also matters because it pushes water for a longer time over a wider area.",
+          "skill": "evidence"
+        }
+      ],
+      "image": "assets/2026-12-quiz2/passages/sea-comes-ashore.webp",
+      "imageAlt": "Storm-driven seawater spills over a seawall and floods an empty coastal street of houses, while palm trees bend in the wind."
+    },
+    {
+      "id": "q2_buildings_that_bend",
+      "title": "Buildings That Bend but Don't Break",
+      "skills": [
+        "content_area_words",
+        "main_idea",
+        "text_structure",
+        "figurative_language",
+        "vocab_context",
+        "evidence"
+      ],
+      "body": "A problem-and-solution article. Paragraphs are numbered.\n\n<b>Buildings That Bend but Don't Break</b>\n\n1 \"Earthquakes don't hurt people; buildings do.\" Engineers often repeat this saying. During a strong earthquake, the shaking ground itself rarely injures anyone. The real danger comes when walls crack, ceilings fall, and buildings collapse. So engineers have asked an important question: how can we build homes, schools, and towers that stay standing when the ground shakes?\n\n<b>The Problem: Shaking Sideways</b>\n2 Most buildings are designed to hold up weight that pushes straight down, like the weight of floors, furniture, and people. An earthquake adds a different kind of force. Seismic waves shove the ground back and forth, and this lateral, or sideways, motion shakes the building from below. A stiff, heavy building made of brick or stone cannot bend, so it cracks. Tall buildings can also sway farther and farther with each shake, like a playground swing pushed at just the right moment.\n\n<b>Solution 1: A Strong Foundation</b>\n3 Safety begins at the bottom. A building's <b>foundation</b> is the base that connects it to the ground. Soft, wet soil can shake like jelly in an earthquake, so engineers drive long steel or concrete columns called <b>piles</b> deep into the earth until they reach firmer layers. The building is anchored to these piles, so it stays in place instead of sinking or tipping over.\n\n<b>Solution 2: Base Isolation</b>\n4 Some of the cleverest buildings are barely attached to the ground at all. In a system called <b>base isolation</b>, the building rests on thick pads made of layers of rubber and steel. When the ground moves sideways, the flexible pads bend and soak up much of the motion, so the building above moves far less than the ground beneath it. It is a little like standing on a skateboard: if someone yanks the floor under you back and forth, the wheels roll, and you stay mostly still. Hospitals and emergency centers often use base isolation because they must keep working after a disaster.\n\n<b>Solution 3: Bracing and Balancing</b>\n5 Engineers also strengthen buildings from the inside. Steel braces shaped like the letter X keep walls from leaning, and thick concrete walls help resist sideways pushes. Some skyscrapers have a giant weight near the top that swings against the building's sway and calms it. Taipei 101 in Taiwan has one of the most famous: a steel ball that weighs more than 600 metric tons, hanging inside the tower like a huge pendulum.\n\n<b>Older Buildings</b>\n6 Many cities still have buildings constructed prior to modern safety rules. Rather than tear them all down, engineers can <b>retrofit</b> them, which means modifying them with new features such as braces or stronger foundations. Regular maintenance matters too, since rusted steel and cracked concrete are weaker.\n\n7 No building can be completely earthquake-proof. But by combining strong foundations, flexible bases, and smart bracing, engineers can help buildings bend instead of break and keep the people inside safe.",
+      "questions": [
+        {
+          "q": "True or False: Base isolation pads are made only of rubber.",
+          "choices": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "skill": "evidence"
+        },
+        {
+          "q": "True or False: Taipei 101 has a heavy steel ball that helps calm the tower's sway.",
+          "choices": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "skill": "evidence"
+        },
+        {
+          "q": "In paragraph 2, what does lateral mean, and which clue shows it?",
+          "choices": [
+            "downward; the phrase \"pushes straight down\" shows it",
+            "sideways; the words \"or sideways\" right after it show it",
+            "deep; the phrase \"deep into the earth\" in paragraph 3 shows it",
+            "heavy; the phrase \"stiff, heavy building\" later in the paragraph shows it"
+          ],
+          "answer": 1,
+          "skill": "content_area_words"
+        },
+        {
+          "q": "Based on paragraph 6, what does it mean to retrofit a building?",
+          "choices": [
+            "to tear down an old building and put up a new one",
+            "to inspect a new building before people move in",
+            "to add new safety features to an older building",
+            "to measure how far a tall building sways in wind"
+          ],
+          "answer": 2,
+          "skill": "content_area_words"
+        },
+        {
+          "q": "\"The building is anchored to these piles.\" What does anchored mean?",
+          "choices": [
+            "firmly attached so it cannot easily move",
+            "built to float just above the ground",
+            "painted to keep the steel from rusting",
+            "allowed to sway freely back and forth"
+          ],
+          "answer": 0,
+          "skill": "vocab_context"
+        },
+        {
+          "q": "How is the article mainly organized?",
+          "choices": [
+            "Sequence: it tells, in order, how one skyscraper in Taiwan was planned and built",
+            "Compare and contrast: it compares buildings made of brick with buildings made of wood and stone",
+            "Cause and effect: it explains why earthquakes happen more often in some regions",
+            "Problem and solution: it explains how earthquakes harm buildings and ways to prevent it"
+          ],
+          "answer": 3,
+          "skill": "text_structure"
+        },
+        {
+          "q": "What is the most likely reason the author uses the headings \"Solution 1,\" \"Solution 2,\" and \"Solution 3\"?",
+          "choices": [
+            "To show the exact order in which engineers invented each of the solutions over time",
+            "To make clear that each section explains a different way to solve the problem",
+            "To rank the solutions from the most expensive to the least expensive",
+            "To show that each solution works in only one country, such as Taiwan"
+          ],
+          "answer": 1,
+          "skill": "text_structure"
+        },
+        {
+          "q": "In paragraph 4, the author compares a base-isolated building to a person standing on a skateboard. How are the two alike?",
+          "choices": [
+            "Both roll quickly to a safer place as soon as the ground begins to shake.",
+            "Both must be pushed at just the right moment to keep them from falling over.",
+            "Something underneath moves with the ground, so what is on top stays mostly still.",
+            "Both are held so firmly to the ground that they cannot move in any direction."
+          ],
+          "answer": 2,
+          "skill": "figurative_language"
+        },
+        {
+          "q": "The saying in paragraph 1, \"Earthquakes don't hurt people; buildings do,\" is not completely literal. What point does it make?",
+          "choices": [
+            "Most earthquake injuries come from buildings that fail, not the shaking.",
+            "Buildings attack the people inside them on purpose whenever the ground begins to shake.",
+            "Earthquakes are harmless, so people do not need to prepare for them.",
+            "Engineers cause earthquakes when they build towers that are too tall."
+          ],
+          "answer": 0,
+          "skill": "figurative_language"
+        },
+        {
+          "q": "Which sentence best supports the idea that base isolation helps a community after an earthquake?",
+          "choices": [
+            "\"Some of the cleverest buildings are barely attached to the ground at all.\"",
+            "\"When the ground moves sideways, the flexible pads bend and soak up much of the motion, so the building above moves far less than the ground beneath it.\"",
+            "\"In a system called base isolation, the building rests on thick pads made of layers of rubber and steel.\"",
+            "\"Hospitals and emergency centers often use base isolation because they must keep working after a disaster.\""
+          ],
+          "answer": 3,
+          "skill": "evidence"
+        },
+        {
+          "q": "What is the central idea of the article?",
+          "choices": [
+            "Taipei 101 has a steel ball of more than 600 metric tons that swings inside the tower like a pendulum.",
+            "Brick and stone buildings are stiff and heavy, so they crack when the ground shakes from side to side.",
+            "Engineers protect people by giving buildings strong foundations, flexible bases, and strong bracing.",
+            "Hospitals and emergency centers often use base isolation so they can keep working after a disaster."
+          ],
+          "answer": 2,
+          "skill": "main_idea"
+        },
+        {
+          "q": "Choose two solutions from the article. Explain how each one helps a building survive an earthquake.",
+          "type": "short",
+          "sampleAnswer": "One solution is a strong foundation. Engineers drive long piles deep into the earth until they reach firmer layers, and the building is anchored to them, so it does not sink or tip over in shaking soft soil. Another is base isolation. The building rests on pads of rubber and steel that bend and soak up the sideways motion, so the building moves much less than the ground.",
+          "skill": "evidence"
+        }
+      ],
+      "image": "assets/2026-12-quiz2/passages/buildings-that-bend.webp",
+      "imageAlt": "A cutaway of a hospital shows it resting on thick rubber-and-steel pads and X-shaped braces as the ground shifts beneath it."
+    },
+    {
+      "id": "q2_mountains_of_fire",
+      "title": "Mountains of Fire: How Volcanoes Form",
+      "skills": [
+        "content_area_words",
+        "main_idea",
+        "text_structure",
+        "figurative_language",
+        "vocab_context",
+        "evidence"
+      ],
+      "body": "An informational article. Paragraphs are numbered.\n\n<b>Mountains of Fire: How Volcanoes Form</b>\n\n1 Most mountains grow so slowly that no one alive could ever watch them change. A volcano is different. In a single afternoon, a volcano can blast ash high into the sky, send rivers of melted rock down its sides, and add a new layer of rock to its slopes. To understand how this happens, we have to travel deep underground.\n\n<b>Earth's Moving Puzzle</b>\n2 Earth's outer shell is not one solid piece. It is broken into giant slabs of rock called <b>tectonic plates</b>. The plates fit together like the pieces of a puzzle, but unlike puzzle pieces, they never stop moving. They creep only a few centimeters a year, about as fast as your fingernails grow. Below the plates lies the <b>mantle</b>, a thick layer of hot rock that can flow very slowly.\n\n3 Most volcanoes form where plates meet. In some places, two plates pull apart, and melted rock rises to fill the gap. In other places, one plate is thrust beneath another and sinks into the hot mantle. As the sinking plate heats up, it releases water, and the water helps the rock above it melt.\n\n<b>From Magma to Lava</b>\n4 Melted rock underground is called <b>magma</b>. Because magma is lighter than the solid rock around it, it rises, the way a bubble of air rises through honey. Often it collects in a <b>magma chamber</b>, an underground reservoir that may lie several kilometers below the surface. Magma also contains dissolved gases, like the bubbles hidden in a bottle of soda. As more magma pushes in, the pressure in the chamber builds.\n\n5 Eventually, the pressure becomes too great. The magma forces its way up through cracks and bursts out of an opening called a <b>vent</b>. Once magma reaches the surface, scientists call it <b>lava</b>. Thin, runny lava may pour out gently. Thick, sticky lava traps gas, and when that gas finally escapes, the eruption can be explosive. Over many eruptions, layers of lava and ash pile up and build the cone-shaped mountain we picture when we hear the word <i>volcano</i>.\n\n<b>The Ring of Fire</b>\n6 If you mark the world's active volcanoes on a map, many of them form a giant horseshoe around the edges of the Pacific Ocean. This region is called the <b>Ring of Fire</b>. It stretches from New Zealand up through Indonesia, the Philippines, Taiwan, and Japan, across to Alaska, and down the west coasts of North and South America. Along the ring, plates crash, scrape, and sink beneath one another, so the region has most of the world's active volcanoes and earthquakes.\n\n7 Not every volcano sits at the edge of a plate, though. The islands of Hawaii lie in the middle of the Pacific Plate, above a <b>hot spot</b>, a place where unusually hot rock rises from deep in the mantle.\n\n8 Volcanoes can bring terrible destruction, but they also build. Over millions of years, eruptions have created whole islands, and volcanic ash slowly breaks down into some of the richest farming soil on Earth. A volcano is not just a mountain that explodes. It is a window into the restless planet beneath our feet.",
+      "questions": [
+        {
+          "q": "True or False: Tectonic plates stay in one place once they have formed.",
+          "choices": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "skill": "evidence"
+        },
+        {
+          "q": "True or False: Melted rock is called lava only after it reaches Earth's surface.",
+          "choices": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "skill": "content_area_words"
+        },
+        {
+          "q": "In paragraph 4, the magma chamber is called \"an underground reservoir.\" What does reservoir mean in this sentence?",
+          "choices": [
+            "a lake built by people to store drinking water for a nearby city",
+            "an opening in the ground where melted rock escapes",
+            "a place where a large supply of something collects",
+            "a crack that lets gases leak slowly out of the rock"
+          ],
+          "answer": 2,
+          "skill": "vocab_context"
+        },
+        {
+          "q": "Which text feature does the author use to point out content-area words such as magma, vent, and lava?",
+          "choices": [
+            "Bold print on each key term in the sentence that defines it",
+            "Numbered paragraphs that show the order in which a volcano erupts",
+            "Headings that list every science word used in that section",
+            "Italic print that marks words borrowed from another language"
+          ],
+          "answer": 0,
+          "skill": "content_area_words"
+        },
+        {
+          "q": "The word tectonic comes from a Greek word meaning \"builder.\" Why does this root fit the term tectonic plates?",
+          "choices": [
+            "Early scientists built the plates when they first mapped the Pacific Ocean.",
+            "The plates are made of building stones that people once cut from the sides of volcanoes.",
+            "The plates stay perfectly still, like the walls of a well-built stone house.",
+            "As the plates move, they build and reshape Earth's surface, including volcanoes."
+          ],
+          "answer": 3,
+          "skill": "content_area_words"
+        },
+        {
+          "q": "How is the section \"From Magma to Lava\" (paragraphs 4 and 5) mainly organized?",
+          "choices": [
+            "Compare and contrast: it shows how a magma chamber differs from a soda bottle",
+            "Sequence: it follows magma as it rises, collects, builds pressure, and erupts",
+            "Problem and solution: it explains how scientists keep pressure from building",
+            "Description: it lists the colors and temperatures of different kinds of lava"
+          ],
+          "answer": 1,
+          "skill": "text_structure"
+        },
+        {
+          "q": "Paragraph 5 begins with the signal word Eventually. What does this word tell the reader?",
+          "choices": [
+            "The eruption happens at the same moment that the magma first forms.",
+            "The author is about to compare two different kinds of volcanoes.",
+            "The pressure builds for a period of time before the eruption happens.",
+            "The next sentence will give an example of a hot spot like Hawaii."
+          ],
+          "answer": 2,
+          "skill": "text_structure"
+        },
+        {
+          "q": "Paragraph 4 says magma contains gases \"like the bubbles hidden in a bottle of soda.\" Why does the author use this simile?",
+          "choices": [
+            "To help readers picture how gas trapped in magma can build pressure and burst out",
+            "To show readers that magma tastes sweet and fizzy, just like a cold soda from a store",
+            "To explain that magma chambers are shaped like tall, narrow bottles made of glass",
+            "To prove that soda bottles can explode if they are left outside in the hot sun"
+          ],
+          "answer": 0,
+          "skill": "figurative_language"
+        },
+        {
+          "q": "Which sentence best explains why the Ring of Fire has so many volcanoes?",
+          "choices": [
+            "\"It stretches from New Zealand up through Indonesia, the Philippines, Taiwan, and Japan, across to Alaska, and down the west coasts of North and South America.\"",
+            "\"If you mark the world's active volcanoes on a map, many of them form a giant horseshoe around the edges of the Pacific Ocean.\"",
+            "\"The islands of Hawaii lie in the middle of the Pacific Plate, above a hot spot, a place where unusually hot rock rises from deep in the mantle.\"",
+            "\"Along the ring, plates crash, scrape, and sink beneath one another, so the region has most of the world's active volcanoes and earthquakes.\""
+          ],
+          "answer": 3,
+          "skill": "evidence"
+        },
+        {
+          "q": "What is the central idea of the article?",
+          "choices": [
+            "The Ring of Fire is a horseshoe-shaped region around the Pacific Ocean where many volcanoes and earthquakes occur.",
+            "Volcanic ash breaks down into rich soil, so farmers in many countries choose to live close to active volcanoes.",
+            "Volcanoes form when magma, made mostly where Earth's moving plates meet, rises, builds pressure, and erupts.",
+            "Tectonic plates creep only a few centimeters each year, which is about as fast as a person's fingernails grow."
+          ],
+          "answer": 2,
+          "skill": "main_idea"
+        },
+        {
+          "q": "What is the main idea of paragraph 8?",
+          "choices": [
+            "Volcanoes cause harm, but they also create new land and fertile soil.",
+            "Eruptions have created new islands over millions of years.",
+            "Volcanic ash makes the richest soil for farming anywhere on Earth.",
+            "Volcanoes are dangerous mountains that everyone should stay away from."
+          ],
+          "answer": 0,
+          "skill": "main_idea"
+        },
+        {
+          "q": "Explain how magma travels from deep underground to an eruption. Use at least three details from paragraphs 4 and 5.",
+          "type": "short",
+          "sampleAnswer": "Magma is lighter than the solid rock around it, so it rises and collects in a magma chamber several kilometers underground. More magma pushes in, and the gases inside it make the pressure build. Eventually the pressure is too great, so the magma forces its way up through cracks and bursts out of a vent, where it is called lava.",
+          "skill": "evidence"
+        }
+      ],
+      "image": "assets/2026-12-quiz2/passages/mountains-of-fire.webp",
+      "imageAlt": "A cutaway volcano shows magma rising from an underground chamber, up through a vent, to lava flowing gently down its slopes."
+    }
+  ]
+}
