@@ -1351,6 +1351,11 @@ test('the Fall Final covers every Module 3 and Module 4 word on the teacher list
   const dictated = s => s.lists.filter(l => !l.sortGame && !l.quiz).flatMap(l => l.words.map(w => w.word));
   assert.deepEqual(final.vocabulary.words.map(w => w.word).sort(), [...quiz2.vocabulary.words.map(w => w.word), ...m4Vocab].sort());
   assert.deepEqual(dictated(final.spelling).sort(), [...dictated(quiz2.spelling), ...m4Spell].sort());
+  // The final notice tests every Module 3 phonics pattern, so these Quiz 2 activities stay complete.
+  for (const id of ['m3_w1_ur_ir_sort', 'm3_w1_ur_pattern_sort', 'm3_w1_ir_pattern_sort', 'm3_find_sound', 'm3_w2_compound_sort', 'm3_compound_parts', 'm3_w3_vccv_sort', 'm3_vccv_syllables']) {
+    const pick = s => { const l = s.lists.find(l => l.id === id); return l.groups || l.items; };
+    assert.deepEqual(pick(final.spelling), pick(quiz2.spelling), id);
+  }
 });
 
 test('Fall Final authored data is valid and has no length giveaway', () => {

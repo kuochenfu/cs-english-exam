@@ -43,7 +43,7 @@ Shaded (bonus) words are in italics. Module 4 Week 3 is on the list (1/11-1/20) 
 | Topic | Kept from Quiz 2 / earlier | New |
 | --- | --- | --- |
 | Vocabulary | All 27 Module 3 words with pictures; Hurricane Rosa cloze; use-the-word set | 16 Module 4 words, 4 Module 4 sets, `final_mixed` |
-| Spelling | 3 dictation lists, 3 sort games, 12-14 picked items from each of 4 quizzes | 2 dictation lists, 2 sort games, 4 quizzes |
+| Spelling | 3 dictation lists, all 5 sort games, the full /ûr/ /îr/, compound-word, and VCCV quizzes (restored 2026-12-25), 14 picked items from the spelled-correctly quiz | 2 dictation lists, 2 sort games, 4 quizzes |
 | Grammar | Spring Test 2 review sheets on the same topic (My Next Grammar), with neutral tags; 20 picked Lessons 7-10 items as an optional refresh | `l11-adjectives`, `l12-adverbs`, `adj-adv-mix`, Chinese quick guide |
 | Reading | 5 of the 10 Quiz 2 passages, without their Author's Purpose questions (not on this notice); Night Before Mara gained two Literary Elements questions | 5 `fin_*` passages on Module 4 themes, `fin_oral_practice`, `fin_opinion_essay`, Opinion Essay chart |
 | Listening | 3 dialogues | 3 dialogues |

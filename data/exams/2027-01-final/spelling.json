@@ -1180,6 +1180,68 @@
       }
     },
     {
+      "id": "m3_w1_ur_pattern_sort",
+      "title": "Phonics — /ûr/ Spelling Patterns (Week 1)",
+      "sortGame": true,
+      "groups": {
+        "er": [
+          "alert",
+          "nerve",
+          "reverse",
+          "herd"
+        ],
+        "ir": [
+          "thirsty",
+          "twirl",
+          "first",
+          "birth"
+        ],
+        "ur": [
+          "burnt",
+          "further",
+          "curve",
+          "hurl"
+        ],
+        "ear": [
+          "earth",
+          "learn",
+          "early",
+          "search"
+        ],
+        "or (after w)": [
+          "worship",
+          "world",
+          "worth",
+          "worm"
+        ]
+      }
+    },
+    {
+      "id": "m3_w1_ir_pattern_sort",
+      "title": "Phonics — /îr/ Spelling Patterns (Week 1)",
+      "sortGame": true,
+      "groups": {
+        "ear": [
+          "appear",
+          "clear",
+          "fear",
+          "nearby"
+        ],
+        "eer": [
+          "volunteer",
+          "cheer",
+          "career",
+          "steer"
+        ],
+        "ier": [
+          "pier",
+          "fierce",
+          "pierce",
+          "tier"
+        ]
+      }
+    },
+    {
       "id": "m3_find_sound",
       "title": "Phonics — /ûr/ or /îr/? Find the Sound (Module 3 Week 1)",
       "quiz": true,
@@ -1196,7 +1258,17 @@
           "answer": 3
         },
         {
-          "q": "2. Which word has the /ûr/ sound, as in <i>her</i>? <i>A loud siren will alert the town.</i>",
+          "q": "2. Which word has the /îr/ sound, as in <i>deer</i>? <i>Waves crashed against the old pier.</i>",
+          "choices": [
+            "old",
+            "crashed",
+            "pier",
+            "waves"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "3. Which word has the /ûr/ sound, as in <i>her</i>? <i>A loud siren will alert the town.</i>",
           "choices": [
             "loud",
             "siren",
@@ -1206,7 +1278,7 @@
           "answer": 2
         },
         {
-          "q": "3. Which word has the /îr/ sound, as in <i>deer</i>? <i>Smoke began to appear above the volcano.</i>",
+          "q": "4. Which word has the /îr/ sound, as in <i>deer</i>? <i>Smoke began to appear above the volcano.</i>",
           "choices": [
             "smoke",
             "began",
@@ -1216,7 +1288,17 @@
           "answer": 2
         },
         {
-          "q": "4. Which word has the /îr/ sound, as in <i>deer</i>? <i>Mom will volunteer at the shelter.</i>",
+          "q": "5. Which word has the /ûr/ sound, as in <i>her</i>? <i>The thirsty dog drank from a puddle.</i>",
+          "choices": [
+            "puddle",
+            "drank",
+            "dog",
+            "thirsty"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "6. Which word has the /îr/ sound, as in <i>deer</i>? <i>Mom will volunteer at the shelter.</i>",
           "choices": [
             "will",
             "shelter",
@@ -1226,7 +1308,7 @@
           "answer": 3
         },
         {
-          "q": "5. Which word has the /ûr/ sound, as in <i>her</i>? <i>Watch the leaves twirl in the wind.</i>",
+          "q": "7. Which word has the /ûr/ sound, as in <i>her</i>? <i>Watch the leaves twirl in the wind.</i>",
           "choices": [
             "leaves",
             "watch",
@@ -1236,7 +1318,37 @@
           "answer": 2
         },
         {
-          "q": "6. Which word has the /ûr/ sound, as in <i>her</i>? <i>The village had a place to worship near the sea.</i>",
+          "q": "8. Which word has the /ûr/ sound, as in <i>her</i>? <i>Dad put the truck in reverse.</i>",
+          "choices": [
+            "truck",
+            "reverse",
+            "Dad",
+            "put"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "9. Which word has the /ûr/ sound, as in <i>her</i>? <i>The trees were burnt black by the lava.</i>",
+          "choices": [
+            "trees",
+            "lava",
+            "burnt",
+            "black"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "10. Which word has the /ûr/ sound, as in <i>her</i>? <i>It takes nerve to climb a steep cliff.</i>",
+          "choices": [
+            "steep",
+            "takes",
+            "nerve",
+            "climb"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "11. Which word has the /ûr/ sound, as in <i>her</i>? <i>The village had a place to worship near the sea.</i>",
           "choices": [
             "worship",
             "village",
@@ -1246,7 +1358,37 @@
           "answer": 0
         },
         {
-          "q": "7. Which word has the /îr/ sound, as in <i>deer</i>? <i>Watch out for look-alikes.</i>",
+          "q": "12. Which word has the /ûr/ sound, as in <i>her</i>? <i>Walk a little further down the path.</i>",
+          "choices": [
+            "little",
+            "further",
+            "path",
+            "walk"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "13. Which word has the /îr/ sound, as in <i>deer</i>? <i>Choose from this list.</i>",
+          "choices": [
+            "clear",
+            "care",
+            "curl",
+            "car"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "14. Which word has the /ûr/ sound, as in <i>her</i>? <i>Choose from this list.</i>",
+          "choices": [
+            "word",
+            "wear",
+            "ward",
+            "wore"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "15. Which word has the /îr/ sound, as in <i>deer</i>? <i>Watch out for look-alikes.</i>",
           "choices": [
             "pour",
             "purr",
@@ -1256,7 +1398,7 @@
           "answer": 3
         },
         {
-          "q": "8. Which word has the /ûr/ sound, as in <i>her</i>? <i>Watch out for look-alikes.</i>",
+          "q": "16. Which word has the /ûr/ sound, as in <i>her</i>? <i>Watch out for look-alikes.</i>",
           "choices": [
             "hare",
             "hear",
@@ -1266,7 +1408,17 @@
           "answer": 2
         },
         {
-          "q": "9. Which word has the /ûr/ sound, as in <i>her</i>? <i>Say each word aloud.</i>",
+          "q": "17. Which word has the /îr/ sound, as in <i>deer</i>? <i>Say each word aloud.</i>",
+          "choices": [
+            "steer",
+            "stare",
+            "star",
+            "stir"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "18. Which word has the /ûr/ sound, as in <i>her</i>? <i>Say each word aloud.</i>",
           "choices": [
             "clearly",
             "nearly",
@@ -1276,7 +1428,17 @@
           "answer": 2
         },
         {
-          "q": "10. Which word does <b>NOT</b> have the /ûr/ sound, as in <i>her</i>?",
+          "q": "19. Which word has the /îr/ sound, as in <i>deer</i>? <i>Listen to the vowel before the r.</i>",
+          "choices": [
+            "force",
+            "fierce",
+            "first",
+            "farm"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "20. Which word does <b>NOT</b> have the /ûr/ sound, as in <i>her</i>?",
           "choices": [
             "word",
             "worn",
@@ -1286,7 +1448,7 @@
           "answer": 1
         },
         {
-          "q": "11. Which word does <b>NOT</b> have the /îr/ sound, as in <i>deer</i>?",
+          "q": "21. Which word does <b>NOT</b> have the /îr/ sound, as in <i>deer</i>?",
           "choices": [
             "earth",
             "appear",
@@ -1296,12 +1458,22 @@
           "answer": 0
         },
         {
-          "q": "12. Which word has the same vowel sound as <i>ear</i> in <b>earth</b>?",
+          "q": "22. Which word has the same vowel sound as <i>ear</i> in <b>earth</b>?",
           "choices": [
             "search",
             "heart",
             "beard",
             "bear"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "23. Which word has the same vowel sound as <i>ier</i> in <b>pier</b>?",
+          "choices": [
+            "weird",
+            "word",
+            "wired",
+            "ward"
           ],
           "answer": 0
         }
@@ -1347,7 +1519,27 @@
       "intro": "Know-It, Show-It pp. 56 & 59 style. A compound word is made of two smaller words. Some are written as one word (headache), some with hyphens (well-known), and some as two words (first aid).",
       "items": [
         {
-          "q": "1. Which two words make up <b>throughout</b>?",
+          "q": "1. Which two words make up <b>headache</b>?",
+          "choices": [
+            "had + ache",
+            "head + ace",
+            "heed + ache",
+            "head + ache"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "2. Which two words make up <b>wheelchair</b>?",
+          "choices": [
+            "wheel + chair",
+            "when + chair",
+            "wheel + hair",
+            "whee + chair"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "3. Which two words make up <b>throughout</b>?",
           "choices": [
             "thorough + out",
             "throw + out",
@@ -1357,7 +1549,7 @@
           "answer": 3
         },
         {
-          "q": "2. Which two words make up <b>outspoken</b>?",
+          "q": "4. Which two words make up <b>outspoken</b>?",
           "choices": [
             "out + spoke",
             "our + spoken",
@@ -1367,7 +1559,7 @@
           "answer": 2
         },
         {
-          "q": "3. Which two words make up <b>warehouse</b>?",
+          "q": "5. Which two words make up <b>warehouse</b>?",
           "choices": [
             "wear + house",
             "war + house",
@@ -1377,7 +1569,7 @@
           "answer": 3
         },
         {
-          "q": "4. Which two words make up <b>uproar</b>?",
+          "q": "6. Which two words make up <b>uproar</b>?",
           "choices": [
             "up + rear",
             "upper + oar",
@@ -1387,7 +1579,27 @@
           "answer": 2
         },
         {
-          "q": "5. <b>ware</b> + <b>house</b> makes a building where goods are stored. Which other compound word ends with <b>house</b> and means a tall tower with a light that guides ships?",
+          "q": "7. Which two words make up <b>hairstyle</b>?",
+          "choices": [
+            "hair + style",
+            "hairs + tile",
+            "air + style",
+            "hare + style"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "8. Which two words make up <b>motorcycle</b>?",
+          "choices": [
+            "motor + cycle",
+            "motorcy + cle",
+            "moto + recycle",
+            "motor + circle"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "9. <b>ware</b> + <b>house</b> makes a building where goods are stored. Which other compound word ends with <b>house</b> and means a tall tower with a light that guides ships?",
           "choices": [
             "greenhouse",
             "doghouse",
@@ -1397,7 +1609,27 @@
           "answer": 3
         },
         {
-          "q": "6. Which word is <b>NOT</b> a compound word?",
+          "q": "10. Which word is a compound word?",
+          "choices": [
+            "earthquake",
+            "hurricane",
+            "volcano",
+            "tornado"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "11. Which word is a compound word?",
+          "choices": [
+            "volunteer",
+            "teammate",
+            "lawyer",
+            "pattern"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "12. Which word is <b>NOT</b> a compound word?",
           "choices": [
             "warehouse",
             "tunnel",
@@ -1407,7 +1639,27 @@
           "answer": 1
         },
         {
-          "q": "7. Mount Fuji is a ____ volcano in Japan.",
+          "q": "13. Which word can join <b>quake</b> to make a compound word?",
+          "choices": [
+            "earth",
+            "shake",
+            "rock",
+            "ground"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "14. Which word can join <b>mate</b> to make a word that means someone on your team?",
+          "choices": [
+            "teem",
+            "team",
+            "tame",
+            "steam"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "15. Mount Fuji is a ____ volcano in Japan.",
           "choices": [
             "well-known",
             "wellknown",
@@ -1417,7 +1669,7 @@
           "answer": 0
         },
         {
-          "q": "8. My aunt has a ____ job at the weather station.",
+          "q": "16. My aunt has a ____ job at the weather station.",
           "choices": [
             "part time",
             "part-tim",
@@ -1427,7 +1679,7 @@
           "answer": 3
         },
         {
-          "q": "9. We need an ____ map of the flood zone.",
+          "q": "17. We need an ____ map of the flood zone.",
           "choices": [
             "up-to date",
             "up-to-date",
@@ -1437,7 +1689,7 @@
           "answer": 1
         },
         {
-          "q": "10. The nurse pushed the ____ up the ramp to the shelter.",
+          "q": "18. The nurse pushed the ____ up the ramp to the shelter.",
           "choices": [
             "wheelchare",
             "wheelchair",
@@ -1447,7 +1699,17 @@
           "answer": 1
         },
         {
-          "q": "11. The rain fell ____ the whole night.",
+          "q": "19. Bottles of water were stacked in the ____ by the harbor.",
+          "choices": [
+            "ware house",
+            "ware-house",
+            "wearhouse",
+            "warehouse"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "20. The rain fell ____ the whole night.",
           "choices": [
             "throughout",
             "through-out",
@@ -1457,12 +1719,22 @@
           "answer": 0
         },
         {
-          "q": "12. Which pair of words stays as <b>two separate words</b> in its compound word?",
+          "q": "21. Which pair of words stays as <b>two separate words</b> in its compound word?",
           "choices": [
             "team + mate",
             "first + aid",
             "up + roar",
             "wheel + chair"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "22. Which compound word needs <b>hyphens</b> when it comes before a noun?",
+          "choices": [
+            "out spoken",
+            "up to date",
+            "wheel chair",
+            "head ache"
           ],
           "answer": 1
         }
@@ -1503,7 +1775,17 @@
       "intro": "Know-It, Show-It pp. 65 & 70 style. In a VCCV word, two consonants stand between two vowels. Divide between the two consonants: tun | nel, sub | ject.",
       "items": [
         {
-          "q": "1. Where do you divide <b>object</b> into syllables?",
+          "q": "1. Where do you divide <b>pattern</b> into syllables?",
+          "choices": [
+            "patt | ern",
+            "patte | rn",
+            "pat | tern",
+            "pa | ttern"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "2. Where do you divide <b>object</b> into syllables?",
           "choices": [
             "obje | ct",
             "o | bject",
@@ -1513,7 +1795,7 @@
           "answer": 2
         },
         {
-          "q": "2. Where do you divide <b>lawyer</b> into syllables?",
+          "q": "3. Where do you divide <b>lawyer</b> into syllables?",
           "choices": [
             "la | wyer",
             "l | awyer",
@@ -1523,7 +1805,17 @@
           "answer": 3
         },
         {
-          "q": "3. Where do you divide <b>bargain</b> into syllables?",
+          "q": "4. Where do you divide <b>arrive</b> into syllables?",
+          "choices": [
+            "arr | ive",
+            "arri | ve",
+            "a | rrive",
+            "ar | rive"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "5. Where do you divide <b>bargain</b> into syllables?",
           "choices": [
             "barg | ain",
             "bar | gain",
@@ -1533,7 +1825,17 @@
           "answer": 1
         },
         {
-          "q": "4. Where do you divide <b>perhaps</b> into syllables?",
+          "q": "6. Where do you divide <b>common</b> into syllables?",
+          "choices": [
+            "c | ommon",
+            "comm | on",
+            "co | mmon",
+            "com | mon"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "7. Where do you divide <b>perhaps</b> into syllables?",
           "choices": [
             "perha | ps",
             "per | haps",
@@ -1543,7 +1845,7 @@
           "answer": 1
         },
         {
-          "q": "5. Where do you divide <b>scissors</b> into syllables?",
+          "q": "8. Where do you divide <b>scissors</b> into syllables?",
           "choices": [
             "scis | sors",
             "sciss | ors",
@@ -1553,7 +1855,17 @@
           "answer": 0
         },
         {
-          "q": "6. Where do you divide <b>subject</b> into syllables?",
+          "q": "9. Where do you divide <b>sorrow</b> into syllables?",
+          "choices": [
+            "sor | row",
+            "so | rrow",
+            "sorr | ow",
+            "sorro | w"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "10. Where do you divide <b>subject</b> into syllables?",
           "choices": [
             "sub | ject",
             "subj | ect",
@@ -1563,7 +1875,27 @@
           "answer": 0
         },
         {
-          "q": "7. Which word divides between two of the <b>same</b> consonants, like <b>tun | nel</b>?",
+          "q": "11. Where do you divide <b>suppose</b> into syllables?",
+          "choices": [
+            "su | ppose",
+            "supp | ose",
+            "suppo | se",
+            "sup | pose"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "12. Where do you divide <b>tunnel</b> into syllables?",
+          "choices": [
+            "tun | nel",
+            "tunne | l",
+            "tunn | el",
+            "tu | nnel"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "13. Which word divides between two of the <b>same</b> consonants, like <b>tun | nel</b>?",
           "choices": [
             "lesson",
             "basket",
@@ -1573,7 +1905,7 @@
           "answer": 0
         },
         {
-          "q": "8. Which word divides between two <b>different</b> consonants, like <b>sub | ject</b>?",
+          "q": "14. Which word divides between two <b>different</b> consonants, like <b>sub | ject</b>?",
           "choices": [
             "happen",
             "rabbit",
@@ -1583,7 +1915,17 @@
           "answer": 3
         },
         {
-          "q": "9. Which word has the same syllable pattern as <b>sorrow</b> (a double consonant in the middle)?",
+          "q": "15. Which word has the same syllable pattern as <b>bargain</b> (two different consonants in the middle)?",
+          "choices": [
+            "robot",
+            "garden",
+            "music",
+            "carry"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "16. Which word has the same syllable pattern as <b>sorrow</b> (a double consonant in the middle)?",
           "choices": [
             "pillow",
             "picnic",
@@ -1593,7 +1935,17 @@
           "answer": 0
         },
         {
-          "q": "10. Which word is <b>NOT</b> a VCCV word?",
+          "q": "17. Which word is <b>NOT</b> a VCCV word?",
+          "choices": [
+            "sister",
+            "tiger",
+            "puppet",
+            "picnic"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "18. Which word is <b>NOT</b> a VCCV word?",
           "choices": [
             "perhaps",
             "pattern",
@@ -1603,7 +1955,7 @@
           "answer": 3
         },
         {
-          "q": "11. In <b>perhaps</b>, which two consonants stand between the vowels <i>e</i> and <i>a</i>?",
+          "q": "19. In <b>perhaps</b>, which two consonants stand between the vowels <i>e</i> and <i>a</i>?",
           "choices": [
             "p and s",
             "p and r",
@@ -1613,7 +1965,17 @@
           "answer": 2
         },
         {
-          "q": "12. Which word is divided correctly?",
+          "q": "20. Which word is divided correctly?",
+          "choices": [
+            "law | yer",
+            "o | bject",
+            "sci | ssors",
+            "a | rrive"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "21. Which word is divided correctly?",
           "choices": [
             "su | bject",
             "ba | rgain",
