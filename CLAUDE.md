@@ -39,7 +39,7 @@ Deploy: GitHub Pages auto-builds on push to `main` (`.github/workflows/deploy.ym
 
 **Data files** in `data/exams/<exam-id>/*.json` are the runtime source of truth and are loaded by `loadAll()`. `data/exams.json` controls the test picker: each entry has `id`, `title`, `subtitle`, `grade`, `date` (test date, used for sort order), `module`, `weeks`, `status`, and `available`. Top-level `currentExamId` is the test to feature and open first; set it whenever you add a new test. Top-level `defaultExamId` is legacy and must stay `2026-04-midterm`: it only maps pre-namespace progress keys to that exam. The files in `content/*.md` are human-readable transcriptions of the source material in `raw/` and are **not** loaded by the app — they exist as documentation and as the canonical source the JSON was built from. Keep them in sync if you change one.
 
-**`raw/`** holds the original photos of the printed study materials. Treat as read-only inputs. Image-to-markdown transcriptions live in `content/` and `STUDY_GUIDE.md`.
+**`raw/`** holds the original photos of the printed study materials. Treat as read-only inputs. It is git-ignored and must never be committed (the repo and site are public), so the photos exist only on the owner's computer. Image-to-markdown transcriptions live in `content/` and `STUDY_GUIDE.md`.
 
 ## Adding content
 - New test: add an entry in `data/exams.json` (with `date`, `grade`, `module`, `weeks`), point `currentExamId` at it, create `data/exams/<exam-id>/`, and add the five topic JSON files. Topics with no items yet can ship as empty arrays; the app shows an "no practice items yet" screen and hides them from daily missions. Bump `APP_VERSION` in `index.html`.
