@@ -383,19 +383,31 @@ let restoringHistory = false;
 
 const testScreen = () => ({ title: "Tests", render: renderExamPicker });
 const homeTrail = () => [testScreen(), { title: "Home", render: renderHome }];
+// Screens that open activities directly. Back from such an activity returns to the screen that opened it.
+const HUBS = ["Home", "Progress", "Boss Review"];
+const screenChain = () => [...(currentScreen?.parents || []), currentScreen].filter(Boolean);
+function hubTrail() {
+  const chain = screenChain();
+  const index = chain.findLastIndex(screen => HUBS.includes(screen.title));
+  return index >= 0 ? chain.slice(0, index + 1) : homeTrail();
+}
 function topicTrail(topic) {
   const labels = { vocab: "Vocabulary", spell: "Phonics & Spelling", grammar: "Grammar", reading: "Reading", listen: "Listening" };
-  const chain = [...(currentScreen?.parents || []), currentScreen].filter(Boolean);
+  const chain = screenChain();
   const index = chain.findIndex(screen => screen.title === labels[topic]);
   if (index >= 0) return chain.slice(0, index + 1);
+  if (chain.some(screen => HUBS.includes(screen.title))) return hubTrail();
   return [...homeTrail(), { title: labels[topic], render: routes[topic] }];
 }
 function topicParents(context) {
+  if (context?.parents) return context.parents;
   return context?.fromBoss ? [...homeTrail(), { title: "Boss Review", render: bossReview }] : homeTrail();
 }
 
 function spellingTrail(list) {
-  return [...topicTrail("spell"), { title: list.title, render: () => spellingListMenu(list) }];
+  const trail = topicTrail("spell");
+  const viaMenu = screenChain().some(screen => screen.title === list.title);
+  return HUBS.includes(trail.at(-1).title) && !viaMenu ? trail : [...trail, { title: list.title, render: () => spellingListMenu(list) }];
 }
 
 function enterScreen(title, render, parents = []) {
@@ -455,6 +467,7 @@ function restoreScreen(event) {
   if (screen.title !== "Tests" && screen.examId && screen.examId !== currentExam?.id) {
     return selectExam(screen.examId, screen.render);
   }
+  currentScreen = screen; // Rebuild its path from its own parents, not from the screen being left.
   screen.render();
 }
 
@@ -473,38 +486,44 @@ const DASH_MIN_SCORED = 3; // fewer multiple-choice questions than this is no ev
 
 function dashActivities() {
   const list = [];
-  const add = (topic, id, title, count, open) => { if (count > 0) list.push({ topic, id, title: plainText(title), count, open }); };
+  // open: starts the activity. review: starts only its missed items. ids: the item ids it can save as missed.
+  const add = (topic, id, title, count, open, review, ids, missId = id) => {
+    if (count > 0) list.push({ topic, id, title: plainText(title), count, open, review, ids: new Set(ids.map(String)), missId });
+  };
   const words = data.vocabulary?.words || [];
-  const vocab = () => vocabularyTopic();
+  const wordIds = items => items.map(w => w.word);
   if (quiz1Enabled()) {
-    add("vocab", "vocab:q1-practice", "Words in context: practice", words.length, vocab);
-    add("vocab", "vocab:q1-test", "Words in context: mini test", words.length, vocab);
-    add("spell", "spell:q1-practice", "Spelling words: practice", words.length, () => spellingTopic());
-    add("spell", "spell:q1-test", "Spelling words: mini test", words.length, () => spellingTopic());
+    const spellIds = (data.spelling?.lists || []).flatMap(l => wordIds(l.words || []));
+    const vocabMenu = () => vocabularyTopic({ parents: hubTrail() }), spellMenu = () => spellingTopic({ parents: hubTrail() });
+    add("vocab", "vocab:q1-practice", "Words in context: practice", words.length, vocabMenu, vocabMenu, wordIds(words), "vocab:q1-context");
+    add("vocab", "vocab:q1-test", "Words in context: mini test", words.length, vocabMenu, vocabMenu, wordIds(words), "vocab:q1-context");
+    add("spell", "spell:q1-practice", "Spelling words: practice", words.length, spellMenu, spellMenu, spellIds, "spell:q1-recall");
+    add("spell", "spell:q1-test", "Spelling words: mini test", words.length, spellMenu, spellMenu, spellIds, "spell:q1-recall");
   }
-  add("vocab", "vocab:definition", "Word → Definition", words.length, vocab);
-  add("vocab", "vocab:word", "Definition → Word", words.length, vocab);
-  add("vocab", "vocab:blank", "Fill in the Blank", words.length, vocab);
-  add("vocab", "vocab:synonym", "Synonyms", words.filter(w => w.synonyms?.length).length, vocab);
-  add("vocab", "vocab:antonym", "Antonyms", words.filter(w => w.antonyms?.length).length, vocab);
-  add("vocab", "vocab:form", "Word Forms", vocabFormItems(words).length, vocab);
-  (data.vocabulary?.practiceSets || []).forEach(s => add("vocab", `vocab:set:${s.id}`, s.title, s.items.length, vocab));
+  const addVocab = (start, title, items, ids) => add("vocab", `vocab:${start}`, title, items.length,
+    () => vocabularyTopic({ start, parents: hubTrail() }), () => vocabularyTopic({ start, review: true, parents: hubTrail() }), ids);
+  [["definition", "Word → Definition", words], ["word", "Definition → Word", words], ["blank", "Fill in the Blank", words],
+    ["synonym", "Synonyms", words.filter(w => w.synonyms?.length)], ["antonym", "Antonyms", words.filter(w => w.antonyms?.length)],
+    ["form", "Word Forms", vocabFormItems(words)]].forEach(([start, title, items]) => addVocab(start, title, items, wordIds(items)));
+  (data.vocabulary?.practiceSets || []).forEach(s => addVocab(`set:${s.id}`, s.title, s.items, s.items.map(it => it.q)));
   (data.spelling?.lists || []).forEach(l => {
     const id = `spell:${l.id || l.title}`;
-    if (l.sortGame) add("spell", id, l.title, Object.values(l.groups || {}).flat().length, () => sortGame(l));
-    else if (l.quiz) add("spell", id, l.title, l.items?.length, () => phonicsQuiz(l));
+    if (l.sortGame) {
+      const sortWords = Object.values(l.groups || {}).flat();
+      add("spell", id, l.title, sortWords.length, () => sortGame(l), () => sortGame(l, true), sortWords);
+    } else if (l.quiz) add("spell", id, l.title, l.items?.length, () => phonicsQuiz(l), () => phonicsQuiz(l, true), (l.items || []).map(it => it.q));
     else {
-      add("spell", `${id}:choose`, `${l.title}: Listen & Choose`, l.words?.length, () => spellingListMenu(l));
-      add("spell", `${id}:type`, `${l.title}: Type Spelling`, l.words?.length, () => spellingListMenu(l));
+      add("spell", `${id}:choose`, `${l.title}: Listen & Choose`, l.words?.length, () => spellingChoiceQuiz(l), () => spellingChoiceQuiz(l, true), wordIds(l.words || []));
+      add("spell", `${id}:type`, `${l.title}: Type Spelling`, l.words?.length, () => dictation(l), () => dictation(l, true), wordIds(l.words || []));
     }
   });
-  grammarSets().forEach(s => add("grammar", `grammar:${s.id}`, s.title, s.items?.length, () => startGrammarSet(s)));
+  grammarSets().forEach(s => add("grammar", `grammar:${s.id}`, s.title, s.items?.length, () => startGrammarSet(s), () => reviewGrammarSet(s), (s.items || []).map(it => it.id || it.q)));
   (data.reading?.passages || []).forEach(p => {
     if (!p.questions?.length) return;
-    add("reading", `reading:${p.id || p.title}`, p.title, p.questions.length, () => readPassage(p));
+    add("reading", `reading:${p.id || p.title}`, p.title, p.questions.length, () => readPassage(p), () => readPassage(p, true), p.questions.map(q => q.q));
     list.at(-1).scored = p.questions.filter(q => q.choices).length;
   });
-  (data.listening?.dialogues || []).forEach(d => add("listen", `listen:${d.id || d.title}`, d.title, d.questions?.length, () => playDialogue(d)));
+  (data.listening?.dialogues || []).forEach(d => add("listen", `listen:${d.id || d.title}`, d.title, d.questions?.length, () => playDialogue(d), () => playDialogue(d, true), (d.questions || []).map(q => q.q)));
   return list.map(a => ({ ...a, ...dashResult(a) }));
 }
 
@@ -1321,43 +1340,83 @@ function renderHome() {
   if ($("boss-review")) $("boss-review").onclick = bossReview;
 }
 
+// Missed questions that can still be practiced, by topic, biggest group first.
+function bossTopics() {
+  const seen = new Set();
+  const groups = dashActivities().filter(a => !seen.has(a.missId) && seen.add(a.missId)).map(a => {
+    // A question that was removed from the practice can never be answered, so it stops waiting here.
+    missedItems(a.missId).filter(m => !a.ids.has(String(m.id))).forEach(m => clearMissed(a.missId, m.id));
+    return { ...a, missed: missedCount(a.missId) };
+  }).filter(a => a.missed);
+  return topicCards(moduleWeeksLabel()).map(t => {
+    const activities = groups.filter(a => a.topic === t.id).sort((a, b) => b.missed - a.missed);
+    return { ...t, activities, missed: activities.reduce((sum, a) => sum + a.missed, 0) };
+  }).filter(t => t.missed);
+}
+
 function bossReview() {
   enterScreen("Boss Review", bossReview, homeTrail());
-  const topics = topicCards(moduleWeeksLabel())
-    .map(t => ({ ...t, missed: missedCountForPrefix(t.id) }))
-    .filter(t => t.missed);
+  const topics = bossTopics();
 
   if (!topics.length) {
     const badges = unlockBadges("reading:boss-clear", 100);
     saveGame();
+    const end = roundEnd({});
     renderContent(`
       <div class="panel boss-panel">
         <h2>💥 Boss Defeated</h2>
         <p>No missed questions are waiting right now.</p>
         ${gameRewardHTML({ starsEarned: 0, badges })}
+        ${end.html}
       </div>`);
+    end.bind();
     return;
   }
 
   renderContent(`
     <div class="panel boss-panel">
       <h2>💥 Boss Review</h2>
-      <p>Choose a topic below, then select <b>Review missed</b> to practice its saved mistakes. Answer all saved mistakes correctly to unlock Boss Defeated.</p>
+      <p>Tap a topic to practice your missed questions. Answer them all correctly to beat the boss!</p>
       <div class="boss-list">
         ${topics.map(t => `<button data-boss-topic="${t.id}" class="boss-card">
           <span class="boss-icon">${t.icon}</span>
-          <span><b>${t.title}</b> <small>${t.missed} missed question${t.missed === 1 ? "" : "s"}</small></span>
+          <span><b>${t.title}</b> <small>${t.missed} missed question${t.missed === 1 ? "" : "s"} · ${t.activities.length > 1 ? "starts with" : "in"} ${esc(t.activities[0].title)}</small></span>
         </button>`).join("")}
       </div>
     </div>`);
   document.querySelectorAll("button[data-boss-topic]").forEach(b => {
-    b.onclick = () => routes[b.dataset.bossTopic]({ fromBoss: true });
+    b.onclick = () => topics.find(t => t.id === b.dataset.bossTopic).activities[0].review();
   });
+}
+
+// One set of buttons for the end of every round. The main button is the most useful next step:
+// redo what was missed, then the rest of Boss Review, then the next suggested activity.
+function roundEnd({ activityId = "", missed = 0, redo, again, back = currentScreen.parents.at(-1), suggest = true }) {
+  const inBoss = screenChain().some(screen => screen.title === "Boss Review") && currentScreen.title !== "Boss Review";
+  let main = null;
+  if (missed && redo) main = { id: "finish-missed", label: `Redo the ${missed} missed`, run: redo };
+  else if (inBoss) {
+    const left = bossTopics().reduce((sum, t) => sum + t.missed, 0);
+    main = { id: "finish-continue", label: left ? `💥 Next missed questions (${left} left) →` : "💥 Finish Boss Review →", run: bossReview };
+  } else if (suggest) {
+    const step = dashNextSteps(dashActivities().filter(a => a.id !== activityId))[0];
+    if (step) main = { id: "finish-continue", label: `Next: ${TOPIC_META[step.topic].icon} ${esc(step.title)} →`, run: step.open };
+  }
+  const buttons = [
+    main,
+    again && { id: "finish-next", label: "🔁 Practice again", run: again },
+    back && back.title !== (inBoss && main?.run === bossReview ? "Boss Review" : "") && { id: "finish-back", label: `Back to ${esc(back.title)}`, run: back.render },
+  ].filter(Boolean);
+  return {
+    html: `<div class="round-end">${buttons.map((b, i) => `<button id="${b.id}"${i ? ' class="ghost"' : ""}>${b.label}</button>`).join("")}</div>`,
+    bind: () => buttons.forEach(b => { $(b.id).onclick = () => b.run(); }),
+  };
 }
 
 // ---------- Generic Quiz Runner ----------
 function runQuiz(topicId, title, items, getQ, options = {}) {
   const parents = options.parents || topicTrail(topicCategory(topicId));
+  options = { ...options, parents }; // "Practice again" keeps the same way back.
   enterScreen(title, () => runQuiz(topicId, title, items, getQ, options), parents);
   // items: array; getQ(item) -> {prompt, choices, answer, extra?}
   if (!items.length) {
@@ -1475,6 +1534,9 @@ function runQuiz(topicId, title, items, getQ, options = {}) {
         reward = recordGameCompletion(topicId, pct, correct, order.length, { reviewOnly: !!options.reviewOnly, historyId: options.progressId || topicId });
       }
     }
+    const redo = () => runQuiz(topicId, title, missed.map(m => m.item), getQ, { ...options, foxland: undefined, reviewOnly: true });
+    const again = () => runQuiz(topicId, title, items, getQ, options);
+    const end = options.foxland ? null : roundEnd({ activityId: topicId, missed: missed.length, redo, again: options.reviewOnly ? null : again, back: options.endBack, suggest: !partial });
     const row = (m, n) => `<li class="${m.ok ? "ok" : "miss"}"><span class="result-mark" aria-label="${m.ok ? "correct" : "wrong"}">${m.ok ? "✅" : "❌"}</span><span><span class="result-q">${n}. ${esc(m.prompt)}</span><br>${m.ok ? `<b>${m.answer}</b>` : `Answer: <b>${m.answer}</b> · you said: <s>${m.picked}</s>`}</span></li>`;
     renderContent(`
       <div class="panel">
@@ -1487,17 +1549,19 @@ function runQuiz(topicId, title, items, getQ, options = {}) {
         </div>
         ${partial ? `<p class="exam-label">${options.foxland ? "Finish the mission to earn stars." : "Best score saves only after a full round."} Wrong answers are already saved for review.</p>` : ""}
         ${options.foxland ? `<p class="hint">Short mission record · full practice scores stay separate.</p><button id="fox-return">🏡 Back to my base</button>` : ""}
-        ${reward ? gameRewardHTML(reward) : ""}
         ${!missed.length && !partial ? "<p>Perfect score! 🌟</p>" : ""}
+        ${end ? end.html : ""}
+        ${reward ? gameRewardHTML(reward) : ""}
         <details class="result-log" ${missed.length ? "open" : ""}><summary>Answer record (${answered})</summary>
           <ol class="result-list">${log.map((m, n) => row(m, n + 1)).join("")}</ol>
         </details>
-        <button id="finish-next" ${options.foxland ? 'class="ghost"' : ""}>🔁 Practice again</button>
-        ${missed.length ? `<button class="ghost" id="finish-missed">Redo the ${missed.length} wrong</button>` : ""}
+        ${end ? "" : `<button id="finish-next" class="ghost">🔁 Practice again</button>
+        ${missed.length ? `<button class="ghost" id="finish-missed">Redo the ${missed.length} missed</button>` : ""}`}
       </div>`);
-    $("finish-next").onclick = () => runQuiz(topicId, title, items, getQ, options);
-    if (options.foxland) $("fox-return").onclick = renderHome;
-    if ($("finish-missed")) $("finish-missed").onclick = () => runQuiz(topicId, title, missed.map(m => m.item), getQ, { ...options, foxland: undefined, reviewOnly: true });
+    if (end) return end.bind();
+    $("fox-return").onclick = renderHome;
+    $("finish-next").onclick = again;
+    if (missed.length) $("finish-missed").onclick = redo;
   }
 
   step();
@@ -1599,7 +1663,7 @@ function quiz1Recall(config) {
     const pct=Math.round(100*independent/initialTotal);
     writeProgress(topicId,pct);
     const reward=recordGameCompletion(topicId,pct,independent,initialTotal,{reviewOnly:/:review(:|$)/.test(topicId)});
-    renderContent(`<div class="panel"><h2>Round complete</h2><div class="q1-results"><p><b>Independent first answers: ${independent} / ${initialTotal} (${pct}%)</b></p><p>Words with hints: ${hinted}</p><p>Corrections completed: ${corrected}</p><p>Independent rechecks: ${retestCorrect} / ${retestTotal}</p></div><p>Corrections and hints do not raise your first-answer score.</p>${gameRewardHTML(reward)}${firstMisses.length ? `<h3>Words that needed support</h3><ul>${firstMisses.map(x=>`<li><b>${esc(x.item.label)}</b>: ${esc(x.guess || '(blank)')} → ${esc(x.item.answer)}${x.hinted?' (hint used)':''}<br>${esc(x.item.explanation || '')}</li>`).join('')}</ul>`:''}<button id="q1-again">Practice again</button><button id="q1-done" class="ghost">Back to topic</button></div>`);
+    renderContent(`<div class="panel"><h2>Round complete</h2><div class="q1-results"><p><b>Independent first answers: ${independent} / ${initialTotal} (${pct}%)</b></p><p>Words with hints: ${hinted}</p><p>Corrections completed: ${corrected}</p><p>Independent rechecks: ${retestCorrect} / ${retestTotal}</p></div><p>Corrections and hints do not raise your first-answer score.</p>${gameRewardHTML(reward)}${firstMisses.length ? `<h3>Words that needed support</h3><ul>${firstMisses.map(x=>`<li><b>${esc(x.item.label)}</b>: ${esc(x.guess || '(blank)')} → ${esc(x.item.answer)}${x.hinted?' (hint used)':''}<br>${esc(x.item.explanation || '')}</li>`).join('')}</ul>`:''}<button id="q1-again">Practice again</button><button id="q1-done" class="ghost">Back to ${esc(parents.at(-1).title)}</button></div>`);
     $('q1-again').onclick=()=>quiz1Recall({...config,mode:'practice',topicId:topicId.replace(':q1-test:',':q1-practice:').replace(/(:retry)?$/,':retry')});
     $('q1-done').onclick=()=>parents[parents.length-1].render();
   }
@@ -1696,12 +1760,13 @@ function vocabFormItems(words) {
 }
 
 function vocabularyTopic(context = {}) {
-  enterScreen("Vocabulary", () => vocabularyTopic(context), topicParents(context));
+  // A direct start opens its round without adding a menu to the browser history.
+  if (!context.start && !context.foxland) enterScreen("Vocabulary", () => vocabularyTopic(context), topicParents(context));
   const words = quiz1Enabled() ? quiz1Words(context.week || 0) : data.vocabulary.words;
   if (!words.length) return emptyTopic("Vocabulary");
   const vocabKey = name => `vocab:${name}`;
   const reviewCount = name => missedItems(vocabKey(name)).filter(m => words.some(w => w.word === m.id)).length;
-  const vocabOptions = (name, reviewOnly = false) => ({reviewOnly, foxland: context.foxland, speakChoice: true, progressId: `${vocabKey(name)}${quiz1Enabled() && context.week ? ':week'+context.week : ''}`, parents: context.foxland ? homeTrail() : [...topicParents(context), {title:'Vocabulary',render:()=>vocabularyTopic(context)}], itemId:w=>w.word, itemLabel:w=>w.word});
+  const vocabOptions = (name, reviewOnly = false) => ({reviewOnly, foxland: context.foxland, speakChoice: true, progressId: `${vocabKey(name)}${quiz1Enabled() && context.week ? ':week'+context.week : ''}`, parents: context.foxland ? homeTrail() : context.start ? topicParents(context) : [...topicParents(context), {title:'Vocabulary',render:()=>vocabularyTopic(context)}], itemId:w=>w.word, itemLabel:w=>w.word});
   const missedDef = reviewCount("definition");
   const missedWord = reviewCount("word");
   const missedBlank = reviewCount("blank");
@@ -1808,6 +1873,17 @@ function vocabularyTopic(context = {}) {
       <span class="mode-title">${label}</span>
       <span class="mode-meta">${count} questions · ${roundRecord(readProgress(vocabOptions(name).progressId))}</span>
     </button>`;
+  if (context.start) {
+    const review = !!context.review;
+    if (context.start.startsWith("set:")) {
+      const set = data.vocabulary.practiceSets.find(p => `set:${p.id}` === context.start);
+      const ids = new Set(missedItems(vocabKey(context.start)).map(m => m.id));
+      return startSet(set, review ? set.items.filter(it => ids.has(it.q)) : set.items, review);
+    }
+    const [start, items] = { definition: [startDefinition, words], word: [startWord, words], blank: [startBlank, words], synonym: [startSynonym, synWords], antonym: [startAntonym, antWords], form: [startForm, formItems] }[context.start];
+    const ids = new Set(missedItems(vocabKey(context.start)).map(m => m.id));
+    return start(review ? items.filter(w => ids.has(w.word)) : items, review);
+  }
   if (foxlandEnabled() && context.foxland) {
     const quest = context.foxland;
     const selected = shuffle([...words]).slice(0, quest.count);
@@ -2089,18 +2165,21 @@ function dictation(list, reviewOnly = false) {
     const pct = Math.round((correct/order.length)*100);
     if (!reviewOnly) writeProgress(topicId, pct);
     const reward = recordGameCompletion(topicId, pct, correct, order.length, { reviewOnly });
+    const end = roundEnd({ activityId: topicId, missed: missedCount(topicId), redo: () => dictation(list, true), again: () => dictation(list) });
     renderContent(`
       <div class="panel">
         <h2>🎉 Done!</h2>
-        <p>Score: <b>${correct} / ${order.length}</b> (${pct}%)</p>
+        <div class="result-summary">
+          <span class="tally-good">✅ <b>${correct}</b> right</span>
+          <span class="tally-bad">❌ <b>${missed.length}</b> wrong</span>
+          <span>${pct}%</span>
+        </div>
+        ${end.html}
         ${gameRewardHTML(reward)}
         ${missed.length ? `<details open><summary>Review ${missed.length} missed:</summary>
-          <ul>${missed.map(m => `<li><b>${m.word}</b> — you wrote "${m.guess}"</li>`).join("")}</ul></details>` : "<p>Perfect! 🌟</p>"}
-        <button id="retry-dictation">🔁 Practice again</button>
-        ${missedCount(topicId) ? `<button class="ghost" id="review-dictation">Review this list (${missedCount(topicId)})</button>` : ""}
+          <ul>${missed.map(m => `<li><b>${m.word}</b> — you wrote "${esc(m.guess)}"</li>`).join("")}</ul></details>` : "<p>Perfect! 🌟</p>"}
       </div>`);
-    $("retry-dictation").onclick = () => dictation(list, reviewOnly);
-    if ($("review-dictation")) $("review-dictation").onclick = () => dictation(list, true);
+    end.bind();
   }
 
   step();
@@ -2177,7 +2256,7 @@ function sortGame(list, reviewOnly = false) {
     const pct = Math.round((right/total)*100);
     if (!reviewOnly) writeProgress(topicId, pct, { correct: right, total });
     const reward = recordGameCompletion(topicId, pct, right, total, { reviewOnly });
-    const toReview = missedCount(topicId);
+    const end = roundEnd({ activityId: topicId, missed: missedCount(topicId), redo: () => sortGame(list, true), again: () => sortGame(list) });
     renderContent(`
       <div class="panel">
         <h2>🎉 Done!</h2>
@@ -2188,17 +2267,13 @@ function sortGame(list, reviewOnly = false) {
         </div>
         ${wrong.length ? `<h3>Look at these again</h3>
         <ul class="sort-fixes">${wrong.map(w => `<li><b>${esc(w)}</b> goes in <b>${esc(wordGroup[w])}</b>. You put it in ${esc(placed[w])}.</li>`).join("")}</ul>` : "<p>Perfect score! 🌟</p>"}
-        ${toReview ? `<button id="sort-redo">Redo the ${toReview} missed</button>` : ""}
-        <button id="sort-again" ${toReview ? 'class="ghost"' : ""}>🔁 Practice again</button>
-        <button id="sort-back" class="ghost">Back to Phonics & Spelling</button>
+        ${end.html}
         ${gameRewardHTML(reward)}
         <details><summary>See every word in its group</summary>
           ${groupNames.map(g => `<p><b>${esc(g)}:</b> ${bank.filter(w => wordGroup[w] === g).map(esc).join(", ") || "none in this round"}</p>`).join("")}
         </details>
       </div>`);
-    if ($("sort-redo")) $("sort-redo").onclick = () => sortGame(list, true);
-    $("sort-again").onclick = () => sortGame(list);
-    $("sort-back").onclick = () => spellingTopic();
+    end.bind();
   }
   render();
 }
@@ -2228,8 +2303,13 @@ function startGrammarSet(set, items = set.items, options = {}) {
   });
 }
 
+function reviewGrammarSet(set) {
+  const ids = new Set(missedItems(`grammar:${set.id}`).map(m => m.id));
+  startGrammarSet(set, set.items.filter(it => ids.has(String(it.id || it.q))), { reviewOnly: true });
+}
+
 function grammarTopic(context = {}) {
-  enterScreen("Grammar", () => grammarTopic(context), topicParents(context));
+  if (!context.foxland) enterScreen("Grammar", () => grammarTopic(context), topicParents(context));
   const explanation = data.grammar.explanation;
   const practiceSets = grammarSets();
   if (!practiceSets.length) return emptyTopic("Grammar");
@@ -2290,12 +2370,7 @@ function grammarTopic(context = {}) {
     b.onclick = () => startGrammarSet(practiceSets[+b.dataset.grammarSet]);
   });
   document.querySelectorAll("button[data-grammar-review]").forEach(b => {
-    b.onclick = () => {
-      const set = practiceSets[+b.dataset.grammarReview];
-      const topicId = `grammar:${set.id}`;
-      const reviewItems = set.items.filter(it => missedItems(topicId).some(m => m.id === String(it.id || it.q)));
-      startGrammarSet(set, reviewItems, { reviewOnly: true });
-    };
+    b.onclick = () => reviewGrammarSet(practiceSets[+b.dataset.grammarReview]);
   });
 }
 
@@ -2573,17 +2648,20 @@ function readPassage(passage, reviewOnly = false) {
     const reward = recordGameCompletion(topicId, pct, correct, total || questions.length, { reviewOnly });
 
     // Show summary at top, scroll to it
+    const end = roundEnd({ activityId: topicId, missed: missedCount(topicId), redo: () => readPassage(passage, true), again: () => readPassage(passage) });
     const summary = document.createElement("div");
     summary.className = "panel";
     summary.id = "reading-summary";
     summary.innerHTML = `
-      <h2>🎉 Score: ${correct} / ${total} (${pct}%)</h2>
+      <h2>${pct >= 80 ? "🎉 " : ""}Score: ${correct} / ${total} (${pct}%)</h2>
       ${unanswered ? `<p class="text-bad">${unanswered} question(s) left blank.</p>` : ""}
       ${shortAnswers ? `<p>${shortAnswers} short answer question(s) showed sample answers${blankShortAnswers ? `; ${blankShortAnswers} were blank` : ""}.</p>` : ""}
+      ${end.html}
+      <p class="hint">Scroll down to see each question with its answer.</p>
       ${gameRewardHTML(reward)}
-      <button onclick="readPassage(window.__currentPassage, window.__currentPassageReviewOnly)">🔁 Try again</button>
     `;
     app.insertBefore(summary, app.firstChild);
+    end.bind();
     summary.scrollIntoView({ behavior: "smooth", block: "start" });
     $("submit-all").disabled = true;
     $("submit-all").style.opacity = "0.5";
@@ -2809,7 +2887,7 @@ function playDialogue(dialogue, reviewOnly = false) {
       choices: q.choices,
       answer: q.answer,
       extra: `<button onclick="window.__replayDialogue()" class="ghost replay">🔊 Replay dialogue</button>`
-    }), { itemId: q => q.q, itemLabel: q => q.q, reviewOnly, parents: [...topicTrail("listen"), { title: dialogue.title, render: () => playDialogue(dialogue, reviewOnly) }] });
+    }), { itemId: q => q.q, itemLabel: q => q.q, reviewOnly, endBack: topicTrail("listen").at(-1), parents: [...topicTrail("listen"), { title: dialogue.title, render: () => playDialogue(dialogue, reviewOnly) }] });
   };
   // Auto-play once on entry
   scheduleScreen(playAll, 300);

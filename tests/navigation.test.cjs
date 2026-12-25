@@ -281,10 +281,7 @@ test('Quest Map, daily mission, and Boss topic buttons lead to their actual scre
   }
   h.run("recordMissed('vocab:definition',{id:fixture.vocabulary.words[0].word,label:'word'}); bossReview()");
   h.buttons().find(b => b.dataset.bossTopic === 'vocab').onclick();
-  h.element('r1').onclick();
-  assert.equal(h.choices().length, 4);
-  h.element('back-btn').onclick();
-  assert.equal(h.run('currentScreen.title'), 'Vocabulary');
+  assert.equal(h.choices().length, 4, 'a Boss topic starts its missed questions directly');
   h.element('back-btn').onclick();
   assert.equal(h.run('currentScreen.title'), 'Boss Review');
 });
@@ -1664,7 +1661,7 @@ test('sort game lets words move until checked, then shows score, corrections and
   assert.match(html, new RegExp(`<b>${words.length - 1}</b> right`));
   assert.match(html, /Look at these again/); assert.match(html, /Redo the 1 missed/);
   const pct = h.run(`readProgress('spell:'+L.id).best`);
-  h.element('sort-redo').onclick();
+  h.element('finish-missed').onclick();
   tap('w', words[0][0]); tap('bin', 0); h.element('sort-check').onclick();
   assert.equal(h.run(`missedCount('spell:'+L.id)`), 0);
   assert.equal(h.run(`readProgress('spell:'+L.id).best`), pct);
@@ -1682,4 +1679,76 @@ test('spelling menu groups every list once, by week, for all tests', () => {
   const html = h.element('app').innerHTML;
   assert.match(html, /Module 3 Week 1<\/h3>[\s\S]*Module 4 Week 2<\/h3>[\s\S]*Mixed review<\/h3>/);
   assert.doesNotMatch(html, /1 mode|\d{4}-\d\d-\d\d/);
+});
+
+// ---------- End-of-round buttons and ways back ----------
+test('every activity opened from Home or Progress goes back there, also after practicing again', () => {
+  for (const make of [midtermHarness, quiz2Harness, finalHarness]) for (const [hub, render] of [['Progress', 'progressScreen()'], ['Home', 'renderHome()']]) {
+    const h = make();
+    const bad = JSON.parse(h.run(`(() => { const bad = [];
+      for (const a of dashActivities()) {
+        ${render}; a.open();
+        if (currentScreen.parents.at(-1).title !== '${hub}') bad.push([a.id, currentScreen.parents.map(p => p.title).join('/')]);
+        currentScreen.render();
+        if (currentScreen.parents.at(-1).title !== '${hub}') bad.push([a.id, 'again']);
+      } return JSON.stringify(bad); })()`));
+    assert.deepEqual(bad, [], hub);
+  }
+});
+
+test('Boss Review starts only the missed items of every activity and returns to Boss Review', () => {
+  const h = finalHarness();
+  const bad = JSON.parse(h.run(`(() => { const bad = [], seen = []; const real = runQuiz;
+    runQuiz = (id, t, items, g, o = {}) => { seen.push([id, items.length, !!o.reviewOnly]); return real(id, t, items, g, o); };
+    for (const a of dashActivities()) {
+      const id = [...a.ids][0]; for (const k of Object.keys(missed)) delete missed[k];
+      recordMissed(a.missId, { id, label: 'x' }); bossReview();
+      const topics = bossTopics(); if (topics.length !== 1 || topics[0].missed !== 1) bad.push([a.id, 'count']);
+      seen.length = 0; topics[0].activities[0].review();
+      if (currentScreen.parents.at(-1).title !== 'Boss Review') bad.push([a.id, 'back']);
+      if (seen.length && (seen[0][0] !== a.missId || seen[0][1] !== 1 || !seen[0][2])) bad.push([a.id, seen[0]]);
+      if (missedCount(a.missId) !== 1) bad.push([a.id, 'lost']);
+    } runQuiz = real; return JSON.stringify(bad); })()`));
+  assert.deepEqual(bad, []);
+  h.run(`for (const k of Object.keys(missed)) delete missed[k]; recordMissed('grammar:main', { id: 'removed-question', label: 'x' }); bossReview()`);
+  assert.match(h.element('app').innerHTML, /Boss Defeated/, 'a removed question cannot block the boss');
+  assert.match(h.element('app').innerHTML, /finish-continue/);
+});
+
+test('a Boss round leads to redo, then the remaining missed questions, then the finish', () => {
+  const h = finalHarness();
+  h.run(`const orig = runQuiz; runQuiz = (id, t, items, g, o) => orig(id, t, items, it => { const q = g(it); window.__right = q.answer; return q; }, o);
+    const G = grammarSets()[0].items, V = data.vocabulary.words;
+    recordMissed('grammar:main', { id: String(G[0].id || G[0].q) }); recordMissed('vocab:word', { id: V[0].word }); bossReview()`);
+  const answer = ok => h.choices().find(b => (b.dataset.idx === String(h.run('window.__right'))) === ok).onclick();
+  h.buttons().find(b => b.dataset.bossTopic === 'grammar').onclick();
+  answer(false); h.element('quiz-next').onclick();
+  let html = h.element('app').innerHTML;
+  assert.match(html, /id="finish-missed">Redo the 1 missed/); assert.match(html, /Back to Boss Review/); assert.doesNotMatch(html, /finish-next/);
+  h.element('finish-missed').onclick(); answer(true); h.flush();
+  assert.match(h.element('app').innerHTML, /Next missed questions \(1 left\)/);
+  h.element('finish-continue').onclick();
+  assert.equal(h.run('currentScreen.title'), 'Boss Review');
+  h.buttons().find(b => b.dataset.bossTopic === 'vocab').onclick(); answer(true); h.flush(); h.flush();
+  assert.match(h.element('app').innerHTML, /Finish Boss Review/);
+  h.element('finish-continue').onclick();
+  assert.match(h.element('app').innerHTML, /Boss Defeated/);
+});
+
+test('a full round ends with the next suggestion, again, and back; an early stop suggests nothing new', () => {
+  const h = finalHarness();
+  h.run(`const orig = runQuiz; runQuiz = (id, t, items, g, o) => orig(id, t, items, it => { const q = g(it); window.__right = q.answer; return q; }, o);
+    const set = grammarSets()[1]; progressScreen(); startGrammarSet(set)`);
+  const right = () => { h.choices().find(b => b.dataset.idx === String(h.run('window.__right'))).onclick(); h.flush(); };
+  right(); h.element('quiz-end').onclick();
+  assert.doesNotMatch(h.element('app').innerHTML, /finish-continue/);
+  h.element('finish-next').onclick();
+  for (let i = 0; i < 80 && /quiz-count/.test(h.element('app').innerHTML); i++) right();
+  const html = h.element('app').innerHTML;
+  assert.match(html, /finish-continue">Next: /); assert.match(html, /finish-next/); assert.match(html, /Back to Progress/);
+  h.element('finish-back').onclick();
+  assert.equal(h.run('currentScreen.title'), 'Progress');
+  h.run(`const W = data.spelling.lists.find(l => l.words); spellingTopic(); spellingListMenu(W); dictation({ ...W, words: W.words.slice(0, 1) })`);
+  h.element('ans').disabled = false; h.element('ans').value = 'zzz'; h.element('f').onsubmit({ preventDefault() {} }); h.element('dict-next').onclick();
+  assert.match(h.element('app').innerHTML, /Redo the 1 missed[\s\S]*Practice again[\s\S]*Back to /);
 });

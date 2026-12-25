@@ -144,6 +144,6 @@ The suite grew from 91 to 95 tests, all passing.
 - Module 3 words are never mixed with Module 4 words as wrong choices in their generated questions; only `final_mixed` does that
 - Old commits still hold the 104 photos. Removing them means rewriting history or making the repo private; the user has not asked for either
 - `raw/` has no copy on GitHub now, so new photos need a separate backup
-- After the tests: one shared set of end-of-round buttons, Back to Progress from a suggested activity, and Boss Review starting the missed questions directly
+- Closed the same day, at the user's request: shared end-of-round buttons, Back to the screen that opened an activity, and Boss Review starting missed questions directly
 - Small items: 12.8px text on Home and badges, the vocabulary buttons' 4.42:1 contrast, the 29px "Open chart full size" link, hard terms such as VCCCV, "quest map" in the reward text, and UTC dates in saved scores
 - Not yet checked on a real iPad

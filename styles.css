@@ -1275,3 +1275,6 @@ button.list-button:hover { background: var(--warm-hover); border-color: var(--pr
 
 .draft-note { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; margin: 12px 0; padding: 10px 16px; background: var(--info-bg); color: var(--info-ink); border: 2px solid var(--info-line); border-radius: 12px; }
 .draft-note p, .draft-note button { margin: 0; }
+
+.round-end { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+.round-end button { margin: 0; text-align: left; }

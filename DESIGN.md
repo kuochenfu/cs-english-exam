@@ -175,6 +175,7 @@ Rounded corners everywhere, on one scale: 6px marks, 10px chips and inputs, 12px
 - **Progress dashboard:** four stat tiles, up to three next-step buttons, then one stacked bar per topic (`--good-line`, `--level-mid`, `--bad-line`, `--border` for not tried) with 2px gaps. Marks always come with a glyph, a count and a legend. The 14-day chart uses one color (`--info-ink-soft`) with a hover/focus tooltip. `--level-mid` is for marks only, never text.
 - **Next-test strip:** first on the FoxLand home; white with a `--primary` border and the screen's one primary button above the missions.
 - **List button:** white card button with a title, a type line and a result line. Use it for long practice menus; keep filled buttons for the main action.
+- **Round end:** `.round-end` sits right under the score, before rewards: one filled button for the best next step, then ghost buttons.
 - **Anchor chart:** poster figure, guide grid, steps, dashed tip box, worked examples, and a green "Try it yourself" box.
 
 ## Do's and Don'ts
