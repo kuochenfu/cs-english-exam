@@ -31,7 +31,7 @@ Build date: 2026-12-24, one session. Tests: 12/29 to 1/6 (Module 3 Weeks 1-3 and
 
 ## Still open
 
-- Grammar Review Quizzes 10-11 (pp. 103-104). The Lesson 11-12 pages arrived on 2026-12-25 and corrected the inferred scope: the book teaches be / get + adjective, not linking verbs, and adverbs that modify adjectives and adverbs
+- Closed: the Lesson 11-12 pages and Grammar Review Quizzes 10-11 arrived on 2026-12-25 and corrected the inferred scope: the book teaches be / get + adjective, not linking verbs, and adverbs that modify adjectives and adverbs
 - Module 4 homework, Know-It, Show-It pp. 72, 75, 79, 82, and the story texts for the oral test
 - Badge art of its own (the 23 word and reading pictures were added on 2026-12-25)
 - Module 3 words are never mixed with Module 4 words as wrong choices in their generated questions; only `final_mixed` does that

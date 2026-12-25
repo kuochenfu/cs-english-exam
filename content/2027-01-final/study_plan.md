@@ -63,7 +63,7 @@ Two reviewers (reading/listening; vocabulary/spelling/grammar) read every new it
 
 ## Missing reference material
 
-1. ~~My Next Grammar Lessons 11-12 pages~~ — received 2026-12-25 (`grammar.md`). Still missing: Grammar Review Quizzes 10-11 (pp. 103-104)
+1. ~~My Next Grammar Lessons 11-12 pages~~ — received 2026-12-25 (`grammar.md`). Grammar Review Quizzes 10-11 (pp. 103-104) arrived the same day (`mng-review-quiz10`, `mng-review-quiz11`)
 2. Module 4 homework folder and Notes NB pages
 3. Know-It, Show-It pp. 72, 75, 79, 82 (and the Module 3 pages)
 4. Into Reading texts or story summaries, for the oral test

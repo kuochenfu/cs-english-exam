@@ -1261,6 +1261,363 @@
       ]
     },
     {
+      "id": "mng-review-quiz10",
+      "title": "My Next Grammar Review Quiz 10 (p. 103)",
+      "description": "The cumulative review quiz taken before Lesson 11: modal verbs, will / be going to, past tense, and present tenses (Lessons 4-10).",
+      "items": [
+        {
+          "id": "rq10-01",
+          "q": "He ____ go back. He couldn't stay here.",
+          "choices": [
+            "must",
+            "had to"
+          ],
+          "answer": 1,
+          "use": "circle the correct word"
+        },
+        {
+          "id": "rq10-02",
+          "q": "You ____ worry about me. I'm OK.",
+          "choices": [
+            "don't have to",
+            "can't"
+          ],
+          "answer": 0,
+          "use": "circle the correct word"
+        },
+        {
+          "id": "rq10-03",
+          "q": "You ____ play at the park. The park is closed.",
+          "choices": [
+            "may not",
+            "should"
+          ],
+          "answer": 0,
+          "use": "circle the correct word"
+        },
+        {
+          "id": "rq10-04",
+          "q": "I ____ stay up late tonight. I have school tomorrow.",
+          "choices": [
+            "shouldn't",
+            "had to"
+          ],
+          "answer": 0,
+          "use": "circle the correct word"
+        },
+        {
+          "id": "rq10-05",
+          "q": "Jane ____ read when she was four.",
+          "choices": [
+            "can",
+            "could"
+          ],
+          "answer": 1,
+          "use": "circle the correct word"
+        },
+        {
+          "id": "rq10-06",
+          "q": "(take, affirmative) Tom is ____ an exam tomorrow.",
+          "choices": [
+            "going take",
+            "going to take",
+            "go to take",
+            "going to takes"
+          ],
+          "answer": 1,
+          "use": "verb form"
+        },
+        {
+          "id": "rq10-07",
+          "q": "(go, negative) Mary ____ to Mexico next month.",
+          "choices": [
+            "doesn't going to go",
+            "isn't going to go",
+            "aren't going to go",
+            "isn't going to goes"
+          ],
+          "answer": 1,
+          "use": "verb form"
+        },
+        {
+          "id": "rq10-08",
+          "q": "(buy, affirmative) They ____ new shoes yesterday.",
+          "choices": [
+            "buyed",
+            "buy",
+            "are buying",
+            "bought"
+          ],
+          "answer": 3,
+          "use": "verb form"
+        },
+        {
+          "id": "rq10-09",
+          "q": "(eat, affirmative) We ____ Mexican food for dinner yesterday.",
+          "choices": [
+            "eat",
+            "eaten",
+            "ate",
+            "eated"
+          ],
+          "answer": 2,
+          "use": "verb form"
+        },
+        {
+          "id": "rq10-10",
+          "q": "(brush, question) ____ he ____ his teeth three times a day?",
+          "choices": [
+            "Does / brush",
+            "Do / brush",
+            "Does / brushes",
+            "Is / brush"
+          ],
+          "answer": 0,
+          "use": "verb form"
+        },
+        {
+          "id": "rq10-11",
+          "q": "Did you ____ your room yesterday?",
+          "choices": [
+            "clean",
+            "is cleaning",
+            "cleaned"
+          ],
+          "answer": 0,
+          "use": "circle the correct word"
+        },
+        {
+          "id": "rq10-12",
+          "q": "We ____ badminton right now.",
+          "choices": [
+            "played",
+            "play",
+            "are playing"
+          ],
+          "answer": 2,
+          "use": "circle the correct word"
+        },
+        {
+          "id": "rq10-13",
+          "q": "We ____ to write letters to our grandparents.",
+          "choices": [
+            "are going",
+            "should",
+            "will"
+          ],
+          "answer": 0,
+          "use": "circle the correct word"
+        },
+        {
+          "id": "rq10-14",
+          "q": "My dad ____ at work yesterday afternoon.",
+          "choices": [
+            "is",
+            "was",
+            "were"
+          ],
+          "answer": 1,
+          "use": "circle the correct word"
+        },
+        {
+          "id": "rq10-15",
+          "q": "Our uncle ____ visit us tomorrow afternoon.",
+          "choices": [
+            "will",
+            "doesn't",
+            "is going"
+          ],
+          "answer": 0,
+          "use": "circle the correct word"
+        }
+      ]
+    },
+    {
+      "id": "mng-review-quiz11",
+      "title": "My Next Grammar Review Quiz 11 (p. 104)",
+      "description": "The cumulative review quiz taken before Lesson 12: verb forms, Lesson 11 adjectives, and find the mistake (Lessons 5-11).",
+      "items": [
+        {
+          "id": "rq11-01",
+          "q": "(send, affirmative) She is ____ a package at the post office tomorrow.",
+          "choices": [
+            "go to send",
+            "going to send",
+            "going send",
+            "going to sends"
+          ],
+          "answer": 1,
+          "use": "verb form"
+        },
+        {
+          "id": "rq11-02",
+          "q": "(ride, affirmative) My dad usually ____ his bike to work.",
+          "choices": [
+            "riding",
+            "ride",
+            "rides",
+            "is ride"
+          ],
+          "answer": 2,
+          "use": "verb form"
+        },
+        {
+          "id": "rq11-03",
+          "q": "(read, negative) I ____ a comic book yesterday.",
+          "choices": [
+            "didn't read",
+            "don't read",
+            "didn't readed",
+            "wasn't read"
+          ],
+          "answer": 0,
+          "use": "verb form"
+        },
+        {
+          "id": "rq11-04",
+          "q": "(study, question) ____ you ____ hard for the exam yesterday?",
+          "choices": [
+            "Do / study",
+            "Were / study",
+            "Did / studied",
+            "Did / study"
+          ],
+          "answer": 3,
+          "use": "verb form"
+        },
+        {
+          "id": "rq11-05",
+          "q": "(drive, negative) He ____ his truck at the moment.",
+          "choices": [
+            "isn't drive",
+            "doesn't drive",
+            "isn't driving",
+            "aren't driving"
+          ],
+          "answer": 2,
+          "use": "verb form"
+        },
+        {
+          "id": "rq11-06",
+          "q": "We didn't go to the park yesterday. My dad was ____.",
+          "choices": [
+            "busy",
+            "favorite",
+            "delicious"
+          ],
+          "answer": 0,
+          "use": "choose the word"
+        },
+        {
+          "id": "rq11-07",
+          "q": "It was a ____ dinner. Thank you.",
+          "choices": [
+            "busy",
+            "delicious",
+            "famous"
+          ],
+          "answer": 1,
+          "use": "choose the word"
+        },
+        {
+          "id": "rq11-08",
+          "q": "My dogs eat well, and they are very ____.",
+          "choices": [
+            "cold",
+            "famous",
+            "favorite",
+            "healthy"
+          ],
+          "answer": 3,
+          "use": "choose the word"
+        },
+        {
+          "id": "rq11-09",
+          "q": "I like blue. What's your ____ color?",
+          "choices": [
+            "busy",
+            "favorite",
+            "healthy",
+            "delicious"
+          ],
+          "answer": 1,
+          "use": "choose the word"
+        },
+        {
+          "id": "rq11-10",
+          "q": "He's ____. Everyone knows him.",
+          "choices": [
+            "famous",
+            "favorite",
+            "delicious",
+            "cold"
+          ],
+          "answer": 0,
+          "use": "choose the word"
+        },
+        {
+          "id": "rq11-11",
+          "q": "Find the mistake: I can't ski when I was six.",
+          "choices": [
+            "ski → skied",
+            "can't → couldn't",
+            "was → am",
+            "No Mistake"
+          ],
+          "answer": 1,
+          "use": "find the mistake"
+        },
+        {
+          "id": "rq11-12",
+          "q": "Find the mistake: They have to go to sleep early yesterday.",
+          "choices": [
+            "early → earlily",
+            "have → had",
+            "go → went",
+            "No Mistake"
+          ],
+          "answer": 1,
+          "use": "find the mistake"
+        },
+        {
+          "id": "rq11-13",
+          "q": "Find the mistake: You should brush your teeth after eating.",
+          "choices": [
+            "eating → eat",
+            "brush → brushes",
+            "teeth → tooths",
+            "No Mistake"
+          ],
+          "answer": 3,
+          "use": "find the mistake"
+        },
+        {
+          "id": "rq11-14",
+          "q": "Find the mistake: They don't be at home tomorrow.",
+          "choices": [
+            "be → are",
+            "don't → won't",
+            "don't → didn't",
+            "No Mistake"
+          ],
+          "answer": 1,
+          "use": "find the mistake"
+        },
+        {
+          "id": "rq11-15",
+          "q": "Find the mistake: Can you fly a kite last year?",
+          "choices": [
+            "Can → Could",
+            "you → your",
+            "fly → flew",
+            "No Mistake"
+          ],
+          "answer": 0,
+          "use": "find the mistake"
+        }
+      ]
+    },
+    {
       "id": "l11-adjectives",
       "title": "Lesson 11 — More Practice: Adjectives",
       "description": "New questions on the textbook rules: adjective + noun, be / get + adjective, opposites, word order, and error spotting.",
