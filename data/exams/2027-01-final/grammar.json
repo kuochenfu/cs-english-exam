@@ -3,12 +3,12 @@
   "intro": "Final grammar: adjectives and adverbs.",
   "explanation": {
     "title": "Adjectives and Adverbs Quick Guide",
-    "intro": "期末考文法範圍是 My Next Grammar 第 11 課 Adjectives（形容詞）和第 12 課 Adverbs（副詞）。先問自己：這個字在形容「名詞」還是「動詞」？形容名詞用形容詞，形容動詞用副詞。",
+    "intro": "期末考文法範圍是 My Next Grammar 第 11 課 Adjectives（形容詞）和第 12 課 Adverbs（副詞）。先問自己：這個字在形容「名詞」還是「動詞」？形容名詞用形容詞；形容動詞、形容詞或其他副詞，用副詞。",
     "cards": [
       {
         "term": "L11 Adjective + Noun",
-        "formula": "adjective + noun · a tired horse · two red boots",
-        "meaning": "形容詞描述名詞，放在名詞前面。英文的形容詞沒有複數，不能加 s（two red boots，不是 reds）。",
+        "formula": "adjective + noun · a sleepy cat · three blue hats",
+        "meaning": "形容詞描述名詞，放在名詞前面。英文的形容詞沒有複數，不能加 s（three blue hats，不是 blues）。",
         "examples": [
           "The clever girl solved a difficult puzzle."
         ],
@@ -19,27 +19,27 @@
         ]
       },
       {
-        "term": "L11 Be Verb + Adjective",
-        "formula": "subject + be + adjective · The streets were wet.",
-        "meaning": "形容詞也可以放在 be 動詞後面，描述主詞。",
+        "term": "L11 Be / Get + Adjective",
+        "formula": "be + adjective = state · get + adjective = change",
+        "meaning": "形容詞可以放在 be 動詞或 get 後面，描述主詞。be 表示「狀態」，get 表示「變化」（變得…）。兩個後面都用形容詞，不用副詞。",
         "examples": [
-          "The desert is dry.",
-          "The children were hungry."
+          "The streets were wet.",
+          "The streets are getting wet."
         ],
         "verbs": [
           "is",
-          "are",
-          "was",
-          "were"
+          "were",
+          "is getting",
+          "got"
         ]
       },
       {
-        "term": "L11 Linking Verbs + Adjective",
+        "term": "延伸 Linking Verbs + Adjective",
         "formula": "look · smell · taste · feel · sound · become · seem + adjective",
-        "meaning": "這些動詞後面如果是在描述主詞，要用形容詞，不用副詞。但是 look at 是動作，要用副詞：She looked angrily at the class.",
+        "meaning": "課本這兩課沒有教，但春季複習單考過。這些動詞後面如果是在描述主詞，要用形容詞，不用副詞。但是 look at 是動作，要用副詞：He looked nervously at the dog.",
         "examples": [
-          "The bread smells delicious.",
-          "The bridge looks dangerous."
+          "The tea tastes sweet.",
+          "The sky looks gray."
         ],
         "verbs": [
           "look",
@@ -51,7 +51,7 @@
       {
         "term": "L12 Verb + Adverb",
         "formula": "verb + adverb · verb + object + adverb · She reads Chinese easily.",
-        "meaning": "副詞描述動詞，告訴我們「怎麼做」。有受詞時，副詞通常放在受詞後面，不能插在動詞和受詞中間。有些副詞也可以放在動詞前面。",
+        "meaning": "副詞可以描述動詞，告訴我們「怎麼做」。有受詞時，副詞通常放在受詞後面，不能插在動詞和受詞中間。有些副詞也可以放在動詞前面。",
         "examples": [
           "He closed the door quietly.",
           "He quietly closed the door."
@@ -63,11 +63,26 @@
         ]
       },
       {
+        "term": "L12 Adverb + Adjective / Adverb",
+        "formula": "really / very / so / too + adjective · really / very / so / too + adverb",
+        "meaning": "副詞也可以修飾形容詞或另一個副詞，這時要放在它的前面。課本會問 What does the adverb modify?，請找出它在加強哪一個字。",
+        "examples": [
+          "This room is very cold.",
+          "The turtle walks so slowly."
+        ],
+        "verbs": [
+          "really",
+          "very",
+          "so",
+          "too"
+        ]
+      },
+      {
         "term": "L12 -ly Spelling",
         "formula": "quick → quickly · careful → carefully · happy → happily (y → i) · gentle → gently (le → ly)",
         "meaning": "大部分形容詞加 -ly。子音＋y 結尾：去 y 加 ily。子音＋le 結尾：去 e 加 y。careful 本來就有一個 l，加 ly 變兩個 l。",
         "examples": [
-          "The rain fell heavily.",
+          "The snow melted quickly.",
           "The boys played noisily."
         ],
         "verbs": [
@@ -78,17 +93,18 @@
       },
       {
         "term": "L12 Special Adverbs",
-        "formula": "good → well · fast → fast · hard → hard · late → late",
+        "formula": "good → well · early → early · late → late · fast → fast · hard → hard",
         "meaning": "這幾個字不能直接加 -ly。hardly 是「幾乎不」，lately 是「最近」，意思完全不同。",
         "examples": [
           "Leo swims well.",
-          "They worked hard all day."
+          "We studied hard last night."
         ],
         "verbs": [
           "well",
+          "early",
+          "late",
           "fast",
-          "hard",
-          "late"
+          "hard"
         ]
       },
       {
@@ -96,7 +112,7 @@
         "formula": "friendly · lovely · lonely · silly = adjectives",
         "meaning": "有些字結尾是 -ly 卻是形容詞，因為它們描述名詞。",
         "examples": [
-          "The friendly farmer waved."
+          "My friendly neighbor waved."
         ],
         "verbs": [
           "friendly",
@@ -106,7 +122,7 @@
       }
     ],
     "tips": [
-      "先找空格在形容誰：名詞 → 形容詞；動詞 → 副詞。",
+      "先找空格在形容誰：名詞 → 形容詞；動詞、形容詞、副詞 → 副詞。",
       "看到 look, smell, taste, feel, sound，先問：是在描述主詞的樣子，還是在描述動作？",
       "標示題（underline and label）要看清楚句子裡可能沒有副詞，也可能有兩個形容詞。"
     ]
@@ -114,9 +130,1140 @@
   "items": [],
   "practiceSets": [
     {
+      "id": "mng-l11-book",
+      "title": "My Next Grammar Lesson 11 — Textbook Practice 1 (pp. 44-45)",
+      "description": "The textbook exercises: choose the adjective, opposites, be / get + adjective, and matching.",
+      "items": [
+        {
+          "id": "mng11a-01",
+          "q": "He is a ____ student. Everyone likes him.",
+          "choices": [
+            "dark",
+            "popular",
+            "fresh",
+            "sharp"
+          ],
+          "answer": 1,
+          "use": "choose the word"
+        },
+        {
+          "id": "mng11a-02",
+          "q": "You should eat ____ vegetables every day.",
+          "choices": [
+            "fresh",
+            "dark",
+            "friendly",
+            "sharp"
+          ],
+          "answer": 0,
+          "use": "choose the word"
+        },
+        {
+          "id": "mng11a-03",
+          "q": "My mom will bake a ____ cake. It's my birthday!",
+          "choices": [
+            "friendly",
+            "special",
+            "sharp",
+            "dark"
+          ],
+          "answer": 1,
+          "use": "choose the word"
+        },
+        {
+          "id": "mng11a-04",
+          "q": "Max is a ____ dog. He likes playing with people.",
+          "choices": [
+            "friendly",
+            "dark",
+            "fresh",
+            "sharp"
+          ],
+          "answer": 0,
+          "use": "choose the word"
+        },
+        {
+          "id": "mng11a-05",
+          "q": "The knife is ____. Be careful!",
+          "choices": [
+            "popular",
+            "friendly",
+            "fresh",
+            "sharp"
+          ],
+          "answer": 3,
+          "use": "choose the word"
+        },
+        {
+          "id": "mng11a-06",
+          "q": "It's ____ in here. Let's turn on the lights.",
+          "choices": [
+            "sharp",
+            "popular",
+            "dark",
+            "friendly"
+          ],
+          "answer": 2,
+          "use": "choose the word"
+        },
+        {
+          "id": "mng11a-07",
+          "q": "Write the opposite adjective: <b>sweet</b>",
+          "choices": [
+            "easy",
+            "ugly",
+            "bitter",
+            "expensive"
+          ],
+          "answer": 2,
+          "use": "opposites"
+        },
+        {
+          "id": "mng11a-08",
+          "q": "Write the opposite adjective: <b>lazy</b>",
+          "choices": [
+            "difficult",
+            "dangerous",
+            "cheap",
+            "diligent"
+          ],
+          "answer": 3,
+          "use": "opposites"
+        },
+        {
+          "id": "mng11a-09",
+          "q": "Write the opposite adjective: <b>safe</b>",
+          "choices": [
+            "bitter",
+            "dangerous",
+            "beautiful",
+            "diligent"
+          ],
+          "answer": 1,
+          "use": "opposites"
+        },
+        {
+          "id": "mng11a-10",
+          "q": "Write the opposite adjective: <b>ugly</b>",
+          "choices": [
+            "beautiful",
+            "sweet",
+            "expensive",
+            "safe"
+          ],
+          "answer": 0,
+          "use": "opposites"
+        },
+        {
+          "id": "mng11a-11",
+          "q": "Write the opposite adjective: <b>easy</b>",
+          "choices": [
+            "cheap",
+            "difficult",
+            "lazy",
+            "dangerous"
+          ],
+          "answer": 1,
+          "use": "opposites"
+        },
+        {
+          "id": "mng11a-12",
+          "q": "Write the opposite adjective: <b>cheap</b>",
+          "choices": [
+            "diligent",
+            "bitter",
+            "expensive",
+            "difficult"
+          ],
+          "answer": 2,
+          "use": "opposites"
+        },
+        {
+          "id": "mng11a-13",
+          "q": "I couldn't buy the tickets. They were ____.",
+          "choices": [
+            "expensive",
+            "cheap"
+          ],
+          "answer": 0,
+          "use": "choose the word"
+        },
+        {
+          "id": "mng11a-14",
+          "q": "The exam was ____. I didn't get a good grade.",
+          "choices": [
+            "easy",
+            "difficult"
+          ],
+          "answer": 1,
+          "use": "choose the word"
+        },
+        {
+          "id": "mng11a-15",
+          "q": "Bella is a popular actress. She is getting ____.",
+          "choices": [
+            "kind",
+            "famous"
+          ],
+          "answer": 1,
+          "use": "choose the word"
+        },
+        {
+          "id": "mng11a-16",
+          "q": "The story is getting ____. I want to read more.",
+          "choices": [
+            "interesting",
+            "free"
+          ],
+          "answer": 0,
+          "use": "choose the word"
+        },
+        {
+          "id": "mng11a-17",
+          "q": "This meeting is ____. You must come.",
+          "choices": [
+            "important",
+            "favorite"
+          ],
+          "answer": 0,
+          "use": "choose the word"
+        },
+        {
+          "id": "mng11a-18",
+          "q": "Everything will be OK. Don't get ____.",
+          "choices": [
+            "free",
+            "nervous"
+          ],
+          "answer": 1,
+          "use": "choose the word"
+        },
+        {
+          "id": "mng11a-19",
+          "q": "They work hard every day. They are ____.",
+          "choices": [
+            "diligent",
+            "lazy"
+          ],
+          "answer": 0,
+          "use": "choose the word"
+        },
+        {
+          "id": "mng11a-20",
+          "q": "Drive slowly. The road is getting ____.",
+          "choices": [
+            "safe",
+            "dangerous"
+          ],
+          "answer": 1,
+          "use": "choose the word"
+        },
+        {
+          "id": "mng11a-21",
+          "q": "Which sentence matches? \"The knife is sharp.\"",
+          "choices": [
+            "We had a good time.",
+            "You can trust him.",
+            "Be careful!",
+            "The teacher got angry."
+          ],
+          "answer": 2,
+          "use": "match"
+        },
+        {
+          "id": "mng11a-22",
+          "q": "Which sentence matches? \"The trip was wonderful.\"",
+          "choices": [
+            "The teacher got angry.",
+            "We had a good time.",
+            "Be careful!",
+            "She gets tired easily."
+          ],
+          "answer": 1,
+          "use": "match"
+        },
+        {
+          "id": "mng11a-23",
+          "q": "Which sentence matches? \"The students were late.\"",
+          "choices": [
+            "You can trust him.",
+            "We had a good time.",
+            "She gets tired easily.",
+            "The teacher got angry."
+          ],
+          "answer": 3,
+          "use": "match"
+        },
+        {
+          "id": "mng11a-24",
+          "q": "Which sentence matches? \"Mary is not healthy.\"",
+          "choices": [
+            "The teacher got angry.",
+            "She gets tired easily.",
+            "You can trust him.",
+            "We had a good time."
+          ],
+          "answer": 1,
+          "use": "match"
+        },
+        {
+          "id": "mng11a-25",
+          "q": "Which sentence matches? \"Sam is honest.\"",
+          "choices": [
+            "She gets tired easily.",
+            "Let's go home.",
+            "You can trust him.",
+            "Be careful!"
+          ],
+          "answer": 2,
+          "use": "match"
+        },
+        {
+          "id": "mng11a-26",
+          "q": "Which sentence matches? \"It is getting dark.\"",
+          "choices": [
+            "Let's go home.",
+            "She gets tired easily.",
+            "We had a good time.",
+            "You can trust him."
+          ],
+          "answer": 0,
+          "use": "match"
+        }
+      ]
+    },
+    {
+      "id": "mng-l11-practice",
+      "title": "My Next Grammar Lesson 11 — Textbook Practice 2 (pp. 46-47)",
+      "description": "Grammar Practice and Grammar in Context, with The Fox in the Desert.",
+      "items": [
+        {
+          "id": "mng11b-01",
+          "q": "The restaurant was ____. There were many people there all day.",
+          "choices": [
+            "bored",
+            "bitter",
+            "favorite",
+            "busy"
+          ],
+          "answer": 3,
+          "use": "choose the word"
+        },
+        {
+          "id": "mng11b-02",
+          "q": "Green is my ____ color. I like wearing green clothes.",
+          "choices": [
+            "lazy",
+            "favorite",
+            "bored",
+            "busy"
+          ],
+          "answer": 1,
+          "use": "choose the word"
+        },
+        {
+          "id": "mng11b-03",
+          "q": "This game isn't very fun. I'm getting ____.",
+          "choices": [
+            "bitter",
+            "favorite",
+            "bored",
+            "delicious"
+          ],
+          "answer": 2,
+          "use": "choose the word"
+        },
+        {
+          "id": "mng11b-04",
+          "q": "Tim doesn't do his homework these days. He is getting ____.",
+          "choices": [
+            "lazy",
+            "bitter",
+            "favorite",
+            "delicious"
+          ],
+          "answer": 0,
+          "use": "choose the word"
+        },
+        {
+          "id": "mng11b-05",
+          "q": "No one can hurt you. You're ____ here.",
+          "choices": [
+            "bitter",
+            "favorite",
+            "safe",
+            "delicious"
+          ],
+          "answer": 2,
+          "use": "choose the word"
+        },
+        {
+          "id": "mng11b-06",
+          "q": "I don't want to take this medicine. It's ____.",
+          "choices": [
+            "lazy",
+            "bitter",
+            "bored",
+            "busy"
+          ],
+          "answer": 1,
+          "use": "choose the word"
+        },
+        {
+          "id": "mng11b-07",
+          "q": "We all enjoyed the meal. The food was ____.",
+          "choices": [
+            "delicious",
+            "bitter",
+            "lazy",
+            "bored"
+          ],
+          "answer": 0,
+          "use": "choose the word"
+        },
+        {
+          "id": "mng11b-08",
+          "q": "Look at the butterfly. It has ____ wings.",
+          "choices": [
+            "lazy",
+            "bored",
+            "busy",
+            "beautiful"
+          ],
+          "answer": 3,
+          "use": "choose the word"
+        },
+        {
+          "id": "mng11b-09",
+          "q": "Which sentence matches? \"Kate likes sweet things.\"",
+          "choices": [
+            "Winter is coming.",
+            "It is square.",
+            "She likes helping people.",
+            "She likes candy."
+          ],
+          "answer": 3,
+          "use": "match"
+        },
+        {
+          "id": "mng11b-10",
+          "q": "Which sentence matches? \"It's not a cheap bike.\"",
+          "choices": [
+            "It is very expensive.",
+            "They're smart animals.",
+            "It is square.",
+            "Winter is coming."
+          ],
+          "answer": 0,
+          "use": "match"
+        },
+        {
+          "id": "mng11b-11",
+          "q": "Which sentence matches? \"Math is getting difficult.\"",
+          "choices": [
+            "It is square.",
+            "Winter is coming.",
+            "I need help with math.",
+            "She likes candy."
+          ],
+          "answer": 2,
+          "use": "match"
+        },
+        {
+          "id": "mng11b-12",
+          "q": "Which sentence matches? \"Dolphins are intelligent.\"",
+          "choices": [
+            "I need help with math.",
+            "They're smart animals.",
+            "It is very expensive.",
+            "She likes candy."
+          ],
+          "answer": 1,
+          "use": "match"
+        },
+        {
+          "id": "mng11b-13",
+          "q": "Which sentence matches? \"The clock isn't round.\"",
+          "choices": [
+            "She likes candy.",
+            "It is very expensive.",
+            "It is square.",
+            "Winter is coming."
+          ],
+          "answer": 2,
+          "use": "match"
+        },
+        {
+          "id": "mng11b-14",
+          "q": "Which sentence matches? \"The test is tomorrow.\"",
+          "choices": [
+            "Winter is coming.",
+            "It is square.",
+            "She likes candy.",
+            "I'm getting nervous."
+          ],
+          "answer": 3,
+          "use": "match"
+        },
+        {
+          "id": "mng11b-15",
+          "q": "Which sentence matches? \"Helen is kind.\"",
+          "choices": [
+            "She likes candy.",
+            "She likes helping people.",
+            "Winter is coming.",
+            "It is very expensive."
+          ],
+          "answer": 1,
+          "use": "match"
+        },
+        {
+          "id": "mng11b-16",
+          "q": "Which sentence matches? \"It's getting cold.\"",
+          "choices": [
+            "Winter is coming.",
+            "She likes candy.",
+            "It is square.",
+            "I need help with math."
+          ],
+          "answer": 0,
+          "use": "match"
+        },
+        {
+          "id": "mng11b-17",
+          "q": "A desert is a very ____ place.",
+          "choices": [
+            "dry",
+            "active",
+            "wet"
+          ],
+          "answer": 0,
+          "use": "The Fox in the Desert"
+        },
+        {
+          "id": "mng11b-18",
+          "q": "In the desert, it gets really ____ during the day.",
+          "choices": [
+            "hot",
+            "cold",
+            "enormous",
+            "active"
+          ],
+          "answer": 0,
+          "use": "The Fox in the Desert"
+        },
+        {
+          "id": "mng11b-19",
+          "q": "In the desert, it gets very ____ at night.",
+          "choices": [
+            "hot",
+            "cold",
+            "amazing",
+            "enormous"
+          ],
+          "answer": 1,
+          "use": "The Fox in the Desert"
+        },
+        {
+          "id": "mng11b-20",
+          "q": "Not many people live in the desert, but ____ animals live there.",
+          "choices": [
+            "cold",
+            "dry",
+            "amazing",
+            "hot"
+          ],
+          "answer": 2,
+          "use": "The Fox in the Desert"
+        },
+        {
+          "id": "mng11b-21",
+          "q": "The desert fox weighs only about one kilogram. Its ears are ____, and it has a big, long tail.",
+          "choices": [
+            "active",
+            "cold",
+            "dry",
+            "enormous"
+          ],
+          "answer": 3,
+          "use": "The Fox in the Desert"
+        },
+        {
+          "id": "mng11b-22",
+          "q": "The fox is ____ at night. It can live without water for a long time.",
+          "choices": [
+            "hot",
+            "active",
+            "dry",
+            "enormous"
+          ],
+          "answer": 1,
+          "use": "The Fox in the Desert"
+        }
+      ]
+    },
+    {
+      "id": "mng-l12-book",
+      "title": "My Next Grammar Lesson 12 — Textbook Practice 1 (pp. 48-49)",
+      "description": "The textbook exercises: what the adverb modifies, -ly spelling, and adjective or adverb.",
+      "items": [
+        {
+          "id": "mng12a-01",
+          "q": "What does the adverb in bold modify? \"You should go to bed <b>early</b> tonight.\"",
+          "choices": [
+            "go (verb)",
+            "tonight (adverb)",
+            "bed (noun)"
+          ],
+          "answer": 0,
+          "use": "what it modifies"
+        },
+        {
+          "id": "mng12a-02",
+          "q": "What does the adverb in bold modify? \"He was <b>so</b> happy to win the race.\"",
+          "choices": [
+            "was (verb)",
+            "win (verb)",
+            "happy (adjective)"
+          ],
+          "answer": 2,
+          "use": "what it modifies"
+        },
+        {
+          "id": "mng12a-03",
+          "q": "What does the adverb in bold modify? \"They played the drums <b>loudly</b>.\"",
+          "choices": [
+            "They (pronoun)",
+            "drums (noun)",
+            "played (verb)"
+          ],
+          "answer": 2,
+          "use": "what it modifies"
+        },
+        {
+          "id": "mng12a-04",
+          "q": "What does the adverb in bold modify? \"We studied <b>really</b> hard for the exam.\"",
+          "choices": [
+            "hard (adverb)",
+            "studied (verb)",
+            "exam (noun)"
+          ],
+          "answer": 0,
+          "use": "what it modifies"
+        },
+        {
+          "id": "mng12a-05",
+          "q": "What does the adverb in bold modify? \"Who can speak Spanish <b>well</b>?\"",
+          "choices": [
+            "speak (verb)",
+            "Who (pronoun)",
+            "Spanish (noun)"
+          ],
+          "answer": 0,
+          "use": "what it modifies"
+        },
+        {
+          "id": "mng12a-06",
+          "q": "What does the adverb in bold modify? \"Slow down! You're walking <b>too</b> fast.\"",
+          "choices": [
+            "walking (verb)",
+            "fast (adverb)",
+            "Slow (verb)"
+          ],
+          "answer": 1,
+          "use": "what it modifies"
+        },
+        {
+          "id": "mng12a-07",
+          "q": "What does the adverb in bold modify? \"They solved the puzzle <b>easily</b>.\"",
+          "choices": [
+            "puzzle (noun)",
+            "solved (verb)",
+            "They (pronoun)"
+          ],
+          "answer": 1,
+          "use": "what it modifies"
+        },
+        {
+          "id": "mng12a-08",
+          "q": "What does the adverb in bold modify? \"This snowboard is <b>very</b> expensive.\"",
+          "choices": [
+            "expensive (adjective)",
+            "snowboard (noun)",
+            "is (verb)"
+          ],
+          "answer": 0,
+          "use": "what it modifies"
+        },
+        {
+          "id": "mng12a-09",
+          "q": "What does the adverb in bold modify? \"She answered the question <b>honestly</b>.\"",
+          "choices": [
+            "answered (verb)",
+            "question (noun)",
+            "She (pronoun)"
+          ],
+          "answer": 0,
+          "use": "what it modifies"
+        },
+        {
+          "id": "mng12a-10",
+          "q": "What does the adverb in bold modify? \"They were <b>really</b> excited last night.\"",
+          "choices": [
+            "were (verb)",
+            "night (noun)",
+            "excited (adjective)"
+          ],
+          "answer": 2,
+          "use": "what it modifies"
+        },
+        {
+          "id": "mng12a-11",
+          "q": "Write the adverb: <b>safe</b>",
+          "choices": [
+            "safelly",
+            "safily",
+            "safely",
+            "safly"
+          ],
+          "answer": 2,
+          "use": "write the adverb"
+        },
+        {
+          "id": "mng12a-12",
+          "q": "Write the adverb: <b>simple</b>",
+          "choices": [
+            "simpley",
+            "simply",
+            "simplely",
+            "simplily"
+          ],
+          "answer": 1,
+          "use": "write the adverb"
+        },
+        {
+          "id": "mng12a-13",
+          "q": "Write the adverb: <b>lazy</b>",
+          "choices": [
+            "lazly",
+            "lazely",
+            "lazyly",
+            "lazily"
+          ],
+          "answer": 3,
+          "use": "write the adverb"
+        },
+        {
+          "id": "mng12a-14",
+          "q": "Write the adverb: <b>good</b>",
+          "choices": [
+            "well",
+            "goodly",
+            "welly",
+            "goodily"
+          ],
+          "answer": 0,
+          "use": "write the adverb"
+        },
+        {
+          "id": "mng12a-15",
+          "q": "Write the adverb: <b>excited</b>",
+          "choices": [
+            "excitly",
+            "excitedily",
+            "excitedly",
+            "exciteddly"
+          ],
+          "answer": 2,
+          "use": "write the adverb"
+        },
+        {
+          "id": "mng12a-16",
+          "q": "Write the adverb: <b>angry</b>",
+          "choices": [
+            "angryly",
+            "angrely",
+            "angrly",
+            "angrily"
+          ],
+          "answer": 3,
+          "use": "write the adverb"
+        },
+        {
+          "id": "mng12a-17",
+          "q": "Write the adverb: <b>late</b>",
+          "choices": [
+            "late",
+            "latily",
+            "latelly",
+            "latly"
+          ],
+          "answer": 0,
+          "use": "write the adverb"
+        },
+        {
+          "id": "mng12a-18",
+          "q": "Write the adverb: <b>honest</b>",
+          "choices": [
+            "honesty",
+            "honestly",
+            "honestlly",
+            "honestily"
+          ],
+          "answer": 1,
+          "use": "write the adverb"
+        },
+        {
+          "id": "mng12a-19",
+          "q": "Write the adverb: <b>nervous</b>",
+          "choices": [
+            "nervously",
+            "nervousily",
+            "nervousy",
+            "nervosly"
+          ],
+          "answer": 0,
+          "use": "write the adverb"
+        },
+        {
+          "id": "mng12a-20",
+          "q": "Write the adverb: <b>early</b>",
+          "choices": [
+            "earlely",
+            "earlily",
+            "early",
+            "earlyly"
+          ],
+          "answer": 2,
+          "use": "write the adverb"
+        },
+        {
+          "id": "mng12a-21",
+          "q": "This problem is ____. Don't think too much.",
+          "choices": [
+            "simply",
+            "simple"
+          ],
+          "answer": 1,
+          "use": "correct form"
+        },
+        {
+          "id": "mng12a-22",
+          "q": "Sam is ____ about the concert.",
+          "choices": [
+            "nervously",
+            "nervous"
+          ],
+          "answer": 1,
+          "use": "correct form"
+        },
+        {
+          "id": "mng12a-23",
+          "q": "Two men are shouting ____ at each other.",
+          "choices": [
+            "angry",
+            "angrily"
+          ],
+          "answer": 1,
+          "use": "correct form"
+        },
+        {
+          "id": "mng12a-24",
+          "q": "My grandpa always drives ____.",
+          "choices": [
+            "safely",
+            "safe"
+          ],
+          "answer": 0,
+          "use": "correct form"
+        },
+        {
+          "id": "mng12a-25",
+          "q": "Amy has a ____ voice.",
+          "choices": [
+            "softly",
+            "soft"
+          ],
+          "answer": 1,
+          "use": "correct form"
+        },
+        {
+          "id": "mng12a-26",
+          "q": "You can snowboard ____.",
+          "choices": [
+            "well",
+            "good"
+          ],
+          "answer": 0,
+          "use": "correct form"
+        }
+      ]
+    },
+    {
+      "id": "mng-l12-practice",
+      "title": "My Next Grammar Lesson 12 — Textbook Practice 2 (pp. 50-51)",
+      "description": "Grammar Practice and Grammar in Context, with One Summer Day.",
+      "items": [
+        {
+          "id": "mng12b-01",
+          "q": "(excited) Everyone spoke ____ at the class meeting.",
+          "choices": [
+            "excitedly",
+            "excited",
+            "excitly"
+          ],
+          "answer": 0,
+          "use": "correct form"
+        },
+        {
+          "id": "mng12b-02",
+          "q": "(gentle) It is spring now. The wind is blowing ____.",
+          "choices": [
+            "gentle",
+            "gently",
+            "gentlely"
+          ],
+          "answer": 1,
+          "use": "correct form"
+        },
+        {
+          "id": "mng12b-03",
+          "q": "(late) The plane arrived ____. We waited for an hour.",
+          "choices": [
+            "late",
+            "lately",
+            "latily"
+          ],
+          "answer": 0,
+          "use": "correct form"
+        },
+        {
+          "id": "mng12b-04",
+          "q": "(hungry) A ____ tiger is looking for food.",
+          "choices": [
+            "hungryly",
+            "hungrily",
+            "hungry"
+          ],
+          "answer": 2,
+          "use": "correct form"
+        },
+        {
+          "id": "mng12b-05",
+          "q": "(free) The eagle is flying ____ in the sky.",
+          "choices": [
+            "freely",
+            "freedom",
+            "frely"
+          ],
+          "answer": 0,
+          "use": "correct form"
+        },
+        {
+          "id": "mng12b-06",
+          "q": "(busy) My mom had a ____ day at work.",
+          "choices": [
+            "busily",
+            "busyly",
+            "busy"
+          ],
+          "answer": 2,
+          "use": "correct form"
+        },
+        {
+          "id": "mng12b-07",
+          "q": "(brave) The ____ firefighters put out the fire.",
+          "choices": [
+            "bravely",
+            "brave",
+            "bravly"
+          ],
+          "answer": 1,
+          "use": "correct form"
+        },
+        {
+          "id": "mng12b-08",
+          "q": "(noisy) The birds are singing ____ in the garden.",
+          "choices": [
+            "noisily",
+            "noisy",
+            "noisyly"
+          ],
+          "answer": 0,
+          "use": "correct form"
+        },
+        {
+          "id": "mng12b-09",
+          "q": "This jacket is ____ for me. I need a bigger size.",
+          "choices": [
+            "really well",
+            "so funny",
+            "very clearly",
+            "too small"
+          ],
+          "answer": 3,
+          "use": "choose the word"
+        },
+        {
+          "id": "mng12b-10",
+          "q": "My teacher speaks ____. I can understand him easily.",
+          "choices": [
+            "so funny",
+            "too small",
+            "very clearly",
+            "very dark"
+          ],
+          "answer": 2,
+          "use": "choose the word"
+        },
+        {
+          "id": "mng12b-11",
+          "q": "It was ____ in the cave. We couldn't see anything.",
+          "choices": [
+            "happily",
+            "very dark",
+            "very clearly",
+            "really well"
+          ],
+          "answer": 1,
+          "use": "choose the word"
+        },
+        {
+          "id": "mng12b-12",
+          "q": "My grandpa always smiles ____. He's a happy person.",
+          "choices": [
+            "happily",
+            "too small",
+            "so funny",
+            "very dark"
+          ],
+          "answer": 0,
+          "use": "choose the word"
+        },
+        {
+          "id": "mng12b-13",
+          "q": "Sam plays the guitar ____. He's a good player.",
+          "choices": [
+            "really well",
+            "very dark",
+            "too small",
+            "so funny"
+          ],
+          "answer": 0,
+          "use": "choose the word"
+        },
+        {
+          "id": "mng12b-14",
+          "q": "The movie was ____. We laughed a lot.",
+          "choices": [
+            "really well",
+            "quickly",
+            "so funny",
+            "happily"
+          ],
+          "answer": 2,
+          "use": "choose the word"
+        },
+        {
+          "id": "mng12b-15",
+          "q": "They ran to school ____. They were late.",
+          "choices": [
+            "very dark",
+            "so funny",
+            "too small",
+            "quickly"
+          ],
+          "answer": 3,
+          "use": "choose the word"
+        },
+        {
+          "id": "mng12b-16",
+          "q": "It's raining ____. Let's stay inside.",
+          "choices": [
+            "so funny",
+            "hard",
+            "too small",
+            "very dark"
+          ],
+          "answer": 1,
+          "use": "choose the word"
+        },
+        {
+          "id": "mng12b-17",
+          "q": "Mia is sitting in the backyard. Her cat Tiny is out with her. Tiny is looking around the yard ____.",
+          "choices": [
+            "carefully",
+            "brightly",
+            "hard"
+          ],
+          "answer": 0,
+          "use": "One Summer Day"
+        },
+        {
+          "id": "mng12b-18",
+          "q": "The sun is shining ____.",
+          "choices": [
+            "silently",
+            "noisily",
+            "carefully",
+            "brightly"
+          ],
+          "answer": 3,
+          "use": "One Summer Day"
+        },
+        {
+          "id": "mng12b-19",
+          "q": "Birds are chirping ____.",
+          "choices": [
+            "silently",
+            "hard",
+            "noisily",
+            "carefully"
+          ],
+          "answer": 2,
+          "use": "One Summer Day"
+        },
+        {
+          "id": "mng12b-20",
+          "q": "A big spider is sitting on its web ____.",
+          "choices": [
+            "brightly",
+            "silently",
+            "hard",
+            "noisily"
+          ],
+          "answer": 1,
+          "use": "One Summer Day"
+        },
+        {
+          "id": "mng12b-21",
+          "q": "Bees are flying among the flowers busily. Then ____ the sky is becoming dark.",
+          "choices": [
+            "carefully",
+            "suddenly",
+            "noisily",
+            "brightly"
+          ],
+          "answer": 1,
+          "use": "One Summer Day"
+        },
+        {
+          "id": "mng12b-22",
+          "q": "The sky is becoming dark, and the rain is coming down ____. Mia is running quickly into the house.",
+          "choices": [
+            "hard",
+            "brightly",
+            "carefully"
+          ],
+          "answer": 0,
+          "use": "One Summer Day"
+        }
+      ]
+    },
+    {
       "id": "l11-adjectives",
-      "title": "Lesson 11 — Adjectives",
-      "description": "Find adjectives, use them before nouns and after be and linking verbs, opposites, word order, and error spotting.",
+      "title": "Lesson 11 — More Practice: Adjectives",
+      "description": "New questions on the textbook rules: adjective + noun, be / get + adjective, opposites, word order, and error spotting.",
       "items": [
         {
           "id": "l11-01",
@@ -168,12 +1315,12 @@
         },
         {
           "id": "l11-05",
-          "q": "\"The soup in the big pot smells wonderful.\" Which noun does <b>wonderful</b> describe?",
+          "q": "\"The soup in the big pot is wonderful.\" Which noun does <b>wonderful</b> describe?",
           "choices": [
             "pot",
             "soup",
             "big",
-            "smells"
+            "is"
           ],
           "answer": 1,
           "use": "what it describes"
@@ -213,54 +1360,6 @@
           ],
           "answer": 2,
           "use": "choose the word"
-        },
-        {
-          "id": "l11-09",
-          "q": "The bread in the oven smells ____.",
-          "choices": [
-            "more deliciously",
-            "delicious",
-            "deliciousness",
-            "deliciously"
-          ],
-          "answer": 1,
-          "use": "after the verb"
-        },
-        {
-          "id": "l11-10",
-          "q": "After the long trip, everyone looked ____.",
-          "choices": [
-            "tired",
-            "tiredly",
-            "tiredness",
-            "tire"
-          ],
-          "answer": 0,
-          "use": "after the verb"
-        },
-        {
-          "id": "l11-11",
-          "q": "The river water felt ____ on my feet.",
-          "choices": [
-            "coldness",
-            "colder than",
-            "cold",
-            "coldly"
-          ],
-          "answer": 2,
-          "use": "after the verb"
-        },
-        {
-          "id": "l11-12",
-          "q": "Mom became ____ when she read the letter.",
-          "choices": [
-            "anger",
-            "angers",
-            "angrily",
-            "angry"
-          ],
-          "answer": 3,
-          "use": "after the verb"
         },
         {
           "id": "l11-13",
@@ -405,13 +1504,61 @@
           ],
           "answer": 3,
           "use": "label"
+        },
+        {
+          "id": "l11g-01",
+          "q": "It was warm this morning, but now it is ____ cold. Look, everyone is putting on a coat!",
+          "choices": [
+            "getting",
+            "gets",
+            "being",
+            "get"
+          ],
+          "answer": 0,
+          "use": "be or get"
+        },
+        {
+          "id": "l11g-02",
+          "q": "Which sentence shows a <b>change</b>?",
+          "choices": [
+            "The dark sky is above us.",
+            "The sky was dark all day.",
+            "The sky is getting dark.",
+            "The sky is dark."
+          ],
+          "answer": 2,
+          "use": "be or get"
+        },
+        {
+          "id": "l11g-03",
+          "q": "We ____ tired after the long race yesterday, so we sat down.",
+          "choices": [
+            "got",
+            "get",
+            "getting",
+            "gets"
+          ],
+          "answer": 0,
+          "use": "be or get"
+        },
+        {
+          "id": "l11g-04",
+          "q": "Which sentence is correct?",
+          "choices": [
+            "Tom nervous got before the test.",
+            "Tom got nervous before the test.",
+            "Tom got nervously before the test.",
+            "Tom got nerve before the test."
+          ],
+          "answer": 1,
+          "use": "be or get"
         }
       ]
     },
     {
       "id": "l12-adverbs",
-      "title": "Lesson 12 — Adverbs",
-      "description": "Find adverbs, -ly spelling, well / fast / hard / late, word order, and error spotting.",
+      "title": "Lesson 12 — More Practice: Adverbs",
+      "description": "New questions on the textbook rules: what adverbs modify, -ly spelling, early / late / fast / hard / well, word order, and error spotting.",
       "items": [
         {
           "id": "l12-01",
@@ -724,13 +1871,109 @@
           ],
           "answer": 1,
           "use": "rewrite"
+        },
+        {
+          "id": "l12g-01",
+          "q": "\"The mountain path is <b>very</b> dangerous.\" What does <b>very</b> modify?",
+          "choices": [
+            "path",
+            "mountain",
+            "is",
+            "dangerous"
+          ],
+          "answer": 3,
+          "use": "what it modifies"
+        },
+        {
+          "id": "l12g-02",
+          "q": "\"The train moved <b>really</b> slowly.\" What does <b>really</b> modify?",
+          "choices": [
+            "train",
+            "moved",
+            "slowly",
+            "The"
+          ],
+          "answer": 2,
+          "use": "what it modifies"
+        },
+        {
+          "id": "l12g-03",
+          "q": "\"She sings <b>so</b> well.\" The adverb <b>so</b> modifies ____.",
+          "choices": [
+            "an adverb",
+            "a noun",
+            "an adjective",
+            "a verb"
+          ],
+          "answer": 0,
+          "use": "what kind of word"
+        },
+        {
+          "id": "l12g-04",
+          "q": "\"These boots are <b>too</b> big.\" The adverb <b>too</b> modifies ____.",
+          "choices": [
+            "a verb",
+            "an adjective",
+            "a noun",
+            "an adverb"
+          ],
+          "answer": 1,
+          "use": "what kind of word"
+        },
+        {
+          "id": "l12g-05",
+          "q": "Put the words in order: is / really / this / funny / story",
+          "choices": [
+            "This story really is funnily.",
+            "This really story is funny.",
+            "This story is really funny.",
+            "This story is funny really."
+          ],
+          "answer": 2,
+          "use": "word order"
+        },
+        {
+          "id": "l12g-06",
+          "q": "Put the words in order: speaks / very / she / softly",
+          "choices": [
+            "She speaks softly very.",
+            "Very she speaks softly.",
+            "She very speaks softly.",
+            "She speaks very softly."
+          ],
+          "answer": 3,
+          "use": "word order"
+        },
+        {
+          "id": "l12g-07",
+          "q": "In which sentence is <b>early</b> an <b>adverb</b>?",
+          "choices": [
+            "We took an early train.",
+            "We got up early.",
+            "The early bus was full.",
+            "I like early mornings."
+          ],
+          "answer": 1,
+          "use": "same form"
+        },
+        {
+          "id": "l12g-08",
+          "q": "Change to an adverb: <b>bad</b>",
+          "choices": [
+            "badily",
+            "baddly",
+            "badly",
+            "bad"
+          ],
+          "answer": 2,
+          "use": "-ly spelling"
         }
       ]
     },
     {
       "id": "adj-adv-mix",
       "title": "Lessons 11-12 — Adjective or Adverb? (Challenge)",
-      "description": "Both in one sentence, tricky -ly words, -ed / -ing, and adjective order. Some items go a little beyond the lessons.",
+      "description": "Both in one sentence, tricky -ly words, -ed / -ing, adjective order, and look / smell / feel. Some items go beyond the two lessons.",
       "items": [
         {
           "id": "aa-01",
@@ -1019,6 +2262,54 @@
           ],
           "answer": 3,
           "use": "rewrite"
+        },
+        {
+          "id": "l11-09",
+          "q": "The bread in the oven smells ____.",
+          "choices": [
+            "more deliciously",
+            "delicious",
+            "deliciousness",
+            "deliciously"
+          ],
+          "answer": 1,
+          "use": "after the verb"
+        },
+        {
+          "id": "l11-10",
+          "q": "After the long trip, everyone looked ____.",
+          "choices": [
+            "tired",
+            "tiredly",
+            "tiredness",
+            "tire"
+          ],
+          "answer": 0,
+          "use": "after the verb"
+        },
+        {
+          "id": "l11-11",
+          "q": "The river water felt ____ on my feet.",
+          "choices": [
+            "coldness",
+            "colder than",
+            "cold",
+            "coldly"
+          ],
+          "answer": 2,
+          "use": "after the verb"
+        },
+        {
+          "id": "l11-12",
+          "q": "Mom became ____ when she read the letter.",
+          "choices": [
+            "anger",
+            "angers",
+            "angrily",
+            "angry"
+          ],
+          "answer": 3,
+          "use": "after the verb"
         }
       ]
     },

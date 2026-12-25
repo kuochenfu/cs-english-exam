@@ -15,6 +15,10 @@
       "topic": "grammar",
       "text": "Score 70% or more on an adjective or adverb set",
       "match": [
+        "grammar:mng-l11-book",
+        "grammar:mng-l11-practice",
+        "grammar:mng-l12-book",
+        "grammar:mng-l12-practice",
         "grammar:l11-adjectives",
         "grammar:l12-adverbs",
         "grammar:adj-adv-mix",
@@ -139,16 +143,20 @@
     {
       "id": "grammar_pair",
       "name": "Perfect Pair",
-      "desc": "Score 90% or more on the Lesson 11 (adjectives) set and the Lesson 12 (adverbs) set.",
+      "desc": "Score 90% or more on a Lesson 11 (adjectives) set and a Lesson 12 (adverbs) set.",
       "image": "assets/badges/2026-11-midterm/time_traveler.webp",
       "rule": {
         "type": "groups",
         "min": 90,
         "groups": [
           [
+            "grammar:mng-l11-book",
+            "grammar:mng-l11-practice",
             "grammar:l11-adjectives"
           ],
           [
+            "grammar:mng-l12-book",
+            "grammar:mng-l12-practice",
             "grammar:l12-adverbs"
           ]
         ]

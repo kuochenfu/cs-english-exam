@@ -44,7 +44,7 @@ Shaded (bonus) words are in italics. Module 4 Week 3 is on the list (1/11-1/20) 
 | --- | --- | --- |
 | Vocabulary | All 27 Module 3 words with pictures; Hurricane Rosa cloze; use-the-word set | 16 Module 4 words, 4 Module 4 sets, `final_mixed` |
 | Spelling | 3 dictation lists, all 5 sort games, the full /ûr/ /îr/, compound-word, and VCCV quizzes (restored 2026-12-25), 14 picked items from the spelled-correctly quiz | 2 dictation lists, 2 sort games, 4 quizzes |
-| Grammar | Spring Test 2 review sheets on the same topic (My Next Grammar), with neutral tags; 20 picked Lessons 7-10 items as an optional refresh | `l11-adjectives`, `l12-adverbs`, `adj-adv-mix`, Chinese quick guide |
+| Grammar | Spring Test 2 review sheets on the same topic (My Next Grammar), with neutral tags; 20 picked Lessons 7-10 items as an optional refresh | 4 textbook sets from pp. 44-51 (`mng-l11-*`, `mng-l12-*`, see `grammar.md`), `l11-adjectives`, `l12-adverbs`, `adj-adv-mix`, Chinese quick guide |
 | Reading | 5 of the 10 Quiz 2 passages, without their Author's Purpose questions (not on this notice); Night Before Mara gained two Literary Elements questions | 5 `fin_*` passages on Module 4 themes, `fin_oral_practice`, `fin_opinion_essay`, Opinion Essay chart |
 | Listening | 3 dialogues | 3 dialogues |
 | Game | Badge art from the midterm and Quiz 2 | `game.json` missions and badge rules |
@@ -63,7 +63,7 @@ Two reviewers (reading/listening; vocabulary/spelling/grammar) read every new it
 
 ## Missing reference material
 
-1. My Next Grammar Lessons 11-12 pages (scope was taken from the spring book pages on the same topics)
+1. ~~My Next Grammar Lessons 11-12 pages~~ — received 2026-12-25 (`grammar.md`). Still missing: Grammar Review Quizzes 10-11 (pp. 103-104)
 2. Module 4 homework folder and Notes NB pages
 3. Know-It, Show-It pp. 72, 75, 79, 82 (and the Module 3 pages)
 4. Into Reading texts or story summaries, for the oral test
