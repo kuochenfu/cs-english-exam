@@ -137,6 +137,39 @@ The suite grew from 91 to 95 tests, all passing.
 3. **Review the whole flow when a test is first built,** not in its last week.
 4. **Polish in test-date order.** The first topics tested come first.
 
+# Part 6: end of a round and ways back (2026-12-25)
+
+The user asked to fix the last priority problem from the review in Part 5 before the tests, not after them.
+
+## What shipped
+
+| Problem | Change in `b1fc07b` |
+| --- | --- |
+| Four different end screens; "Practice again" was the main button even with mistakes | One shared set of buttons (`roundEnd()`) under the score: redo the missed items or go to the next suggestion, practice again, go back |
+| Back from a suggested activity did not return to Progress | An activity opened from Home, Progress, or Boss Review goes back to that screen |
+| Boss Review needed two more menus | A topic starts its missed questions directly, then shows how many are left |
+
+The suite grew from 95 to 99 tests, all passing.
+
+## What went well
+
+- **The new tests loop over every activity.** They open each one from Home, Progress, and Boss Review and check the way back, so a missed path in any topic would fail.
+- **Looking at the real screen changed the design.** A new badge pushed the buttons down the page, so they moved to right under the score.
+- **One list now drives the dashboard, the suggestions, and Boss Review.** `dashActivities()` holds how to start and how to review each activity.
+
+## What did not go well
+
+- **The end screens had grown apart.** Each new activity type wrote its own ending, so the same decision was made four times.
+- **Removed questions could block Boss Review.** A missed question stayed saved after it was taken out of the practice, and nobody could answer it.
+- **Three rounds of screen changes went live four days before the first test.** The tests pass, but the child has not tried the new screens on their own device yet.
+
+## Lessons
+
+1. **Build shared endings and ways back once,** and make new activities use them.
+2. **When a rule covers every activity, test it with a loop over all of them,** not with one example.
+3. **When a question is removed or renamed, think about its saved misses.**
+4. **Stop changing screens before a test.** Until January 6, only fix things that are broken.
+
 ## Still open
 
 - Closed the same day: the guide-overlap test is written, and an independent reviewer found no defects in Review Quizzes 10-11
