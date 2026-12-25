@@ -72,8 +72,41 @@ Still no change to `app.js` or `styles.css`. The suite stays at 80 tests, all pa
 - The new spelling test found a real giveaway on its first run: the VCCV quiz intro divided *tunnel* and *subject*, which the quiz asks. Quiz 2 had the same problem, so both were fixed.
 - **Lesson:** the first build kept the older standard home to save work, but the student already knew the FoxLand layout. Start a new test from the layout of the latest one.
 
+# Part 4: badges, progress dashboard, private photos (2026-12-25)
+
+## What shipped
+
+| Commit | Change |
+| --- | --- |
+| `9813631` | Ten Wild West badges with the fox as the hero |
+| `a46e547` | A progress dashboard on the ⭐ Progress screen, for every test |
+| `08225b5` | `raw/` is no longer tracked, and Git ignores it |
+
+The suite grew from 84 to 91 tests, all passing.
+
+## What went well
+
+- **The dashboard reused what the app already saved.** Tried activities, levels, missed questions, and daily rounds work with older records. Only the first-and-latest comparison starts empty.
+- **"Not tried" is separate from "weak".** Reading levels use the first try, because a second try on the same passage measures memory.
+- **Asking what the numbers mean found an old bug.** Review-missed rounds in grammar, spelling, and reading were saved as full-round scores, so redoing one missed question could record 100%.
+
+## What did not go well
+
+- **That bug broke a rule we had already written.** `CLAUDE.md` said review rounds never count, but the tests checked only some of the paths. Scores saved before the fix cannot be corrected; a new full round replaces the latest score, but an inflated best score stays.
+- **Only the best and last scores were kept.** Dated history starts on 2026-12-25, four days before the first test, so it can show little growth for this exam.
+- **104 source photos were public.** The repo and the site are public, and the deploy uploads the whole repo. Nobody questioned this until the user said not to commit `raw/`. The photos are gone from the latest version and the site, but remain in the Git history.
+
+## Lessons
+
+1. **Test a scoring rule on every path that saves a score.** Each new activity type needs a check that its review round changes nothing.
+2. **Before showing a number, trace how it is saved.** A dashboard makes a wrong score look official.
+3. **Save dated results from the first day of a test.** The next exam will have full history.
+4. **Ask what is public before adding source material.** School notices, textbook pages, and homework stay on the owner's computer. Stage files by name.
+
 ## Still open
 
 - Closed the same day: the guide-overlap test is written, and an independent reviewer found no defects in Review Quizzes 10-11
 - Module 4 homework, Know-It, Show-It pp. 72, 75, 79, 82, and the story texts for the oral test
 - Module 3 words are never mixed with Module 4 words as wrong choices in their generated questions; only `final_mixed` does that
+- Old commits still hold the 104 photos. Removing them means rewriting history or making the repo private; the user has not asked for either
+- `raw/` has no copy on GitHub now, so new photos need a separate backup

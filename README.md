@@ -35,7 +35,7 @@ The voice picker on the dictation and listening screens auto-ranks Premium voice
 ## Project layout
 
 ```
-raw/        # original photos, grouped by source month
+raw/        # original photos by source month; local only, git-ignored, not in this repo
 content/    # transcriptions of raw/, study plans, retros, image prompts (per exam)
 data/
   exams.json              # test picker metadata
@@ -51,7 +51,7 @@ CLAUDE.md   # notes for working in this repo with Claude Code
 AGENTS.md   # the same notes for Codex and other agents (keep in sync)
 ```
 
-`raw/` is read-only source material. `content/*.md` are human-readable transcriptions. `data/exams/<exam-id>/*.json` is the runtime source of truth — edit those to add or change practice items. See [`CLAUDE.md`](CLAUDE.md) for architecture notes.
+`raw/` is read-only source material that stays on the owner's computer and is never committed. `content/*.md` are human-readable transcriptions. `data/exams/<exam-id>/*.json` is the runtime source of truth — edit those to add or change practice items. See [`CLAUDE.md`](CLAUDE.md) for architecture notes.
 
 ## Adding content
 
@@ -67,8 +67,9 @@ AGENTS.md   # the same notes for Codex and other agents (keep in sync)
 ## Navigation and releases
 
 Every screen shares the same top navigation: **Back** returns to its parent,
-**Home** opens the current test, **Tests** changes tests, and **Progress** shows
-scores and the current test’s reset control. Browser Back/Forward also restores
+**Home** opens the current test, **Tests** changes tests, and **Progress** opens
+a dashboard: activities tried, levels by topic, what to do next, recent practice,
+and the current test’s reset control. Browser Back/Forward also restores
 screens; returning to a practice screen starts a fresh round. Leaving a screen
 cancels delayed question changes and speech.
 

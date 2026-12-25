@@ -43,7 +43,7 @@ Deploy: GitHub Pages auto-builds on push to `main` (`.github/workflows/deploy.ym
 **`raw/`** holds the original photos of the printed study materials. Treat as read-only inputs. It is git-ignored and must never be committed (the repo and site are public), so the photos exist only on the owner's computer. Image-to-markdown transcriptions live in `content/` and `STUDY_GUIDE.md`.
 
 ## Adding content
-- New test: add an entry in `data/exams.json` (with `date`, `grade`, `module`, `weeks`), point `currentExamId` at it, create `data/exams/<exam-id>/`, and add the five topic JSON files. Topics with no items yet can ship as empty arrays; the app shows an "no practice items yet" screen and hides them from daily missions. Bump `APP_VERSION` in `index.html`.
+- New test: add an entry in `data/exams.json` (with `date`, `grade`, `module`, `weeks`, and a `schedule` when topics are tested on different days), point `currentExamId` at it, create `data/exams/<exam-id>/`, and add the five topic JSON files. Topics with no items yet can ship as empty arrays; the app shows an "no practice items yet" screen and hides them from daily missions. Bump `APP_VERSION` in `index.html`.
 - New vocab/spelling/grammar/listening items: edit the matching `data/exams/<exam-id>/*.json` file. The schemas are obvious from the existing entries.
 - New reading passage: add an object to `data/exams/<exam-id>/reading.json` `passages[]`. Each question has a `skill` field that must match a key in the top-level `skills` map; the tag renders automatically.
 - New phonics sort game: add a list to `data/exams/<exam-id>/spelling.json` with `sortGame: true` and a `groups` map of `groupName → [words]`. `sortGame()` picks it up automatically.
