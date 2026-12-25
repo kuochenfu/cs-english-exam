@@ -228,7 +228,7 @@ function unlockBadges(topicId, pct) {
   return earned;
 }
 
-function recordGameCompletion(topicId, pct, correct, total, { reviewOnly = false } = {}) {
+function recordGameCompletion(topicId, pct, correct, total, { reviewOnly = false, historyId = topicId } = {}) {
   if (!(total > 0) || !Number.isFinite(pct)) return { starsEarned: 0, badges: [], correct, total };
   const examGame = ensureExamGame();
   const today = ensureTodayGame();
@@ -242,6 +242,7 @@ function recordGameCompletion(topicId, pct, correct, total, { reviewOnly = false
   // Review-missed rounds are easier subsets, so only full rounds set scores and missions.
   if (!reviewOnly) {
     examGame.scores[topicId] = Math.max(examGame.scores[topicId] || 0, pct);
+    recordRoundHistory(historyId, pct);
     dailyMissions().forEach(m => {
       if (m.match && topicMatches(topicId, m.match) && pct >= (m.minPct || 0)) today.missions[m.id] = true;
     });
@@ -453,22 +454,257 @@ function restoreScreen(event) {
   screen.render();
 }
 
+// ---------- Progress dashboard ----------
+// Completion = activities finished at least once. Outcome = the latest full round
+// (reading: the first try when it was logged, because a retry measures memory).
+// Review-missed rounds and FoxLand short missions never change either number.
+const DASH_LEVELS = [
+  { id: "strong", mark: "✓", label: "Strong", hint: "80% or more" },
+  { id: "practice", mark: "~", label: "Almost", hint: "60–79%" },
+  { id: "focus", mark: "!", label: "Focus here", hint: "under 60%" },
+  { id: "done", mark: "•", label: "Done, not scored", hint: "typed answers" },
+  { id: "none", mark: "○", label: "Not tried", hint: "" },
+];
+const DASH_MIN_SCORED = 3; // fewer multiple-choice questions than this is no evidence of a level
+
+function dashActivities() {
+  const list = [];
+  const add = (topic, id, title, count, open) => { if (count > 0) list.push({ topic, id, title: plainText(title), count, open }); };
+  const words = data.vocabulary?.words || [];
+  const vocab = () => vocabularyTopic();
+  if (quiz1Enabled()) {
+    add("vocab", "vocab:q1-practice", "Words in context: practice", words.length, vocab);
+    add("vocab", "vocab:q1-test", "Words in context: mini test", words.length, vocab);
+    add("spell", "spell:q1-practice", "Spelling words: practice", words.length, () => spellingTopic());
+    add("spell", "spell:q1-test", "Spelling words: mini test", words.length, () => spellingTopic());
+  }
+  add("vocab", "vocab:definition", "Word → Definition", words.length, vocab);
+  add("vocab", "vocab:word", "Definition → Word", words.length, vocab);
+  add("vocab", "vocab:blank", "Fill in the Blank", words.length, vocab);
+  add("vocab", "vocab:synonym", "Synonyms", words.filter(w => w.synonyms?.length).length, vocab);
+  add("vocab", "vocab:antonym", "Antonyms", words.filter(w => w.antonyms?.length).length, vocab);
+  add("vocab", "vocab:form", "Word Forms", vocabFormItems(words).length, vocab);
+  (data.vocabulary?.practiceSets || []).forEach(s => add("vocab", `vocab:set:${s.id}`, s.title, s.items.length, vocab));
+  (data.spelling?.lists || []).forEach(l => {
+    const id = `spell:${l.id || l.title}`;
+    if (l.sortGame) add("spell", id, l.title, Object.values(l.groups || {}).flat().length, () => sortGame(l));
+    else if (l.quiz) add("spell", id, l.title, l.items?.length, () => phonicsQuiz(l));
+    else {
+      add("spell", `${id}:choose`, `${l.title}: Listen & Choose`, l.words?.length, () => spellingListMenu(l));
+      add("spell", `${id}:type`, `${l.title}: Type Spelling`, l.words?.length, () => spellingListMenu(l));
+    }
+  });
+  grammarSets().forEach(s => add("grammar", `grammar:${s.id}`, s.title, s.items?.length, () => startGrammarSet(s)));
+  (data.reading?.passages || []).forEach(p => {
+    if (!p.questions?.length) return;
+    add("reading", `reading:${p.id || p.title}`, p.title, p.questions.length, () => readPassage(p));
+    list.at(-1).scored = p.questions.filter(q => q.choices).length;
+  });
+  (data.listening?.dialogues || []).forEach(d => add("listen", `listen:${d.id || d.title}`, d.title, d.questions?.length, () => playDialogue(d)));
+  return list.map(a => ({ ...a, ...dashResult(a) }));
+}
+
+function dashResult(activity) {
+  // Quiz 1 saves some activities per week or as ":independent"; the newest one counts.
+  const prefix = `${progressKey(activity.id)}:`;
+  const saved = Object.entries(progress)
+    .filter(([key]) => key.startsWith(prefix) && !/:review$/.test(key)).map(([, p]) => p);
+  const exact = readProgress(activity.id);
+  if (exact) saved.push(exact);
+  if (!saved.length) return { level: "none", pct: null };
+  const latest = saved.reduce((a, b) => (b.lastDate || "") >= (a.lastDate || "") ? b : a);
+  let pct = latest.lastScore ?? latest.best, basis = "latest";
+  if (activity.topic === "reading") {
+    if (activity.scored < DASH_MIN_SCORED) return { level: "done", pct: null };
+    const mc = firstReadingAttempt(activity.id.slice("reading:".length))?.answers.filter(x => x.short === undefined) || [];
+    if (mc.length) { pct = Math.round(mc.filter(x => x.ok).length / mc.length * 100); basis = "first try"; }
+  }
+  return { pct, basis, best: Math.max(...saved.map(p => p.best || 0)), level: pct >= 80 ? "strong" : pct >= 60 ? "practice" : "focus" };
+}
+
+function dashDaysUntil(date) {
+  const [y, m, d] = date.split("-").map(Number);
+  return Math.floor(Date.UTC(y, m - 1, d) / 86400000) - dayNumber();
+}
+function dashDate(date) {
+  const [y, m, d] = date.split("-").map(Number);
+  return new Date(Date.UTC(y, m - 1, d)).toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric", timeZone: "UTC" });
+}
+const dashWhen = days => days === 0 ? "today" : days === 1 ? "tomorrow" : `in ${days} days`;
+
+// exams.json may give a `schedule` when topics are tested on different days.
+// An entry that names one activity (reading:<id>) wins over an entry for its whole topic.
+function dashSchedule() {
+  return currentExam.schedule || (currentExam.date ? [{ date: currentExam.date, label: "Test day", match: Object.keys(TOPIC_META) }] : []);
+}
+function dashTest(activity) {
+  const schedule = dashSchedule();
+  return schedule.find(s => s.match.includes(activity.id)) || schedule.find(s => s.match.includes(activity.topic));
+}
+
+// One suggestion per topic and test, soonest test first: a weak round, then something new, then a nearly-there round.
+function dashNextSteps(activities) {
+  const groups = new Map();
+  const finished = dashSchedule().every(s => dashDaysUntil(s.date) < 0);
+  activities.forEach(a => {
+    const test = dashTest(a);
+    if (!finished && test && dashDaysUntil(test.date) < 0) return;
+    const key = `${finished ? "" : test?.date || ""}|${a.topic}`;
+    if (!groups.has(key)) groups.set(key, { date: finished ? "" : test?.date || "", items: [] });
+    groups.get(key).items.push(a);
+  });
+  const rank = a => a.topic === "reading"
+    ? { none: 0, focus: 1, practice: 2 }[a.level]
+    : { focus: 0, none: 1, practice: 2 }[a.level];
+  const strongShare = g => g.items.filter(a => a.level === "strong").length / g.items.length;
+  return [...groups.values()].sort((a, b) => a.date.localeCompare(b.date) || strongShare(a) - strongShare(b))
+    .map(g => {
+      const pick = g.items.filter(a => rank(a) !== undefined).sort((a, b) => rank(a) - rank(b) || (a.pct ?? 0) - (b.pct ?? 0))[0];
+      return pick && { ...pick, date: g.date };
+    }).filter(Boolean).slice(0, 3);
+}
+
+// Dated full rounds, kept from this version on: the first score plus the ten newest per activity.
+function recordRoundHistory(id, pct) {
+  const history = ensureExamGame().history ||= {};
+  const round = { pct, at: todayString() };
+  const entry = history[id] ||= { first: round, count: 0, recent: [] };
+  entry.count++;
+  entry.recent.push(round);
+  if (entry.recent.length > 10) entry.recent.shift();
+}
+function dashGrowth(activities) {
+  const history = ensureExamGame().history || {};
+  return activities.filter(a => a.topic !== "reading").flatMap(a => {
+    // Compare like with like: each saved variant (for example one week) has its own first round.
+    const entry = Object.entries(history).filter(([id, h]) => h.count > 1 && (id === a.id || id.startsWith(`${a.id}:`)))
+      .map(([, h]) => h).sort((x, y) => y.recent.at(-1).at.localeCompare(x.recent.at(-1).at))[0];
+    return entry ? [{ title: a.title, icon: TOPIC_META[a.topic].icon, first: entry.first.pct, last: entry.recent.at(-1).pct, count: entry.count, at: entry.recent.at(-1).at }] : [];
+  }).sort((a, b) => b.at.localeCompare(a.at));
+}
+
+function dashDayRounds() {
+  const examGame = ensureExamGame();
+  const days = {};
+  Object.entries(examGame.dates).forEach(([date, d]) => { days[date] = d.completions || 0; });
+  (examGame.foxland?.rounds || []).forEach(r => { days[r.at] = (days[r.at] || 0) + 1; });
+  return days;
+}
+function dashDaysHTML() {
+  const rounds = dashDayRounds();
+  const days = Array.from({ length: 14 }, (_, i) => {
+    const date = new Date((dayNumber() - 13 + i) * 86400000).toISOString().slice(0, 10);
+    return { date, n: rounds[date] || 0 };
+  });
+  const max = Math.max(...days.map(d => d.n));
+  if (!max) return `<p class="hint">No rounds in the last 14 days. Finish one and it shows here.</p>`;
+  const peak = days.findLastIndex(d => d.n === max);
+  return `<div class="dash-days" role="list" aria-label="Rounds finished on each of the last 14 days">${days.map((d, i) => {
+    const text = `${dashDate(d.date)}: ${d.n} round${d.n === 1 ? "" : "s"}`;
+    return `<div class="dash-day" role="listitem" tabindex="0" aria-label="${text}" data-tip="${text}">
+      <span class="dash-day-plot">${i === peak || (i === 13 && d.n) ? `<b>${d.n}</b>` : ""}<span class="dash-day-bar" style="--h:${d.n / max}"></span></span>
+      <span class="dash-day-label">${i === 13 ? "Today" : i % 3 === 1 ? dashDate(d.date).replace(/^\w+, /, "") : ""}</span>
+    </div>`;
+  }).join("")}</div>`;
+}
+
+const dashCounts = items => Object.fromEntries(DASH_LEVELS.map(l => [l.id, items.filter(a => a.level === l.id).length]));
+function dashBarHTML(items) {
+  const counts = dashCounts(items);
+  return `<span class="dash-bar" aria-hidden="true">${DASH_LEVELS.filter(l => counts[l.id]).map(l => `<span class="dash-${l.id}" style="flex-grow:${counts[l.id]}" title="${l.label}: ${counts[l.id]}"></span>`).join("")}</span>`;
+}
+
+function dashTopicHTML(topic, activities) {
+  const items = activities.filter(a => a.topic === topic.id);
+  if (!items.length) return "";
+  const counts = dashCounts(items);
+  const scored = items.filter(a => a.pct !== null);
+  const weight = scored.reduce((sum, a) => sum + a.count, 0);
+  const average = weight ? Math.round(scored.reduce((sum, a) => sum + a.pct * a.count, 0) / weight) : null;
+  const test = dashSchedule().find(s => s.match.includes(topic.id));
+  const days = test ? dashDaysUntil(test.date) : -1;
+  const miss = missedCountForPrefix(topic.id);
+  return `<details class="skill-row dash-topic">
+    <summary>
+      <span class="skill-name">${topic.icon} ${topic.title}</span>
+      <span class="dash-average">${average === null ? "No score yet" : `<b>${average}%</b> correct`}</span>
+      <span class="skill-score">${items.length - counts.none} / ${items.length} tried</span>
+      ${dashBarHTML(items)}
+      <span class="dash-counts">${DASH_LEVELS.filter(l => counts[l.id]).map(l => `<span>${l.mark} ${counts[l.id]} ${l.label.toLowerCase()}</span>`).join("")}${days >= 0 ? `<span>📅 ${dashDate(test.date)}</span>` : ""}</span>
+    </summary>
+    <div class="skill-detail">
+      ${topic.id === "reading" ? `<p class="hint">Reading uses the <b>first try</b> when it was recorded.</p><button class="ghost small" id="dash-reading-report">📊 Reading Report: results by skill</button>` : ""}
+      ${miss ? `<p>${miss} missed question${miss === 1 ? "" : "s"} to review.</p>` : ""}
+      <ul class="dash-activities">${items.map(a => {
+        const level = DASH_LEVELS.find(l => l.id === a.level);
+        return `<li><button class="link" data-dash-open="${esc(a.id)}">${esc(a.title)}</button>
+          <span class="dash-result"><span class="skill-level level-${{ done: "few", none: "few" }[a.level] || a.level}">${level.mark} ${level.label}</span>${a.pct === null ? "" : `<span>${a.pct}%${a.best > a.pct ? ` · best ${a.best}%` : ""}</span>`}</span></li>`;
+      }).join("")}</ul>
+    </div>
+  </details>`;
+}
+
 function progressScreen() {
   if (!currentExam) return renderExamPicker();
   enterScreen("Progress", progressScreen, homeTrail());
-  renderContent(`<div class="panel">
+  const activities = dashActivities();
+  const counts = dashCounts(activities);
+  const tried = activities.length - counts.none;
+  const missedTotal = totalMissedForCurrentExam();
+  const practiceDays = Object.values(dashDayRounds()).filter(n => n > 0).length;
+  const upcoming = dashSchedule().filter(s => dashDaysUntil(s.date) >= 0).sort((a, b) => a.date.localeCompare(b.date));
+  const steps = dashNextSteps(activities);
+  const growth = dashGrowth(activities);
+  const mean = key => Math.round(growth.reduce((sum, g) => sum + g[key], 0) / growth.length);
+  const reason = a => a.level === "none" ? "Not tried yet" : a.level === "focus" ? `${a.pct}% · practice this again` : `${a.pct}% · almost strong`;
+  renderContent(`<div class="panel dashboard">
     <h2>⭐ Your Progress</h2>
     <p>${esc(currentExam.title)}</p>
-    <div class="progress-overview">${topicCards(moduleWeeksLabel()).map(topic => `
-      <div><strong>${topic.icon} ${topic.title}</strong><span>${esc(readTopicProgress(topic.id)?.text || "Not tried yet")}</span></div>
-    `).join("")}</div>
+    ${upcoming.length ? `<p class="dash-next-test">📅 Next: <b>${dashDate(upcoming[0].date)}</b> (${dashWhen(dashDaysUntil(upcoming[0].date))}) · ${esc(upcoming[0].label)}</p>` : ""}
+    <div class="report-summary">
+      <div><b>${tried} / ${activities.length}</b><span>activities tried</span></div>
+      <div><b>${counts.strong}</b><span>strong now (80% or more)</span></div>
+      <div><b>${practiceDays}</b><span>practice day${practiceDays === 1 ? "" : "s"}</span></div>
+      <div><b>${missedTotal}</b><span>missed question${missedTotal === 1 ? "" : "s"} to review</span></div>
+    </div>
+
+    ${steps.length ? `<h3>What to do next</h3>
+    <div class="dash-steps">${steps.map(a => `<button class="ghost dash-step" data-dash-open="${esc(a.id)}">
+      <span class="dash-step-icon" aria-hidden="true">${TOPIC_META[a.topic].icon}</span>
+      <span><b>${esc(a.title)}</b><small>${reason(a)}${a.date ? ` · test ${dashDate(a.date)}` : ""}</small></span>
+    </button>`).join("")}</div>` : activities.length ? `<p>🌟 Everything left to test is strong. Great work!</p>` : ""}
+    ${missedTotal ? `<button class="ghost" id="dash-boss">💥 Review missed questions (${missedTotal})</button>` : ""}
+
+    <h3>Progress by topic</h3>
+    <p class="dash-legend">${DASH_LEVELS.filter(l => l.id !== "done" || counts.done).map(l => `<span><i class="dash-${l.id}" aria-hidden="true"></i>${l.mark} ${l.label}${l.hint ? ` (${l.hint})` : ""}</span>`).join("")}</p>
+    <div class="skill-list">${topicCards(moduleWeeksLabel()).map(t => dashTopicHTML(t, activities)).join("")}</div>
+    <p class="hint">Levels use the latest full round. Review rounds and short FoxLand missions do not change them.</p>
+
+    <h3>Practice in the last 14 days</h3>
+    <p class="hint">Rounds finished each day, including reviews${foxlandEnabled() ? " and question missions" : ""}.</p>
+    ${dashDaysHTML()}
+
+    <h3>First and latest scores</h3>
+    ${growth.length ? `<p>First round <b>${mean("first")}%</b> → latest round <b>${mean("last")}%</b>, on average, across ${growth.length} repeated activit${growth.length === 1 ? "y" : "ies"}.</p>
+    <div class="dash-table"><table>
+      <thead><tr><th scope="col">Most recent</th><th scope="col">First</th><th scope="col">Latest</th><th scope="col">Change</th></tr></thead>
+      <tbody>${growth.slice(0, 6).map(g => {
+        const change = g.last - g.first;
+        return `<tr><th scope="row">${g.icon} ${esc(g.title)}</th><td>${g.first}%</td><td>${g.last}%</td><td>${change > 0 ? `▲ ${change}` : change < 0 ? `▼ ${-change}` : "= 0"}</td></tr>`;
+      }).join("")}</tbody></table></div>` : `<p class="hint">Finish the same activity twice to compare the first and latest scores. Dated scores are saved from December 25, 2026, so earlier rounds are not compared. Reading is left out because a second try is easier.</p>`}
+
     ${badgesHTML()}
     <details class="reset-section"><summary>Reset progress…</summary>
       <p>Clear scores, missed questions, stars and badges for <b>${esc(currentExam.title)}</b> on this device.</p>
-      <p>Other tests and your voice preference will stay the same.</p>
+      <p>Other tests, your Reading Report answers and your voice preference will stay the same.</p>
       <button id="reset-btn" class="ghost danger">Reset this test</button>
     </details>
   </div>`);
+  document.querySelectorAll("button[data-dash-open]").forEach(b => {
+    b.onclick = () => activities.find(a => a.id === b.dataset.dashOpen).open();
+  });
+  if ($("dash-boss")) $("dash-boss").onclick = bossReview;
+  if ($("dash-reading-report")) $("dash-reading-report").onclick = readingReport;
   $("reset-btn").onclick = () => {
     if (!confirm(`Reset progress for ${currentExam.title}? This cannot be undone.`)) return;
     const prefix = `${currentExam.id}:`;
@@ -1209,7 +1445,7 @@ function runQuiz(topicId, title, items, getQ, options = {}) {
       if (options.foxland && !options.reviewOnly) foxReward = recordFoxlandRound(options.foxland, correct, total);
       else {
         if (!options.reviewOnly) writeProgress(options.progressId || topicId, pct, { correct, total });
-        reward = recordGameCompletion(topicId, pct, correct, order.length, { reviewOnly: !!options.reviewOnly });
+        reward = recordGameCompletion(topicId, pct, correct, order.length, { reviewOnly: !!options.reviewOnly, historyId: options.progressId || topicId });
       }
     }
     const row = (m, n) => `<li class="${m.ok ? "ok" : "miss"}"><span class="result-mark" aria-label="${m.ok ? "correct" : "wrong"}">${m.ok ? "✅" : "❌"}</span><span><span class="result-q">${n}. ${esc(m.prompt)}</span><br>${m.ok ? `<b>${m.answer}</b>` : `Answer: <b>${m.answer}</b> · you said: <s>${m.picked}</s>`}</span></li>`;
@@ -1335,7 +1571,7 @@ function quiz1Recall(config) {
     if(finished)return; finished=true;
     const pct=Math.round(100*independent/initialTotal);
     writeProgress(topicId,pct);
-    const reward=recordGameCompletion(topicId,pct,independent,initialTotal);
+    const reward=recordGameCompletion(topicId,pct,independent,initialTotal,{reviewOnly:/:review(:|$)/.test(topicId)});
     renderContent(`<div class="panel"><h2>Round complete</h2><div class="q1-results"><p><b>Independent first answers: ${independent} / ${initialTotal} (${pct}%)</b></p><p>Words with hints: ${hinted}</p><p>Corrections completed: ${corrected}</p><p>Independent rechecks: ${retestCorrect} / ${retestTotal}</p></div><p>Corrections and hints do not raise your first-answer score.</p>${gameRewardHTML(reward)}${firstMisses.length ? `<h3>Words that needed support</h3><ul>${firstMisses.map(x=>`<li><b>${esc(x.item.label)}</b>: ${esc(x.guess || '(blank)')} → ${esc(x.item.answer)}${x.hinted?' (hint used)':''}<br>${esc(x.item.explanation || '')}</li>`).join('')}</ul>`:''}<button id="q1-again">Practice again</button><button id="q1-done" class="ghost">Back to topic</button></div>`);
     $('q1-again').onclick=()=>quiz1Recall({...config,mode:'practice',topicId:topicId.replace(':q1-test:',':q1-practice:').replace(/(:retry)?$/,':retry')});
     $('q1-done').onclick=()=>parents[parents.length-1].render();
@@ -1397,6 +1633,41 @@ function quiz1Recall(config) {
 }
 
 // ---------- Vocabulary ----------
+const posKey = (w) => String(w.pos || "").split(/[\s/]+/)[0].toLowerCase();
+const wordForms = (w) => {
+  if (w.forms?.length) return [...new Set([w.word, ...w.forms])];
+  const base = w.word.toLowerCase();
+  const pos = posKey(w);
+  const cvc = /[^aeiou][aeiou][^aeiouwxy]$/.test(base) && base.length <= 4;
+  const sForm = /(s|sh|ch|x|o)$/.test(base) ? base + "es" : /[^aeiou]y$/.test(base) ? base.slice(0, -1) + "ies" : base + "s";
+  if (pos === "v") {
+    const ed = /e$/.test(base) ? base + "d" : /[^aeiou]y$/.test(base) ? base.slice(0, -1) + "ied" : cvc ? base + base.slice(-1) + "ed" : base + "ed";
+    const ing = /[^e]e$/.test(base) ? base.slice(0, -1) + "ing" : cvc ? base + base.slice(-1) + "ing" : base + "ing";
+    return [base, sForm, ed, ing];
+  }
+  if (pos === "n") return [base, sForm];
+  return [base];
+};
+// Words that make a fair Word Forms question.
+function vocabFormItems(words) {
+  return words.map(w => {
+    if (quiz1Enabled() && w.contexts?.length) {
+      const forms = [...new Set([w.word, ...w.contexts.map(q => q.answer)])];
+      return forms.length > 1 ? {...w, forms} : null;
+    }
+    const forms = wordForms(w);
+    if (forms.length < 2) return null;
+    const re = new RegExp(`\\b(${w.word}\\w*)`, "i");
+    const sentences = [w.example, ...(w.examples || [])].filter(s => {
+      const m = s && s.match(re);
+      return m && forms.includes(m[1].toLowerCase());
+    });
+    // Only words that actually appear in two or more different forms make a fair question.
+    const usedForms = new Set(sentences.map(s => s.match(re)[1].toLowerCase()));
+    return usedForms.size >= 2 ? { ...w, forms, formSentences: sentences } : null;
+  }).filter(Boolean);
+}
+
 function vocabularyTopic(context = {}) {
   enterScreen("Vocabulary", () => vocabularyTopic(context), topicParents(context));
   const words = quiz1Enabled() ? quiz1Words(context.week || 0) : data.vocabulary.words;
@@ -1416,7 +1687,6 @@ function vocabularyTopic(context = {}) {
   const reviewWords = (topicId) => words.filter(w => missedItems(topicId).some(m => m.id === w.word));
   // Distractors share the word's part of speech when enough exist, so the student
   // cannot eliminate choices by grammar alone (e.g. a noun blank with verb options).
-  const posKey = (w) => String(w.pos || "").split(/[\s/]+/)[0].toLowerCase();
   // A word's optional `avoid` list names words/phrases that also fit its questions; they are never offered as wrong choices.
   const avoidSet = (w) => new Set((w.avoid || []).map(a => a.toLowerCase()));
   const wrongsFor = (w, n = 3) => {
@@ -1456,36 +1726,7 @@ function vocabularyTopic(context = {}) {
 
   // ---- Word Forms: "Some words may need to be changed" (homework Part B skill) ----
   // Builds inflected forms for verbs and nouns; a word can override with `forms: [...]`.
-  const wordForms = (w) => {
-    if (w.forms?.length) return [...new Set([w.word, ...w.forms])];
-    const base = w.word.toLowerCase();
-    const pos = posKey(w);
-    const cvc = /[^aeiou][aeiou][^aeiouwxy]$/.test(base) && base.length <= 4;
-    const sForm = /(s|sh|ch|x|o)$/.test(base) ? base + "es" : /[^aeiou]y$/.test(base) ? base.slice(0, -1) + "ies" : base + "s";
-    if (pos === "v") {
-      const ed = /e$/.test(base) ? base + "d" : /[^aeiou]y$/.test(base) ? base.slice(0, -1) + "ied" : cvc ? base + base.slice(-1) + "ed" : base + "ed";
-      const ing = /[^e]e$/.test(base) ? base.slice(0, -1) + "ing" : cvc ? base + base.slice(-1) + "ing" : base + "ing";
-      return [base, sForm, ed, ing];
-    }
-    if (pos === "n") return [base, sForm];
-    return [base];
-  };
-  const formItems = words.map(w => {
-    if (quiz1Enabled() && w.contexts?.length) {
-      const forms = [...new Set([w.word, ...w.contexts.map(q => q.answer)])];
-      return forms.length > 1 ? {...w, forms} : null;
-    }
-    const forms = wordForms(w);
-    if (forms.length < 2) return null;
-    const re = new RegExp(`\\b(${w.word}\\w*)`, "i");
-    const sentences = [w.example, ...(w.examples || [])].filter(s => {
-      const m = s && s.match(re);
-      return m && forms.includes(m[1].toLowerCase());
-    });
-    // Only words that actually appear in two or more different forms make a fair question.
-    const usedForms = new Set(sentences.map(s => s.match(re)[1].toLowerCase()));
-    return usedForms.size >= 2 ? { ...w, forms, formSentences: sentences } : null;
-  }).filter(Boolean);
+  const formItems = vocabFormItems(words);
   const missedForm = reviewCount("form");
   const startForm = (items = formItems, review = false) => runQuiz(vocabKey("form"), "Word Forms (change the word)", items, (w) => {
     if (quiz1Enabled() && w.contexts?.length) {
@@ -1656,6 +1897,7 @@ function phonicsQuiz(list, reviewOnly = false) {
     answer: it.answer,
     extra: setBanner(list) + (list.intro ? `<p class="exam-label">${esc(list.intro)}</p>` : "")
   }), {
+    reviewOnly,
     progressId: list.practiceWeek ? `${topicId}:week${list.practiceWeek}` : topicId,
     itemId: it => it.q,
     itemLabel: it => it.q.replace(/<[^>]+>/g, ""),
@@ -1707,6 +1949,7 @@ function spellingChoiceQuiz(list, reviewOnly = false) {
       extra: `${voicePicker()}<button onclick="window.__spellReplay()" class="ghost replay">🔊 Replay sentence</button>`
     };
   }, {
+    reviewOnly,
     itemId: item => item.word,
     itemLabel: item => item.word,
     parents: spellingTrail(list),
@@ -1780,7 +2023,7 @@ function dictation(list, reviewOnly = false) {
 
   function finish() {
     const pct = Math.round((correct/order.length)*100);
-    writeProgress(topicId, pct);
+    if (!reviewOnly) writeProgress(topicId, pct);
     const reward = recordGameCompletion(topicId, pct, correct, order.length, { reviewOnly });
     renderContent(`
       <div class="panel">
@@ -1825,7 +2068,7 @@ function sortGame(list, reviewOnly = false) {
       const total = allWords.length;
       const right = Object.entries(placed).filter(([w,g]) => wordGroup[w] === g).length;
       const pct = Math.round((right/total)*100);
-      writeProgress(topicId, pct);
+      if (!reviewOnly) writeProgress(topicId, pct);
       finalReward = recordGameCompletion(topicId, pct, right, total, { reviewOnly });
       finalRecorded = true;
     }
@@ -1877,26 +2120,35 @@ function sortGame(list, reviewOnly = false) {
 }
 
 // ---------- Grammar ----------
-function grammarTopic(context = {}) {
-  enterScreen("Grammar", () => grammarTopic(context), topicParents(context));
-  const mainItems = data.grammar.items || [];
-  const explanation = data.grammar.explanation;
-  const practiceSets = [
+function grammarSets() {
+  const mainItems = data.grammar?.items || [];
+  return [
     ...(mainItems.length ? [{
       id: "main",
       title: "Mixed Practice",
       description: data.grammar.intro || "Mixed grammar review.",
       items: mainItems
     }] : []),
-    ...(data.grammar.practiceSets || [])
+    ...(data.grammar?.practiceSets || [])
   ];
-  if (!practiceSets.length) return emptyTopic("Grammar");
-
-  const makeQuestion = (it) => ({
+}
+function startGrammarSet(set, items = set.items, options = {}) {
+  runQuiz(`grammar:${set.id}`, set.title, items, (it) => ({
     prompt: it.q + (it.use ? ` <span class="tag">${it.use}</span>` : ""),
     choices: it.choices,
     answer: it.answer
+  }), {
+    ...options,
+    itemId: it => it.id || it.q,
+    itemLabel: it => it.q,
   });
+}
+
+function grammarTopic(context = {}) {
+  enterScreen("Grammar", () => grammarTopic(context), topicParents(context));
+  const explanation = data.grammar.explanation;
+  const practiceSets = grammarSets();
+  if (!practiceSets.length) return emptyTopic("Grammar");
 
   const grammarGuide = explanation ? `
     <details class="grammar-guide">
@@ -1928,19 +2180,9 @@ function grammarTopic(context = {}) {
       </div>` : ""}
     </details>` : "";
 
-  const start = (set, quizItems = set.items) => {
-    const topicId = `grammar:${set.id}`;
-    runQuiz(topicId, set.title, quizItems, makeQuestion, {
-      foxland: context.foxland,
-      ...(context.foxland ? { parents: homeTrail() } : {}),
-      itemId: it => it.id || it.q,
-      itemLabel: it => it.q,
-    });
-  };
-
   if (foxlandEnabled() && context.foxland) {
     const set = practiceSets.find(s => s.id === context.foxland.setId);
-    if (set) return start(set, shuffle([...set.items]).slice(0, context.foxland.count));
+    if (set) return startGrammarSet(set, shuffle([...set.items]).slice(0, context.foxland.count), { foxland: context.foxland, parents: homeTrail() });
   }
   renderContent(`
     <div class="panel">
@@ -1961,14 +2203,14 @@ function grammarTopic(context = {}) {
       </div>
     </div>`);
   document.querySelectorAll("button[data-grammar-set]").forEach(b => {
-    b.onclick = () => start(practiceSets[+b.dataset.grammarSet]);
+    b.onclick = () => startGrammarSet(practiceSets[+b.dataset.grammarSet]);
   });
   document.querySelectorAll("button[data-grammar-review]").forEach(b => {
     b.onclick = () => {
       const set = practiceSets[+b.dataset.grammarReview];
       const topicId = `grammar:${set.id}`;
       const reviewItems = set.items.filter(it => missedItems(topicId).some(m => m.id === String(it.id || it.q)));
-      start(set, reviewItems);
+      startGrammarSet(set, reviewItems, { reviewOnly: true });
     };
   });
 }
@@ -2206,7 +2448,7 @@ function readPassage(passage, reviewOnly = false) {
     log.attempts.push({ passageId, title: passage.title, at: new Date().toISOString(), review: !!reviewOnly, first: firstTry, answers });
     if (log.attempts.length > 400) log.attempts.splice(0, log.attempts.length - 400);
     saveReadingLog();
-    writeProgress(topicId, pct, total ? { correct, total } : null);
+    if (!reviewOnly) writeProgress(topicId, pct, total ? { correct, total } : null);
     const reward = recordGameCompletion(topicId, pct, correct, total || questions.length, { reviewOnly });
 
     // Show summary at top, scroll to it

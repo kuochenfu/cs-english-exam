@@ -34,6 +34,8 @@
   --info-bg: #eef8ff;
   --info-wash: #fbfdff;
 
+  --level-mid: #c79824;     /* chart mark for 60-79%; marks only, never text */
+
   --boss: #5b4aa8;
   --boss-strong: #45348d;
   --boss-line: #d8d0ff;
@@ -215,8 +217,6 @@ button:focus-visible, summary:focus-visible, a:focus-visible, input:focus-visibl
 ::selection { background: var(--selection); color: var(--text); }
 input, textarea, select { caret-color: var(--primary-dark); accent-color: var(--primary); }
 button:disabled { cursor: default; opacity: 0.55; }
-.progress-overview > div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; padding: 14px 0; border-bottom: 1px solid var(--border); }
-.progress-overview span { color: var(--muted); }
 .reset-section { margin-top: 32px; border-top: 1px solid var(--border); padding-top: 16px; }
 .reset-section summary { cursor: pointer; color: var(--muted); }
 button.danger { color: var(--bad); }
@@ -1144,7 +1144,7 @@ button.mode-button {
 }
 .skill-meter > span { display: block; height: 100%; width: var(--w); background: var(--locked-ink); }
 .skill-meter > .level-strong { background: var(--good-line); }
-.skill-meter > .level-practice { background: var(--gold-line); }
+.skill-meter > .level-practice { background: var(--level-mid); }
 .skill-meter > .level-focus { background: var(--bad-line); }
 .skill-detail { padding: 0 14px 12px; }
 .skill-detail p { margin: 6px 0; }
@@ -1166,4 +1166,69 @@ button.mode-button {
 button.rate { min-width: 52px; margin: 4px 0 0; padding: 8px 14px; }
 @media (max-width: 520px) {
   .skill-row > summary { grid-template-columns: 1fr auto; grid-template-areas: "name name" "level score" "meter meter"; }
+}
+
+/* ---------- Progress dashboard ---------- */
+.dashboard h3 { margin-top: 28px; }
+.dash-next-test { color: var(--info-ink); }
+.dash-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px; }
+button.dash-step { display: flex; align-items: center; gap: 12px; margin: 0; padding: 12px 14px; text-align: left; color: var(--text); }
+.dash-step b, .dash-step small { display: block; }
+.dash-step small { font-size: 0.9rem; font-weight: 400; color: var(--muted); }
+#dash-boss { margin: 10px 0 0; }
+.dash-step-icon { font-size: 1.4rem; }
+
+.dash-legend { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 0.9rem; color: var(--muted); }
+.dash-legend i { display: inline-block; width: 12px; height: 12px; margin-right: 6px; border-radius: 4px; }
+.dash-strong { background: var(--good-line); }
+.dash-practice { background: var(--level-mid); }
+.dash-focus { background: var(--bad-line); }
+.dash-done { background: var(--info-ink-soft); }
+.dash-none { background: var(--border); }
+
+.dash-topic > summary { grid-template-areas: "name level score" "bar bar bar" "counts counts counts"; }
+.dash-average { grid-area: level; }
+.dash-bar { grid-area: bar; display: flex; gap: 2px; height: 12px; }
+.dash-bar > span { flex: 1 1 0; min-width: 4px; }
+.dash-bar > span:first-child { border-radius: 6px 0 0 6px; }
+.dash-bar > span:last-child { border-radius: 0 6px 6px 0; }
+.dash-bar > span:only-child { border-radius: 6px; }
+.dash-counts { grid-area: counts; display: flex; flex-wrap: wrap; gap: 2px 14px; font-size: 0.9rem; color: var(--muted); }
+.dash-activities { list-style: none; margin: 8px 0 0; padding: 0; }
+.dash-activities li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 12px; padding: 4px 0; border-top: 1px solid var(--border); }
+.dash-activities button.link { margin: 0; text-align: left; }
+.dash-result { display: flex; align-items: center; gap: 10px; font-size: 0.9rem; color: var(--muted); }
+
+.dash-days { display: grid; grid-template-columns: repeat(14, 1fr); gap: 2px; margin-top: 32px; }
+.dash-day { position: relative; min-width: 0; border-radius: 6px; }
+.dash-day:hover, .dash-day:focus { background: var(--info-bg); }
+.dash-day:focus-visible { outline: 3px solid var(--primary-dark); }
+.dash-day-plot { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 120px; border-bottom: 1px solid var(--border); font-size: 0.9rem; }
+.dash-day-bar { width: 60%; max-width: 24px; height: calc(var(--h) * 90px); border-radius: 4px 4px 0 0; background: var(--info-ink-soft); }
+.dash-day-label { height: 1.5em; font-size: 0.8rem; color: var(--muted); white-space: nowrap; display: flex; justify-content: center; }
+.dash-day:hover::after, .dash-day:focus::after {
+  content: attr(data-tip);
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1;
+  padding: 4px 10px;
+  border-radius: 10px;
+  background: var(--text);
+  color: var(--card);
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+.dash-day:nth-child(-n+3)::after { left: 0; transform: none; }
+.dash-day:nth-child(n+12)::after { left: auto; right: 0; transform: none; }
+
+.dash-table { overflow-x: auto; }
+.dash-table table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.dash-table th, .dash-table td { padding: 8px 10px 8px 0; border-bottom: 1px solid var(--border); text-align: right; white-space: nowrap; }
+.dash-table th:first-child { text-align: left; white-space: normal; }
+.dash-table thead th { font-size: 0.9rem; color: var(--muted); }
+.dash-table tbody th { font-weight: 400; }
+@media (max-width: 520px) {
+  .dash-topic > summary { grid-template-areas: "name name" "level score" "bar bar" "counts counts"; }
 }

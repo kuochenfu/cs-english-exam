@@ -34,6 +34,7 @@ colors:
   good-wash-line: "#d3eadc"
   check-bg: "#edf7f0"
   check-line: "#c9dfcf"
+  level-mid: "#c79824"
   gold-bg: "#fff7d6"
   gold-line: "#ead77d"
   gold-ink: "#6b5710"
@@ -171,6 +172,7 @@ Rounded corners everywhere, on one scale: 6px marks, 10px chips and inputs, 12px
 - **Reading question:** `.qa-block` card containing `.qa-choice` radio rows; the checked row gets a `--primary` border.
 - **Voice picker:** `.voice-picker` label + select + Test button, wrapping on narrow screens.
 - **Progress bar:** `--border` track with an `--accent` fill, animated with `transform: scaleX`, and exposed as `role="progressbar"`.
+- **Progress dashboard:** four stat tiles, up to three next-step buttons, then one stacked bar per topic (`--good-line`, `--level-mid`, `--bad-line`, `--border` for not tried) with 2px gaps. Marks always come with a glyph, a count and a legend. The 14-day chart uses one color (`--info-ink-soft`) with a hover/focus tooltip. `--level-mid` is for marks only, never text.
 - **Anchor chart:** poster figure, guide grid, steps, dashed tip box, worked examples, and a green "Try it yourself" box.
 
 ## Do's and Don'ts

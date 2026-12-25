@@ -77,6 +77,12 @@
       "subtitle": "HMH Into Reading · Module 3 Weeks 1-3 and Module 4 Weeks 1-2",
       "grade": 5,
       "date": "2026-12-29",
+      "schedule": [
+        { "date": "2026-12-29", "label": "Listening, Spelling, Phonics, Grammar", "match": ["listen", "spell", "grammar"] },
+        { "date": "2026-12-31", "label": "Oral test", "match": ["reading:fin_oral_practice"] },
+        { "date": "2027-01-05", "label": "Writing", "match": ["reading:fin_opinion_essay"] },
+        { "date": "2027-01-06", "label": "Vocabulary, Reading", "match": ["vocab", "reading"] }
+      ],
       "module": "3 W1-3 + Module 4",
       "weeks": "1-2",
       "status": "Full practice ready (Module 4 generated; Module 3 picked from Quiz 2)",

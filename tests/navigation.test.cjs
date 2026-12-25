@@ -1493,3 +1493,110 @@ test('Fall Final spelling intros do not divide a word that the same quiz asks ab
   }
   assert.ok(checked >= 4);
 });
+
+// ---------- Progress dashboard ----------
+test('dashboard activity ids match the ids every full round saves, for all tests', () => {
+  for (const make of [harness, midtermHarness, quiz2Harness, finalHarness]) {
+    const h = make();
+    const ids = h.run('JSON.stringify(dashActivities().map(a => a.id))');
+    const list = JSON.parse(ids);
+    assert.equal(new Set(list).size, list.length);
+    h.run('progressScreen()');
+    assert.match(h.element('app').innerHTML, new RegExp(`<b>0 / ${list.length}</b><span>activities tried`));
+    const wrong = JSON.parse(h.run(`(() => {
+      const bad = [], real = runQuiz; let last;
+      runQuiz = (id, title, items, getQ, o = {}) => { last = o.progressId || id; };
+      for (const a of dashActivities()) {
+        if (!/^(grammar|spell):/.test(a.id) || a.id.includes('q1-') || /:(choose|type)$/.test(a.id)) continue;
+        const list = data.spelling.lists.find(l => 'spell:' + l.id === a.id);
+        if (list?.sortGame) continue;
+        a.open(); if (last !== a.id) bad.push([a.id, last]);
+      }
+      runQuiz = real; return JSON.stringify(bad);
+    })()`));
+    assert.deepEqual(wrong, []);
+  }
+});
+
+test('dashboard keeps not tried, weak and strong apart and suggests the soonest test first', () => {
+  const h = finalHarness();
+  h.run(`writeProgress('listen:' + data.listening.dialogues[0].id, 40, {correct:2,total:5});
+    writeProgress('grammar:main', 95, {correct:19,total:20}); writeProgress('grammar:main', 70, {correct:14,total:20});
+    progressScreen();`);
+  const html = h.element('app').innerHTML;
+  assert.match(html, /<b>2 \/ \d+<\/b><span>activities tried/);
+  assert.match(html, /Next: <b>Tue, Dec 29<\/b> \(in 4 days\)/);
+  assert.match(html, /70% · best 95%/);
+  const steps = JSON.parse(h.run('JSON.stringify(dashNextSteps(dashActivities()))'));
+  assert.deepEqual(steps.map(s => s.topic).sort(), ['grammar', 'listen', 'spell']);
+  assert.ok(steps.every(s => s.date === '2026-12-29'));
+  assert.equal(steps.find(s => s.topic === 'listen').level, 'focus');
+  assert.equal(steps.find(s => s.topic === 'grammar').level, 'none');
+  h.buttons().find(b => b.dataset.dashOpen === steps.find(s => s.topic === 'grammar').id).onclick();
+  assert.match(h.element('app').innerHTML, /Question <b>1<\/b>/);
+});
+
+test('dashboard drops finished test days and dates the oral and writing practice separately', () => {
+  const h = finalHarness('2027-01-02');
+  const steps = JSON.parse(h.run('JSON.stringify(dashNextSteps(dashActivities()))'));
+  assert.equal(steps[0].id, 'reading:fin_opinion_essay');
+  assert.deepEqual(steps.slice(1).map(s => s.topic).sort(), ['reading', 'vocab']);
+  assert.ok(!steps.some(s => s.id === 'reading:fin_oral_practice'));
+  const after = finalHarness('2027-01-10');
+  after.run('progressScreen()');
+  assert.doesNotMatch(after.element('app').innerHTML, /📅 Next/);
+  assert.equal(after.run('dashNextSteps(dashActivities()).length'), 3);
+});
+
+test('every test-day schedule entry points at real topics or activities', () => {
+  const h = finalHarness();
+  const bad = h.run(`JSON.stringify(currentExam.schedule.flatMap(s => s.match).filter(m => !TOPIC_META[m] && !dashActivities().some(a => a.id === m)))`);
+  assert.equal(bad, '[]');
+});
+
+test('reading level uses the logged first try; typed-answer practice is done, not scored', () => {
+  const h = finalHarness();
+  h.run(`const p = data.reading.passages[0]; const pid = p.id;
+    examReadingLog().attempts.push({passageId:pid,title:p.title,at:'2026-12-25T01:00:00Z',first:true,answers:[{ok:true},{ok:false},{ok:false},{short:'x'}]});
+    writeProgress('reading:'+pid, 100, {correct:3,total:3}); writeProgress('reading:fin_oral_practice', 0, {correct:0,total:2});`);
+  const got = JSON.parse(h.run(`JSON.stringify(dashActivities().filter(a => a.level !== 'none'))`));
+  assert.equal(got.find(a => a.id !== 'reading:fin_oral_practice').pct, 33);
+  assert.equal(got.find(a => a.id === 'reading:fin_oral_practice').level, 'done');
+});
+
+test('review-missed rounds never change a saved score or the round history', () => {
+  const h = finalHarness();
+  const answerAll = () => { for (let i = 0; i < 60 && h.choices().length; i++) {
+    const right = h.choices().find(b => b.dataset.idx === String(h.run('window.__right')));
+    right.onclick(); h.flush();
+  } };
+  h.run(`const realRun = runQuiz; runQuiz = (id, t, items, getQ, o) => realRun(id, t, items, it => { const q = getQ(it); window.__right = q.answer; return q; }, o);
+    const set = grammarSets()[1]; writeProgress('grammar:'+set.id, 50, {correct:1,total:2});
+    recordMissed('grammar:'+set.id, {id:String(set.items[0].id || set.items[0].q)}); grammarTopic();`);
+  h.buttons().find(b => 'grammarReview' in b.dataset).onclick(); answerAll();
+  assert.match(h.element('app').innerHTML, /Done!/);
+  assert.equal(h.run(`readProgress('grammar:'+set.id).best`), 50);
+  h.run(`const list = data.spelling.lists.find(l => l.quiz); writeProgress('spell:'+list.id, 50);
+    recordMissed('spell:'+list.id, {id:list.items[0].q}); phonicsQuiz(list, true);`);
+  answerAll();
+  assert.equal(h.run(`readProgress('spell:'+list.id).best`), 50);
+  h.run(`const words = data.spelling.lists.find(l => l.words); writeProgress('spell:'+words.id+':choose', 50);
+    recordMissed('spell:'+words.id+':choose', {id:words.words[0].word}); spellingChoiceQuiz(words, true);`);
+  answerAll();
+  assert.equal(h.run(`readProgress('spell:'+words.id+':choose').best`), 50);
+  h.run(`writeProgress('spell:'+words.id+':type', 50); recordMissed('spell:'+words.id+':type', {id:words.words[0].word}); dictation(words, true);`);
+  h.element('ans').disabled = false; h.element('ans').value = h.run('words.words[0].word'); h.element('f').onsubmit({ preventDefault() {} }); h.flush();
+  assert.equal(h.run(`readProgress('spell:'+words.id+':type').best`), 50);
+  assert.equal(h.run('Object.keys(ensureExamGame().history || {}).length'), 0);
+});
+
+test('round history keeps the first score, caps the rest, shows growth and clears on reset', () => {
+  const h = finalHarness();
+  h.run(`for (const pct of [40,50,60,60,60,70,70,70,80,80,80,90]) recordGameCompletion('grammar:main', pct, pct, 100); saveGame(); progressScreen();`);
+  const entry = JSON.parse(h.run(`JSON.stringify(ensureExamGame().history['grammar:main'])`));
+  assert.equal(entry.first.pct, 40); assert.equal(entry.recent.length, 10); assert.equal(entry.count, 12);
+  assert.match(h.element('app').innerHTML, /▲ 50/);
+  assert.match(h.element('app').innerHTML, /Fri, Dec 25: 12 rounds/);
+  h.context.confirm = () => true; h.element('reset-btn').onclick();
+  assert.match(h.element('app').innerHTML, /Finish the same activity twice/);
+});
