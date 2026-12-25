@@ -879,7 +879,7 @@ test('midterm reading: the correct choice is not usually the longest (no length 
 // ---------- Grade 5 Fall Quiz 2 (Module 3) ----------
 const quiz2 = Object.fromEntries(['vocabulary', 'spelling', 'grammar', 'reading', 'listening', 'game'].map(k => [k, JSON.parse(fs.readFileSync(`data/exams/2026-12-quiz2/${k}.json`))]));
 
-test('FoxLand offers two six-question missions only on Quiz 2, plus complete practice', () => {
+test('FoxLand offers two six-question missions only on tests with a FoxLand home, plus complete practice', () => {
   const h = quiz2Harness(); h.run('renderHome()');
   assert.match(h.element('app').innerHTML, /Small missions/);
   assert.equal(h.buttons().filter(b => b.dataset.foxQuest).length, 2);
@@ -891,8 +891,9 @@ test('FoxLand offers two six-question missions only on Quiz 2, plus complete pra
     h.element('back-btn').onclick();
     assert.match(h.element('app').innerHTML, /Small missions/);
   }
-  h.run("currentExam.id='2026-11-midterm'; renderHome()");
-  assert.doesNotMatch(h.element('app').innerHTML, /Small missions/);
+  const m = midtermHarness(); m.run('renderHome()');
+  assert.doesNotMatch(m.element('app').innerHTML, /Small missions/);
+  assert.match(m.element('app').innerHTML, /Quest Map/);
 });
 
 test('a finished FoxLand mission earns stars once without replacing full scores or finishing daily missions', () => {
@@ -1327,12 +1328,13 @@ function finalHarness(day = '2026-12-25') {
   return h;
 }
 
-test('the Fall Final is the current test, with its own missions and badges on the standard home', () => {
+test('the Fall Final is the current test, with its own missions and badges on the FoxLand home', () => {
   const index = JSON.parse(fs.readFileSync('data/exams.json'));
   assert.equal(index.currentExamId, '2027-01-final');
   const h = finalHarness(); h.run('renderHome()');
   const html = h.element('app').innerHTML;
-  assert.match(html, /Module 3 W1-3 \+ Module 4 W1-2 words/);
+  assert.match(html, /Small missions/);
+  assert.match(html, /MODULES 3–4/);
   assert.equal((html.match(/class="badge locked"/g) || []).length, 10);
   assert.equal((html.match(/data-mission-topic=/g) || []).length, 4);
   const spell = new Set(final.spelling.lists.flatMap(l => [l.id, `${l.id}:type`]).map(id => `spell:${id}`));
@@ -1379,8 +1381,9 @@ test('Fall Final authored data is valid and has no length giveaway', () => {
     else if (l.sortGame) unique(Object.values(l.groups).flat(), l.id);
     else for (const w of l.words) assert.match(w.sentence, new RegExp(`\\b${w.word}\\b`, 'i'), w.word);
   }
-  unique(final.grammar.practiceSets.flatMap(s => s.items.map(i => i.id)), 'grammar');
-  final.grammar.practiceSets.forEach(s => s.items.forEach(q => mcq(q, q.id)));
+  const grammarItems = [...final.grammar.items, ...final.grammar.practiceSets.flatMap(s => s.items)];
+  unique(grammarItems.map(i => i.id), 'grammar');
+  grammarItems.forEach(q => mcq(q, q.id));
   for (const p of final.reading.passages) {
     unique(p.questions.map(q => q.q), p.id);
     assert.ok(p.image && fs.existsSync(p.image) && p.imageAlt, p.id + ' picture');
@@ -1396,4 +1399,97 @@ test('Fall Final authored data is valid and has no length giveaway', () => {
   const qs = all.filter(q => q.choices.length >= 3);
   const longest = qs.filter(q => { const L = q.choices.map(c => c.length), max = Math.max(...L); return L[q.answer] === max && L.filter(l => l === max).length === 1; }).length;
   assert.ok(longest / qs.length <= 0.35, `${longest}/${qs.length}`);
+});
+
+test('the Fall Final has the same menu structure as Quiz 2', () => {
+  // Same home blocks, in the same order.
+  const blocks = h => { h.run('renderHome()'); return [...h.element('app').innerHTML.matchAll(/class="(fox-hero|fox-missions|fox-hands-on|fox-base|panel fox-practice|fox-full-practice|fox-badge-drawer)"/g)].map(m => m[1]); };
+  assert.deepEqual(blocks(finalHarness()), blocks(quiz2Harness()));
+  // Vocabulary: weekly reviews, then stories, then use-the-word, then the mix.
+  assert.deepEqual(final.vocabulary.practiceSets.map(s => s.id), ['m3_week1_review', 'm3_week2_review', 'm3_week3_review', 'm4_week1_review', 'm4_week2_review', 'm3_story_cloze', 'm4_story_cloze', 'm3_use_the_word', 'm4_use_the_word', 'final_mixed']);
+  // Spelling: dictation lists, then sort games, then quizzes; every Quiz 2 list is still here.
+  const kinds = e => e.spelling.lists.map(l => l.quiz ? 2 : l.sortGame ? 1 : 0);
+  for (const e of [quiz2, final]) assert.deepEqual(kinds(e), [...kinds(e)].sort());
+  const ids = final.spelling.lists.map(l => l.id);
+  for (const l of quiz2.spelling.lists) assert.ok(ids.includes(l.id), l.id);
+  assert.equal(final.grammar.items.length, quiz2.grammar.items.length);
+});
+
+test('Fall Final FoxLand missions, repairs, evidence, and comic are valid', () => {
+  const { foxland } = final.game;
+  const h = finalHarness();
+  for (const id of ['signals', 'rescue']) { h.run(`startFoxlandQuest('${id}')`); assert.match(h.element('app').innerHTML, /of 6/); }
+  assert.match(h.element('app').innerHTML, /Get the train rolling/);
+  for (const id of foxland.home.grammarSets) assert.ok(final.grammar.practiceSets.some(s => s.id === id), id);
+  const repaired = {
+    'be-adjective': 'The mountain trail is dangerous today.', 'adjective-noun': 'FoxBot found a quiet place to rest.',
+    'get-adjective': 'The crew got hungry after the long ride.', 'verb-adverb': 'The crew packed the wagon carefully before sunrise.',
+    'y-to-ily': 'FoxBot crossed the river easily last night.', 'good-well': 'Our cook bakes bread well every morning.',
+    'same-form': 'The horses ran fast to the barn.', 'adverb-adjective': 'This lantern is really bright at night.'
+  };
+  assert.equal(new Set(foxland.foxbot.map(q => q.id)).size, 12);
+  assert.equal(foxland.foxbot.filter(q => q.errorIndex === null).length, 4);
+  for (const q of foxland.foxbot.filter(q => q.errorIndex !== null)) {
+    assert.equal(new Set(q.choices).size, 4, q.id);
+    assert.equal(q.tokens.map((t, i) => i === q.errorIndex ? q.choices[q.answer] : t).join(' '), repaired[q.id]);
+    assert.ok(!new RegExp(`\\b${q.choices[q.answer]}\\b`, 'i').test(q.hint), q.id + ' hint names the answer');
+  }
+  for (const c of foxland.detective) {
+    const p = final.reading.passages.find(p => p.id === c.passageId);
+    h.context.testPassage = p;
+    const paras = h.run('foxlandEvidenceParagraphs(testPassage)');
+    const sentences = paras.flatMap(p => p.sentences || []);
+    assert.ok(paras.find(p => p.number === c.paragraph)?.sentences.includes(c.evidence), c.id);
+    for (const ev of [c.evidence, ...(c.alsoAccept || [])]) {
+      assert.ok(sentences.includes(ev), `${c.id}: ${ev}`);
+      h.run(`foxlandInteractive('detective','${c.id}')`);
+      foxClick(h, 'foxChoice', p.questions[c.questionIndex].answer); h.element('fox-interactive-next').onclick();
+      foxClick(h, 'foxEvidence', sentences.indexOf(ev));
+      assert.doesNotMatch(h.element('app').innerHTML, /That needs another look/, `${c.id}: ${ev}`);
+    }
+  }
+  assert.equal(foxland.comic.panels.length, 3);
+  for (const f of [foxland.comic.image, foxland.home.image]) assert.equal(fs.readFileSync(f).subarray(8, 12).toString(), 'WEBP');
+});
+
+// A guide example that repeats a quiz item gives the answer away. A sentence repeats
+// an item when they share 3 content words (or all of them, if the example has only 2).
+const STOP = new Set('a an the and or but so to of in on at for with from by is are was were be been am i you he she it we they his her my our your their this that these those not very really too do does did has have had'.split(' '));
+const contentWords = t => new Set((String(t).replace(/<[^>]+>/g, '').toLowerCase().match(/[a-z']+/g) || []).filter(w => !STOP.has(w)));
+function guideOverlaps(examples, items) {
+  const hits = [];
+  for (const example of examples) {
+    const words = [...contentWords(example)];
+    if (words.length < 2) continue;
+    for (const it of items) {
+      const answer = String(it.choices[it.answer]);
+      const parts = answer.split(' / ');
+      const filled = it.q.includes('____') ? it.q.replace(/____/g, () => parts.length > 1 ? parts.shift() : parts[0]) : it.q;
+      const texts = [filled, ...it.choices].map(contentWords);
+      if (texts.some(t => words.filter(w => t.has(w)).length >= Math.min(3, words.length))) hits.push(`${example} <-> ${it.id}`);
+    }
+  }
+  return hits;
+}
+
+test('Fall Final grammar guide examples do not repeat quiz items', () => {
+  const items = [...final.grammar.items, ...final.grammar.practiceSets.flatMap(s => s.items)];
+  // The checker must catch the real repeats found by reviewers in earlier versions.
+  for (const old of ['The rain fell heavily.', 'They worked hard all day.', 'The bread smells delicious.', 'The bridge looks dangerous.', 'She looked angrily at the class.', 'two red boots'])
+    assert.ok(guideOverlaps([old], items).length, 'checker misses: ' + old);
+  // Example sentences and phrases inside formulas, Chinese explanations, and tips count too.
+  const { cards, tips } = final.grammar.explanation;
+  const inline = [...cards.flatMap(c => [...c.formula.split(' · '), c.meaning]), ...tips].flatMap(t => t.match(/[A-Za-z][A-Za-z' ]+/g) || []);
+  const examples = [...cards.flatMap(c => c.examples), ...inline.filter(t => t.trim().split(' ').length >= 3 && !/^What does the adverb modify/.test(t))];
+  assert.deepEqual(guideOverlaps(examples, items), []);
+});
+
+test('Fall Final spelling intros do not divide a word that the same quiz asks about', () => {
+  let checked = 0;
+  for (const l of final.spelling.lists.filter(l => l.quiz)) for (const m of l.intro.matchAll(/([a-z]+) \| ([a-z]+)/g)) {
+    checked++;
+    const word = m[1] + m[2];
+    for (const it of l.items) assert.ok(!contentWords(`${it.q} ${it.choices[it.answer].replace(/ \| /g, '')}`).has(word), `${l.id}: ${word}`);
+  }
+  assert.ok(checked >= 4);
 });

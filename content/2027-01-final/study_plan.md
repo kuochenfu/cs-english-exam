@@ -50,7 +50,7 @@ Shaded (bonus) words are in italics. Module 4 Week 3 is on the list (1/11-1/20) 
 | Game | Badge art from the midterm and Quiz 2 | `game.json` missions and badge rules |
 
 - Oral and writing practice live in the Reading topic because it already supports typed answers with sample answers. No new topic or code was needed.
-- FoxLand stays Quiz 2 only.
+- Since 2026-12-25 the Final uses the same FoxLand home and menu order as Quiz 2, at the user's request (`foxland.md`). The weekly Module 3 vocabulary reviews, the full Module 3 spelling quizzes, and a 24-question grammar Mixed Practice were added so that no Quiz 2 menu is missing.
 - Every Module 3 word lists all Module 4 words in `avoid[]`, so its reviewed Quiz 2 choices do not change.
 - Module 4 definitions, sentences, and passages are self-written. The oral samples use general facts, not the textbook's text, which we do not have.
 
@@ -63,7 +63,7 @@ Two reviewers (reading/listening; vocabulary/spelling/grammar) read every new it
 
 ## Independent review (2026-12-25)
 
-One reviewer compared the four textbook grammar sets, the new Lesson 11-12 items, and the guide with the photos. All 96 textbook answers were right. Fixed before release: a second correct answer (*enormous* desert), story questions that lost their context when shuffled, *lately* as a wrong choice with no sentence, and guide examples that repeated quiz items. Review Quizzes 10-11 have not had an independent review.
+One reviewer compared the four textbook grammar sets, the new Lesson 11-12 items, and the guide with the photos. All 96 textbook answers were right. Fixed before release: a second correct answer (*enormous* desert), story questions that lost their context when shuffled, *lately* as a wrong choice with no sentence, and guide examples that repeated quiz items. A second reviewer then worked out all 30 answers in Review Quizzes 10-11 from the photos: no defects. One arguable wrong choice (*doesn't drive*) was replaced.
 
 ## Missing reference material
 

@@ -1,0 +1,6 @@
+{
+  "image": "assets/2027-01-final/foxland/telegram-comic.webp",
+  "styleReference": "assets/2026-12-quiz2/foxland/rescue-comic.webp",
+  "prompt": "Three equal vertical comic panels side by side, thin cream gutters, no text. Same warm watercolor storybook style and characters: orange fox with teal scarf, small cream-and-teal robot. Friendly old American West, around 1870. Panel 1: at a small prairie railroad station the robot catches a paper flying in the wind while the fox watches. Panel 2: the fox studies a forked trail while the robot holds a brass compass and a lantern. Panel 3: beside a sod house, a smiling cream cat shows a giant pie to the happy fox and robot. Characters inside their own panel, near the center. Safe, cheerful, no weapons. 16:9.",
+  "export": "cwebp -q 86 -resize 1280 720"
+}

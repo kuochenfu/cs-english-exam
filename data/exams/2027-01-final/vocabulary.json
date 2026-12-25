@@ -1662,6 +1662,567 @@
   ],
   "practiceSets": [
     {
+      "id": "m3_week1_review",
+      "title": "Module 3 Review — Week 1",
+      "description": "alarming, confer, consequence, evacuation, reservoir, victim, widespread, seismograph. First match each word to its meaning, then use it in a disaster sentence.",
+      "items": [
+        {
+          "q": "1. Which word means: <i>\"causing worry or fear because something bad may happen\"</i>",
+          "choices": [
+            "lateral",
+            "widespread",
+            "alarming",
+            "prior"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "2. Which word means: <i>\"to talk together to share ideas, compare, or decide something\"</i>",
+          "choices": [
+            "track",
+            "radiate",
+            "confer",
+            "trigger"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "3. Which word means: <i>\"a result or effect of an action or event\"</i>",
+          "choices": [
+            "consequence",
+            "maintenance",
+            "foundation",
+            "destruction"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "4. Which word means: <i>\"the act of moving people away from a dangerous place to somewhere safe\"</i>",
+          "choices": [
+            "evacuation",
+            "destruction",
+            "category",
+            "maintenance"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "5. Which word means: <i>\"a lake, often made by people, where a large supply of water is stored\"</i>",
+          "choices": [
+            "surge",
+            "reservoir",
+            "region",
+            "foundation"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "6. Which word means: <i>\"a person or animal that is hurt, killed, or harmed by something such as a disaster\"</i>",
+          "choices": [
+            "region",
+            "victim",
+            "seismograph",
+            "magnitude"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "7. Which word means: <i>\"found or happening over a large area or among many people\"</i>",
+          "choices": [
+            "lateral",
+            "alarming",
+            "parallel",
+            "widespread"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "8. Which word means: <i>\"a machine that measures and records how strongly the ground shakes during an earthquake\"</i>",
+          "choices": [
+            "seismograph",
+            "magnitude",
+            "reservoir",
+            "maintenance"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "9. Before deciding whether to close the schools, the principal wanted to ____ with the teachers about the storm.",
+          "choices": [
+            "trigger",
+            "track",
+            "confer",
+            "radiate"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "10. Scientists grew worried when the number of small earthquakes under the volcano rose at a truly ____ rate.",
+          "choices": [
+            "parallel",
+            "prior",
+            "widespread",
+            "alarming"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "11. Power lines fell in every county, from the mountains to the coast, so the damage was ____ rather than local.",
+          "choices": [
+            "widespread",
+            "modified",
+            "lateral",
+            "prior"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "12. After the volcano erupted, the ash that ruined the crops was a serious ____ for the farmers.",
+          "choices": [
+            "seismograph",
+            "reservoir",
+            "foundation",
+            "consequence"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "13. Because a hurricane was coming, the mayor ordered the ____ of everyone living near the beach.",
+          "choices": [
+            "victim",
+            "destruction",
+            "evacuation",
+            "maintenance"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "14. During the long dry summer, the water level in the town's ____ dropped so low that people had to save water.",
+          "choices": [
+            "surge",
+            "reservoir",
+            "region",
+            "foundation"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "15. The rescue team searched the fallen building for hours until they found the last ____, who was tired but alive.",
+          "choices": [
+            "seismograph",
+            "victim",
+            "category",
+            "magnitude"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "16. The needle of the ____ swung back and forth, drawing jagged lines as the ground shook.",
+          "choices": [
+            "surge",
+            "seismograph",
+            "reservoir",
+            "foundation"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "m3_week2_review",
+      "title": "Module 3 Review — Week 2",
+      "description": "destruction, literally, magnitude, maintenance, modified, parallel, prior, radiate, thrust, trigger, lateral. Meanings first, then earthquake and volcano sentences.",
+      "items": [
+        {
+          "q": "1. Which word means: <i>\"great damage that ruins or destroys something\"</i>",
+          "choices": [
+            "foundation",
+            "destruction",
+            "magnitude",
+            "maintenance"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "2. Which word means: <i>\"really; in an exact, true way, not just as a figure of speech\"</i>",
+          "choices": [
+            "literally",
+            "gradually",
+            "eventually",
+            "suddenly"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "3. Which word means: <i>\"the size or strength of something, such as an earthquake\"</i>",
+          "choices": [
+            "magnitude",
+            "consequence",
+            "region",
+            "foundation"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "4. Which word means: <i>\"the work of keeping something in good condition\"</i>",
+          "choices": [
+            "evacuation",
+            "destruction",
+            "foundation",
+            "maintenance"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "5. Which word means: <i>\"changed a little to make something work better or fit a new use\"</i>",
+          "choices": [
+            "anchored",
+            "prior",
+            "mobile",
+            "modified"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "6. Which word means: <i>\"side by side and always the same distance apart, never meeting\"</i>",
+          "choices": [
+            "parallel",
+            "anchored",
+            "widespread",
+            "lateral"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "7. Which word means: <i>\"earlier; coming before something else\"</i>",
+          "choices": [
+            "prior",
+            "mobile",
+            "alarming",
+            "lateral"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "8. Which word means: <i>\"to spread out in every direction from a center\"</i>",
+          "choices": [
+            "trigger",
+            "confer",
+            "radiate",
+            "thrust"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "9. Which word means: <i>\"to push something suddenly and with force\"</i>",
+          "choices": [
+            "track",
+            "thrust",
+            "trigger",
+            "radiate"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "10. Which word means: <i>\"to cause something to start or happen\"</i>",
+          "choices": [
+            "trigger",
+            "radiate",
+            "confer",
+            "track"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "11. Which word means: <i>\"toward or at the side; sideways\"</i>",
+          "choices": [
+            "parallel",
+            "lateral",
+            "prior",
+            "mobile"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "12. The earthquake left a trail of ____: fallen walls, broken bridges, and cracked roads.",
+          "choices": [
+            "destruction",
+            "magnitude",
+            "foundation",
+            "maintenance"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "13. When Mia said the wave was as tall as a house, she meant it ____; the wave really was that tall.",
+          "choices": [
+            "eventually",
+            "carefully",
+            "gradually",
+            "literally"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "14. The news said the earthquake's ____ was 6.8, which made it the strongest one in fifty years.",
+          "choices": [
+            "maintenance",
+            "foundation",
+            "consequence",
+            "magnitude"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "15. Without regular ____, the old storm wall cracked and could not hold back the floodwater.",
+          "choices": [
+            "destruction",
+            "maintenance",
+            "magnitude",
+            "evacuation"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "16. The town did not build a brand-new sea wall; it used a ____ version of the old wall with a few extra feet of concrete on top.",
+          "choices": [
+            "lateral",
+            "parallel",
+            "mobile",
+            "modified"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "17. The two cracks ran ____ to each other across the parking lot, side by side like railroad tracks.",
+          "choices": [
+            "anchored",
+            "lateral",
+            "prior",
+            "parallel"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "18. Weeks ____ to the eruption, the ground near the volcano swelled up like a balloon.",
+          "choices": [
+            "prior",
+            "lateral",
+            "parallel",
+            "mobile"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "19. Heat from the hot lava ____ in every direction, so no one could stand near it.",
+          "choices": [
+            "tracked",
+            "triggered",
+            "thrust",
+            "radiated"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "20. As the plates crashed together, the rock was ____ upward to form a tall mountain ridge.",
+          "choices": [
+            "radiated",
+            "triggered",
+            "thrust",
+            "tracked"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "21. Scientists fear that one small earthquake could ____ a much bigger one along the same fault.",
+          "choices": [
+            "track",
+            "confer",
+            "trigger",
+            "radiate"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "22. In a ____ fault, the two sides of the ground slide sideways past each other instead of up and down.",
+          "choices": [
+            "mobile",
+            "lateral",
+            "prior",
+            "widespread"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "m3_week3_review",
+      "title": "Module 3 Review — Week 3",
+      "description": "anchored, category, eventually, foundation, mobile, region, surge, track. Meanings first, then hurricane and flood sentences.",
+      "items": [
+        {
+          "q": "1. Which word means: <i>\"held firmly in place so it cannot move or float away\"</i>",
+          "choices": [
+            "anchored",
+            "mobile",
+            "modified",
+            "parallel"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "2. Which word means: <i>\"a group of things that are alike in some way; for hurricanes, a number from 1 to 5 that shows how strong the storm is\"</i>",
+          "choices": [
+            "region",
+            "category",
+            "surge",
+            "foundation"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "3. Which word means: <i>\"in the end, after a long time or after many things have happened\"</i>",
+          "choices": [
+            "immediately",
+            "eventually",
+            "literally",
+            "suddenly"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "4. Which word means: <i>\"the strong base that a building stands on, usually under the ground\"</i>",
+          "choices": [
+            "foundation",
+            "maintenance",
+            "region",
+            "reservoir"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "5. Which word means: <i>\"able to move or be moved easily from place to place\"</i>",
+          "choices": [
+            "mobile",
+            "anchored",
+            "lateral",
+            "prior"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "6. Which word means: <i>\"a large area or part of a country or the world\"</i>",
+          "choices": [
+            "surge",
+            "reservoir",
+            "category",
+            "region"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "7. Which word means: <i>\"a sudden, strong rise or rush, such as ocean water pushed onto land by a storm\"</i>",
+          "choices": [
+            "reservoir",
+            "region",
+            "surge",
+            "magnitude"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "8. Which word means: <i>\"to follow and watch the path of something as it moves\"</i>",
+          "choices": [
+            "track",
+            "thrust",
+            "confer",
+            "trigger"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "9. The fishing boats stayed in place during the storm because they were ____ firmly to the sea floor.",
+          "choices": [
+            "anchored",
+            "mobile",
+            "parallel",
+            "modified"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "10. Lightning, earthquakes, and floods fit in the same ____: natural events that can be dangerous.",
+          "choices": [
+            "foundation",
+            "category",
+            "surge",
+            "region"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "11. The volcano rumbled and smoked for weeks, and ____ it erupted, sending ash high into the sky.",
+          "choices": [
+            "eventually",
+            "carefully",
+            "immediately",
+            "literally"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "12. Before building the tall hotel, workers dug deep into the rock to lay a strong ____.",
+          "choices": [
+            "reservoir",
+            "foundation",
+            "region",
+            "category"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "13. A ____ clinic on wheels drove from village to village to help people after the earthquake.",
+          "choices": [
+            "mobile",
+            "prior",
+            "lateral",
+            "anchored"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "14. The hurricane hit the whole coastal ____, from the fishing villages in the north to the big city in the south.",
+          "choices": [
+            "category",
+            "region",
+            "surge",
+            "reservoir"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "15. A wall of seawater called a storm ____ flooded the streets near the harbor.",
+          "choices": [
+            "victim",
+            "surge",
+            "region",
+            "foundation"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "16. Weather satellites ____ the hurricane day and night so people know where it is heading.",
+          "choices": [
+            "thrust",
+            "track",
+            "confer",
+            "radiate"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
       "id": "m4_week1_review",
       "title": "Module 4 Review — Week 1",
       "description": "consist, handy, hardship, knowledge, post, slogan, typical, patriotic. Meanings first, then sentences.",
@@ -1996,8 +2557,135 @@
       ]
     },
     {
+      "id": "m3_story_cloze",
+      "title": "Story (Module 3) — Hurricane Rosa Comes to Bayport",
+      "description": "Choose the word that completes each blank in the story. Word bank: track, category, alarming, confer, surge, consequence, evacuation, mobile, anchored, eventually, widespread, victim. Some choices are other Module 3 words.",
+      "items": [
+        {
+          "q": "Blank 1: On Monday, weather scientists began to ____ a hurricane named Rosa as it moved across the warm ocean toward Bayport.",
+          "choices": [
+            "confer",
+            "trigger",
+            "radiate",
+            "track"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "Blank 2: By Tuesday, Rosa had grown to a ____ 4 storm, and its winds were getting stronger by the hour.",
+          "choices": [
+            "foundation",
+            "category",
+            "region",
+            "surge"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Blank 3: By Tuesday, Rosa's winds were getting stronger at a truly ____ speed.",
+          "choices": [
+            "widespread",
+            "anchored",
+            "alarming",
+            "mobile"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Blank 4: The mayor met with the fire chief and the harbor captain to ____ about a plan.",
+          "choices": [
+            "radiate",
+            "confer",
+            "thrust",
+            "track"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Blank 5: They knew that Rosa's storm ____ could push seawater three blocks into town.",
+          "choices": [
+            "category",
+            "region",
+            "surge",
+            "victim"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Blank 6: They also knew that staying behind during the storm could have a deadly ____.",
+          "choices": [
+            "consequence",
+            "category",
+            "evacuation",
+            "foundation"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Blank 7: That afternoon, the mayor ordered the ____ of every home near the beach.",
+          "choices": [
+            "foundation",
+            "evacuation",
+            "consequence",
+            "victim"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Blank 8: Buses carried families inland, and a ____ medical van followed them to the school shelter.",
+          "choices": [
+            "mobile",
+            "prior",
+            "parallel",
+            "lateral"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Blank 9: Down at the harbor, fishermen made sure their boats were ____ with extra chains.",
+          "choices": [
+            "anchored",
+            "mobile",
+            "widespread",
+            "alarming"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Blank 10: Rosa struck on Thursday night. The wind howled for hours, but ____ the storm moved north, and the sun came out.",
+          "choices": [
+            "carefully",
+            "literally",
+            "eventually",
+            "rarely"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Blank 11: In the morning, the damage was ____: fallen trees blocked roads all across the region.",
+          "choices": [
+            "prior",
+            "lateral",
+            "widespread",
+            "anchored"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Blank 12: Because everyone had left in time, not a single ____ was found in the flooded neighborhood.",
+          "choices": [
+            "region",
+            "surge",
+            "category",
+            "victim"
+          ],
+          "answer": 3
+        }
+      ]
+    },
+    {
       "id": "m4_story_cloze",
-      "title": "Story — The Millers Go West",
+      "title": "Story (Module 4) — The Millers Go West",
       "description": "Choose the word that completes each blank in the story. All twelve answers are Module 4 words.",
       "items": [
         {
@@ -2119,6 +2807,133 @@
             "knowledge"
           ],
           "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "m3_use_the_word",
+      "title": "Which Sentence Uses the Word Correctly? — Module 3",
+      "description": "Read all four sentences. Only one uses the word with the right meaning and the right part of speech.",
+      "items": [
+        {
+          "q": "1. Which sentence uses <b>widespread</b> correctly?",
+          "choices": [
+            "She widespread the butter on her toast before breakfast.",
+            "The tiny puddle under the kitchen sink was widespread.",
+            "The crack was so widespread that only one brick in the wall was broken.",
+            "The flu was widespread, so many students in every class were home sick."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "2. Which sentence uses <b>confer</b> correctly?",
+          "choices": [
+            "Please confer your muddy boots at the door before you come in.",
+            "The volcano conferred hot lava down the side of the mountain.",
+            "Tom conferred all by himself in his room all day and talked to no one at all.",
+            "The coaches conferred quietly before deciding who would kick last."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "3. Which sentence uses <b>radiate</b> correctly?",
+          "choices": [
+            "Warmth radiates from the wood stove and fills the whole cabin.",
+            "Mom radiated the bags of groceries from the car to the kitchen.",
+            "The ripples radiated inward and got smaller until they met at one tiny point.",
+            "The radiate of the sun was so bright that I had to wear sunglasses."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "4. Which sentence uses <b>trigger</b> correctly?",
+          "choices": [
+            "We triggered the birthday cake into eight equal pieces.",
+            "The quiet library triggered softly all afternoon.",
+            "A loud noise can trigger an avalanche on a snowy mountain.",
+            "The firefighters triggered the fire, so it finally stopped burning."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "5. Which sentence uses <b>magnitude</b> correctly?",
+          "choices": [
+            "The magnitude of the earthquake was so great that buildings fell in three cities.",
+            "The magnitude of the soft whisper was so huge that no one in the whole room could hear it.",
+            "I used a magnitude to look closely at the tiny bug on the leaf.",
+            "We magnituded the box with tape so it would not open."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "6. Which sentence uses <b>literally</b> correctly?",
+          "choices": [
+            "He spoke so literally and quietly that nobody sitting in the back row could hear a word.",
+            "I literally ate a million cookies at the party yesterday.",
+            "The room was literally empty; there was not one chair or person inside.",
+            "She literally the book back on the shelf after reading it."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "7. Which sentence uses <b>mobile</b> correctly?",
+          "choices": [
+            "The giant oak tree is mobile, so it has stood in one spot for 200 years.",
+            "Because the clinic is mobile, it can drive to a new village each day.",
+            "The mobile rock sat stuck deep in the ground and never moved at all.",
+            "Please mobile the chairs to the back of the room after the meeting."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "8. Which sentence uses <b>foundation</b> correctly?",
+          "choices": [
+            "Dad drank a cold glass of foundation after he finished mowing the lawn.",
+            "The builders checked the foundation to make sure the house would not sink.",
+            "She foundationed the tent carefully before the storm arrived.",
+            "We climbed up to the foundation of the tower to see the view from the top."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "9. Which sentence uses <b>eventually</b> correctly?",
+          "choices": [
+            "The bell rang, and eventually, in less than one second, everyone stood up.",
+            "The puppy was so eventually that we fed it twice.",
+            "After many tries, the baby bird eventually learned to fly.",
+            "Eventually is my favorite day of the week because there is no school."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "10. Which sentence uses <b>anchored</b> correctly?",
+          "choices": [
+            "We anchored our sandwiches quickly and then went out to play.",
+            "The anchored boat drifted all the way across the big lake by itself during the night.",
+            "The balloon was anchored, so it floated away into the sky.",
+            "The heavy bookcase was anchored to the wall so it would not tip over."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "11. Which sentence uses <b>consequence</b> correctly?",
+          "choices": [
+            "Rain is a consequence of puddles, because puddles make clouds.",
+            "My consequence is a black-and-white dog named Max who loves to swim in the lake.",
+            "She consequenced the race and won first place.",
+            "One consequence of skipping breakfast is feeling hungry before lunch."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "12. Which sentence uses <b>parallel</b> correctly?",
+          "choices": [
+            "The two streets are parallel, and they cross at the corner by the bank.",
+            "He paralleled the cookies into a jar for his grandmother.",
+            "My cat is parallel because she sleeps in the sun all day.",
+            "The two lines on the road are parallel, so they never touch."
+          ],
+          "answer": 3
         }
       ]
     },
@@ -2413,260 +3228,6 @@
             "complaint / residence"
           ],
           "answer": 1
-        }
-      ]
-    },
-    {
-      "id": "m3_story_cloze",
-      "title": "Story — Hurricane Rosa Comes to Bayport",
-      "description": "Choose the word that completes each blank in the story. Word bank: track, category, alarming, confer, surge, consequence, evacuation, mobile, anchored, eventually, widespread, victim. Some choices are other Module 3 words.",
-      "items": [
-        {
-          "q": "Blank 1: On Monday, weather scientists began to ____ a hurricane named Rosa as it moved across the warm ocean toward Bayport.",
-          "choices": [
-            "confer",
-            "trigger",
-            "radiate",
-            "track"
-          ],
-          "answer": 3
-        },
-        {
-          "q": "Blank 2: By Tuesday, Rosa had grown to a ____ 4 storm, and its winds were getting stronger by the hour.",
-          "choices": [
-            "foundation",
-            "category",
-            "region",
-            "surge"
-          ],
-          "answer": 1
-        },
-        {
-          "q": "Blank 3: By Tuesday, Rosa's winds were getting stronger at a truly ____ speed.",
-          "choices": [
-            "widespread",
-            "anchored",
-            "alarming",
-            "mobile"
-          ],
-          "answer": 2
-        },
-        {
-          "q": "Blank 4: The mayor met with the fire chief and the harbor captain to ____ about a plan.",
-          "choices": [
-            "radiate",
-            "confer",
-            "thrust",
-            "track"
-          ],
-          "answer": 1
-        },
-        {
-          "q": "Blank 5: They knew that Rosa's storm ____ could push seawater three blocks into town.",
-          "choices": [
-            "category",
-            "region",
-            "surge",
-            "victim"
-          ],
-          "answer": 2
-        },
-        {
-          "q": "Blank 6: They also knew that staying behind during the storm could have a deadly ____.",
-          "choices": [
-            "consequence",
-            "category",
-            "evacuation",
-            "foundation"
-          ],
-          "answer": 0
-        },
-        {
-          "q": "Blank 7: That afternoon, the mayor ordered the ____ of every home near the beach.",
-          "choices": [
-            "foundation",
-            "evacuation",
-            "consequence",
-            "victim"
-          ],
-          "answer": 1
-        },
-        {
-          "q": "Blank 8: Buses carried families inland, and a ____ medical van followed them to the school shelter.",
-          "choices": [
-            "mobile",
-            "prior",
-            "parallel",
-            "lateral"
-          ],
-          "answer": 0
-        },
-        {
-          "q": "Blank 9: Down at the harbor, fishermen made sure their boats were ____ with extra chains.",
-          "choices": [
-            "anchored",
-            "mobile",
-            "widespread",
-            "alarming"
-          ],
-          "answer": 0
-        },
-        {
-          "q": "Blank 10: Rosa struck on Thursday night. The wind howled for hours, but ____ the storm moved north, and the sun came out.",
-          "choices": [
-            "carefully",
-            "literally",
-            "eventually",
-            "rarely"
-          ],
-          "answer": 2
-        },
-        {
-          "q": "Blank 11: In the morning, the damage was ____: fallen trees blocked roads all across the region.",
-          "choices": [
-            "prior",
-            "lateral",
-            "widespread",
-            "anchored"
-          ],
-          "answer": 2
-        },
-        {
-          "q": "Blank 12: Because everyone had left in time, not a single ____ was found in the flooded neighborhood.",
-          "choices": [
-            "region",
-            "surge",
-            "category",
-            "victim"
-          ],
-          "answer": 3
-        }
-      ]
-    },
-    {
-      "id": "m3_use_the_word",
-      "title": "Which Sentence Uses the Word Correctly? — Module 3",
-      "description": "Read all four sentences. Only one uses the word with the right meaning and the right part of speech.",
-      "items": [
-        {
-          "q": "1. Which sentence uses <b>widespread</b> correctly?",
-          "choices": [
-            "She widespread the butter on her toast before breakfast.",
-            "The tiny puddle under the kitchen sink was widespread.",
-            "The crack was so widespread that only one brick in the wall was broken.",
-            "The flu was widespread, so many students in every class were home sick."
-          ],
-          "answer": 3
-        },
-        {
-          "q": "2. Which sentence uses <b>confer</b> correctly?",
-          "choices": [
-            "Please confer your muddy boots at the door before you come in.",
-            "The volcano conferred hot lava down the side of the mountain.",
-            "Tom conferred all by himself in his room all day and talked to no one at all.",
-            "The coaches conferred quietly before deciding who would kick last."
-          ],
-          "answer": 3
-        },
-        {
-          "q": "3. Which sentence uses <b>radiate</b> correctly?",
-          "choices": [
-            "Warmth radiates from the wood stove and fills the whole cabin.",
-            "Mom radiated the bags of groceries from the car to the kitchen.",
-            "The ripples radiated inward and got smaller until they met at one tiny point.",
-            "The radiate of the sun was so bright that I had to wear sunglasses."
-          ],
-          "answer": 0
-        },
-        {
-          "q": "4. Which sentence uses <b>trigger</b> correctly?",
-          "choices": [
-            "We triggered the birthday cake into eight equal pieces.",
-            "The quiet library triggered softly all afternoon.",
-            "A loud noise can trigger an avalanche on a snowy mountain.",
-            "The firefighters triggered the fire, so it finally stopped burning."
-          ],
-          "answer": 2
-        },
-        {
-          "q": "5. Which sentence uses <b>magnitude</b> correctly?",
-          "choices": [
-            "The magnitude of the earthquake was so great that buildings fell in three cities.",
-            "The magnitude of the soft whisper was so huge that no one in the whole room could hear it.",
-            "I used a magnitude to look closely at the tiny bug on the leaf.",
-            "We magnituded the box with tape so it would not open."
-          ],
-          "answer": 0
-        },
-        {
-          "q": "6. Which sentence uses <b>literally</b> correctly?",
-          "choices": [
-            "He spoke so literally and quietly that nobody sitting in the back row could hear a word.",
-            "I literally ate a million cookies at the party yesterday.",
-            "The room was literally empty; there was not one chair or person inside.",
-            "She literally the book back on the shelf after reading it."
-          ],
-          "answer": 2
-        },
-        {
-          "q": "7. Which sentence uses <b>mobile</b> correctly?",
-          "choices": [
-            "The giant oak tree is mobile, so it has stood in one spot for 200 years.",
-            "Because the clinic is mobile, it can drive to a new village each day.",
-            "The mobile rock sat stuck deep in the ground and never moved at all.",
-            "Please mobile the chairs to the back of the room after the meeting."
-          ],
-          "answer": 1
-        },
-        {
-          "q": "8. Which sentence uses <b>foundation</b> correctly?",
-          "choices": [
-            "Dad drank a cold glass of foundation after he finished mowing the lawn.",
-            "The builders checked the foundation to make sure the house would not sink.",
-            "She foundationed the tent carefully before the storm arrived.",
-            "We climbed up to the foundation of the tower to see the view from the top."
-          ],
-          "answer": 1
-        },
-        {
-          "q": "9. Which sentence uses <b>eventually</b> correctly?",
-          "choices": [
-            "The bell rang, and eventually, in less than one second, everyone stood up.",
-            "The puppy was so eventually that we fed it twice.",
-            "After many tries, the baby bird eventually learned to fly.",
-            "Eventually is my favorite day of the week because there is no school."
-          ],
-          "answer": 2
-        },
-        {
-          "q": "10. Which sentence uses <b>anchored</b> correctly?",
-          "choices": [
-            "We anchored our sandwiches quickly and then went out to play.",
-            "The anchored boat drifted all the way across the big lake by itself during the night.",
-            "The balloon was anchored, so it floated away into the sky.",
-            "The heavy bookcase was anchored to the wall so it would not tip over."
-          ],
-          "answer": 3
-        },
-        {
-          "q": "11. Which sentence uses <b>consequence</b> correctly?",
-          "choices": [
-            "Rain is a consequence of puddles, because puddles make clouds.",
-            "My consequence is a black-and-white dog named Max who loves to swim in the lake.",
-            "She consequenced the race and won first place.",
-            "One consequence of skipping breakfast is feeling hungry before lunch."
-          ],
-          "answer": 3
-        },
-        {
-          "q": "12. Which sentence uses <b>parallel</b> correctly?",
-          "choices": [
-            "The two streets are parallel, and they cross at the corner by the bank.",
-            "He paralleled the cookies into a jar for his grandmother.",
-            "My cat is parallel because she sleeps in the sun all day.",
-            "The two lines on the road are parallel, so they never touch."
-          ],
-          "answer": 3
         }
       ]
     }

@@ -193,5 +193,345 @@
         "type": "bossClear"
       }
     }
-  ]
+  ],
+  "foxland": {
+    "home": {
+      "eyebrow": "THE FOXLAND RESCUE CLUB · MODULES 3–4",
+      "image": "assets/2027-01-final/passages/through-the-granite.webp",
+      "imageAlt": "Chinese railroad workers drill into a granite mountainside above a snowy valley.",
+      "explore": "Read a story, practice for the oral test and the opinion essay, work on spelling, or listen to your crew.",
+      "grammarSets": [
+        "mng-l11-book",
+        "mng-l11-practice",
+        "mng-l12-book",
+        "mng-l12-practice"
+      ],
+      "quests": {
+        "vocab": {
+          "icon": "📨",
+          "title": "Fix the telegraph",
+          "place": "Telegraph office",
+          "story": "The messages are scrambled. Decode the words so the whole prairie can talk again!"
+        },
+        "grammar": {
+          "icon": "🚂",
+          "title": "Get the train rolling",
+          "place": "Railroad station",
+          "story": "The engine crew needs clear instructions. Choose the right words to start the train!"
+        }
+      }
+    },
+    "locateHint": "Tap the word that needs a different form.",
+    "foxbot": [
+      {
+        "id": "be-adjective",
+        "tokens": [
+          "The",
+          "mountain",
+          "trail",
+          "is",
+          "dangerously",
+          "today."
+        ],
+        "errorIndex": 4,
+        "choices": [
+          "danger",
+          "dangerous",
+          "dangerously",
+          "dangers"
+        ],
+        "answer": 1,
+        "hint": "Which word describes the trail? Check its form after is.",
+        "explanation": "After a be verb, use an adjective to describe the subject: is dangerous."
+      },
+      {
+        "id": "adjective-noun",
+        "tokens": [
+          "FoxBot",
+          "found",
+          "a",
+          "quietly",
+          "place",
+          "to",
+          "rest."
+        ],
+        "errorIndex": 3,
+        "choices": [
+          "quiet",
+          "quietly",
+          "quietness",
+          "quieten"
+        ],
+        "answer": 0,
+        "hint": "Look at the word in front of place. What kind of word describes a noun?",
+        "explanation": "Place is a noun, so describe it with an adjective: a quiet place."
+      },
+      {
+        "id": "get-adjective",
+        "tokens": [
+          "The",
+          "crew",
+          "got",
+          "hungrily",
+          "after",
+          "the",
+          "long",
+          "ride."
+        ],
+        "errorIndex": 3,
+        "choices": [
+          "hungrily",
+          "hunger",
+          "hungry",
+          "hungryly"
+        ],
+        "answer": 2,
+        "hint": "Got shows a change here. What kind of word follows it?",
+        "explanation": "Get can be followed by an adjective to show a change: got hungry."
+      },
+      {
+        "id": "verb-adverb",
+        "tokens": [
+          "The",
+          "crew",
+          "packed",
+          "the",
+          "wagon",
+          "careful",
+          "before",
+          "sunrise."
+        ],
+        "errorIndex": 5,
+        "choices": [
+          "careful",
+          "care",
+          "careless",
+          "carefully"
+        ],
+        "answer": 3,
+        "hint": "One word tells how the crew packed. Check its form.",
+        "explanation": "How did they pack? Describe the verb packed with an adverb: carefully."
+      },
+      {
+        "id": "y-to-ily",
+        "tokens": [
+          "FoxBot",
+          "crossed",
+          "the",
+          "river",
+          "easyly",
+          "last",
+          "night."
+        ],
+        "errorIndex": 4,
+        "choices": [
+          "easy",
+          "easyly",
+          "easily",
+          "easley"
+        ],
+        "answer": 2,
+        "hint": "Remember the spelling rule for adjectives that end in -y.",
+        "explanation": "Easy ends in -y. Change y to i and add -ly: easily."
+      },
+      {
+        "id": "good-well",
+        "tokens": [
+          "Our",
+          "cook",
+          "bakes",
+          "bread",
+          "good",
+          "every",
+          "morning."
+        ],
+        "errorIndex": 4,
+        "choices": [
+          "well",
+          "good",
+          "goodly",
+          "goodness"
+        ],
+        "answer": 0,
+        "hint": "One word tells how the cook bakes. This word does not follow the -ly rule.",
+        "explanation": "Bakes is a verb. The adverb form of good is well."
+      },
+      {
+        "id": "same-form",
+        "tokens": [
+          "The",
+          "horses",
+          "ran",
+          "fastly",
+          "to",
+          "the",
+          "barn."
+        ],
+        "errorIndex": 3,
+        "choices": [
+          "fastly",
+          "fastness",
+          "fast",
+          "fastily"
+        ],
+        "answer": 2,
+        "hint": "Some adjectives and adverbs have the same form.",
+        "explanation": "Fast is both an adjective and an adverb, so we never add -ly."
+      },
+      {
+        "id": "adverb-adjective",
+        "tokens": [
+          "This",
+          "lantern",
+          "is",
+          "real",
+          "bright",
+          "at",
+          "night."
+        ],
+        "errorIndex": 3,
+        "choices": [
+          "real",
+          "reality",
+          "realness",
+          "really"
+        ],
+        "answer": 3,
+        "hint": "One word makes bright stronger. What kind of word can describe an adjective?",
+        "explanation": "Bright is an adjective. Use an adverb to make it stronger: really bright."
+      },
+      {
+        "id": "correct-late",
+        "tokens": [
+          "The",
+          "train",
+          "arrived",
+          "late",
+          "last",
+          "night."
+        ],
+        "errorIndex": null,
+        "choices": [],
+        "answer": null,
+        "hint": "Late tells when the train arrived. Does it need -ly?",
+        "explanation": "Late is already an adverb here. Lately means recently, so no repair is needed."
+      },
+      {
+        "id": "correct-very-clearly",
+        "tokens": [
+          "FoxBot",
+          "speaks",
+          "very",
+          "clearly",
+          "on",
+          "the",
+          "radio."
+        ],
+        "errorIndex": null,
+        "choices": [],
+        "answer": null,
+        "hint": "Check what clearly describes, and then what very describes.",
+        "explanation": "Clearly describes speaks, and very describes clearly. Both are adverbs, so the sentence is correct."
+      },
+      {
+        "id": "correct-getting",
+        "tokens": [
+          "The",
+          "weather",
+          "is",
+          "getting",
+          "cold",
+          "this",
+          "week."
+        ],
+        "errorIndex": null,
+        "choices": [],
+        "answer": null,
+        "hint": "Check the kind of word that follows getting.",
+        "explanation": "Get is followed by an adjective to show a change. Getting cold is correct."
+      },
+      {
+        "id": "correct-friendly",
+        "tokens": [
+          "A",
+          "friendly",
+          "shopkeeper",
+          "waved",
+          "at",
+          "the",
+          "crew."
+        ],
+        "errorIndex": null,
+        "choices": [],
+        "answer": null,
+        "hint": "What does friendly describe? What kind of word does that job?",
+        "explanation": "Friendly is an adjective that describes shopkeeper, so the sentence is correct."
+      }
+    ],
+    "detective": [
+      {
+        "id": "strike",
+        "passageId": "fin_iron_road",
+        "questionIndex": 1,
+        "evidence": "The strike was peaceful, but the company cut off their food supplies.",
+        "paragraph": 5,
+        "explanation": "The company did not agree to raise their pay. It cut off their food, and the hungry workers had to go back to work.",
+        "alsoAccept": [
+          "After about a week, the hungry men went back to work."
+        ]
+      },
+      {
+        "id": "claim",
+        "passageId": "fin_free_land",
+        "questionIndex": 0,
+        "evidence": "Women who were not married could claim land, and so could people who had been freed from slavery and newcomers from other countries.",
+        "paragraph": 1,
+        "explanation": "Unmarried means not married. The article directly says that these women could claim land."
+      },
+      {
+        "id": "danger",
+        "passageId": "fin_movie_cowboys",
+        "questionIndex": 1,
+        "evidence": "The biggest dangers were not outlaws.",
+        "paragraph": 2,
+        "explanation": "The article says that outlaws were not the biggest danger. It names rivers, lightning, and stampedes instead.",
+        "alsoAccept": [
+          "They were deep rivers, lightning, and stampedes, when frightened cattle suddenly run all at once."
+        ]
+      }
+    ],
+    "comic": {
+      "title": "The Case of the Flying Telegram",
+      "image": "assets/2027-01-final/foxland/telegram-comic.webp",
+      "panels": [
+        {
+          "title": "A message in the wind",
+          "caption": "FoxBot catches a flying telegram. “It says: COME QUICKLY. BRING FORKS!”",
+          "alt": "A robot catches a flying paper at a prairie railroad station while a fox watches."
+        },
+        {
+          "title": "President, pick the gear!",
+          "caption": "Two trails cross the wide prairie. Which tool should the crew take?",
+          "alt": "The fox studies a forked trail while the robot holds a compass and a lantern."
+        },
+        {
+          "title": "The tastiest emergency",
+          "caption": "The homestead is safe. The real emergency? One giant pie, and nobody to share it!",
+          "alt": "A smiling cat shows a giant pie to the fox and robot beside a sod house."
+        }
+      ],
+      "routes": [
+        {
+          "id": "compass",
+          "label": "🧭 Take the compass",
+          "ending": "FoxBot checks the compass: “The second slice is this way!”"
+        },
+        {
+          "id": "lantern",
+          "label": "🏮 Take the lantern",
+          "ending": "FoxBot lights the table: “Now nobody can hide the last slice!”"
+        }
+      ]
+    }
+  }
 }

@@ -186,6 +186,33 @@
     }
   ],
   "foxland": {
+    "home": {
+      "eyebrow": "THE FOXLAND RESCUE CLUB · MODULE 3",
+      "image": "assets/2026-12-quiz2/passages/racing-the-wave.webp",
+      "imageAlt": "A coastal lookout connects to an ocean buoy and satellite at sunset.",
+      "explore": "Read a complete story, practice spelling, or listen to your crew.",
+      "grammarSets": [
+        "mng-l7-book",
+        "mng-l8-book",
+        "mng-l9-book",
+        "mng-l10-book"
+      ],
+      "quests": {
+        "vocab": {
+          "icon": "📡",
+          "title": "Restore the signal",
+          "place": "Coastal lookout",
+          "story": "The lookout has lost its signal. Decode the words to reconnect FoxLand!"
+        },
+        "grammar": {
+          "icon": "🚁",
+          "title": "Ready for rescue",
+          "place": "Rescue station",
+          "story": "The rescue team needs clear instructions. Help your crew get ready!"
+        }
+      }
+    },
+    "locateHint": "Tap the verb that needs a different form.",
     "foxbot": [
       {
         "id": "past-go",

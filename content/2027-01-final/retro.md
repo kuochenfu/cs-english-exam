@@ -65,11 +65,16 @@ Still no change to `app.js` or `styles.css`. The suite stays at 80 tests, all pa
 3. **Read each textbook question alone.** The app shuffles, so story sentences need their context inside the question.
 4. **Move the guide check into a test.** Reminders have now failed three times. A test could compare guide examples with quiz items and flag shared phrases.
 
+# Part 3: same layout as Quiz 2 (2026-12-25)
+
+- The user asked for the Final to match Quiz 2. It now has the FoxLand home (two missions, Repair FoxBot, Evidence Detective, base, comic) with Wild West content, and the same menu order in every topic.
+- `app.js` no longer names Quiz 2 in FoxLand code. Any test whose `game.json` has a `foxland.home` block gets the FoxLand home, so the next test needs only data.
+- The new spelling test found a real giveaway on its first run: the VCCV quiz intro divided *tunnel* and *subject*, which the quiz asks. Quiz 2 had the same problem, so both were fixed.
+- **Lesson:** the first build kept the older standard home to save work, but the student already knew the FoxLand layout. Start a new test from the layout of the latest one.
+
 ## Still open
 
-- The guide-overlap test in lesson 4 is not written yet
-- Review Quizzes 10-11 were checked only by their author, not by an independent reviewer; the book prints no key
-
+- Closed the same day: the guide-overlap test is written, and an independent reviewer found no defects in Review Quizzes 10-11
 - Module 4 homework, Know-It, Show-It pp. 72, 75, 79, 82, and the story texts for the oral test
 - Badge art of its own
 - Module 3 words are never mixed with Module 4 words as wrong choices in their generated questions; only `final_mixed` does that

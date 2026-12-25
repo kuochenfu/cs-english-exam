@@ -1,114 +1,6 @@
 {
   "lists": [
     {
-      "id": "m4_w1_vcv",
-      "title": "Module 4 Week 1 — VCV Words (Dictation)",
-      "words": [
-        {
-          "word": "basic",
-          "sentence": "A tent, a fire, and clean water are basic needs on the trail."
-        },
-        {
-          "word": "cousin",
-          "sentence": "My cousin lives on a farm near the railroad."
-        },
-        {
-          "word": "credit",
-          "sentence": "The workers deserve credit for building the tunnel."
-        },
-        {
-          "word": "deserve",
-          "sentence": "People who work hard deserve fair pay."
-        },
-        {
-          "word": "evil",
-          "sentence": "The evil sheriff in the movie tricked the whole town."
-        },
-        {
-          "word": "exact",
-          "sentence": "Nobody knows the exact number of people who went west."
-        },
-        {
-          "word": "human",
-          "sentence": "Every human being needs food, water, and rest."
-        },
-        {
-          "word": "modern",
-          "sentence": "A modern train can cross the country in a few days."
-        },
-        {
-          "word": "nation",
-          "sentence": "The new railroad joined two sides of the nation."
-        },
-        {
-          "word": "panic",
-          "sentence": "Do not panic if you see a snake near the path."
-        },
-        {
-          "word": "prefer",
-          "sentence": "I prefer riding a horse to sitting in a wagon."
-        },
-        {
-          "word": "select",
-          "sentence": "Please select one book about the Wild West."
-        }
-      ]
-    },
-    {
-      "id": "m4_w2_vcccv",
-      "title": "Module 4 Week 2 — VCCCV Words (Dictation)",
-      "words": [
-        {
-          "word": "anchor",
-          "sentence": "The sailors dropped the anchor before the storm began."
-        },
-        {
-          "word": "arctic",
-          "sentence": "A cold arctic wind blew across the empty plains."
-        },
-        {
-          "word": "childhood",
-          "sentence": "Grandma spent her childhood in a house made of sod."
-        },
-        {
-          "word": "complex",
-          "sentence": "Building a railroad through mountains was a complex job."
-        },
-        {
-          "word": "conflict",
-          "sentence": "The two families ended their conflict over the water."
-        },
-        {
-          "word": "dolphin",
-          "sentence": "We saw a dolphin jump beside the ship."
-        },
-        {
-          "word": "employ",
-          "sentence": "The company will employ fifty new workers this spring."
-        },
-        {
-          "word": "instant",
-          "sentence": "The rock broke apart in an instant."
-        },
-        {
-          "word": "laundry",
-          "sentence": "She washed the laundry in the river every Monday."
-        },
-        {
-          "word": "merchant",
-          "sentence": "The merchant sold cloth, tea, and boots in his store."
-        },
-        {
-          "word": "mischief",
-          "sentence": "The puppy got into mischief and chewed my hat."
-        },
-        {
-          "word": "partner",
-          "sentence": "My partner held the rope while I climbed down."
-        }
-      ]
-    },
-    {
       "id": "m3_w1_ur_ir",
       "title": "Module 3 Week 1 — /ûr/ and /îr/ (Dictation)",
       "words": [
@@ -271,6 +163,266 @@
       ]
     },
     {
+      "id": "m4_w1_vcv",
+      "title": "Module 4 Week 1 — VCV Words (Dictation)",
+      "words": [
+        {
+          "word": "basic",
+          "sentence": "A tent, a fire, and clean water are basic needs on the trail."
+        },
+        {
+          "word": "cousin",
+          "sentence": "My cousin lives on a farm near the railroad."
+        },
+        {
+          "word": "credit",
+          "sentence": "The workers deserve credit for building the tunnel."
+        },
+        {
+          "word": "deserve",
+          "sentence": "People who work hard deserve fair pay."
+        },
+        {
+          "word": "evil",
+          "sentence": "The evil sheriff in the movie tricked the whole town."
+        },
+        {
+          "word": "exact",
+          "sentence": "Nobody knows the exact number of people who went west."
+        },
+        {
+          "word": "human",
+          "sentence": "Every human being needs food, water, and rest."
+        },
+        {
+          "word": "modern",
+          "sentence": "A modern train can cross the country in a few days."
+        },
+        {
+          "word": "nation",
+          "sentence": "The new railroad joined two sides of the nation."
+        },
+        {
+          "word": "panic",
+          "sentence": "Do not panic if you see a snake near the path."
+        },
+        {
+          "word": "prefer",
+          "sentence": "I prefer riding a horse to sitting in a wagon."
+        },
+        {
+          "word": "select",
+          "sentence": "Please select one book about the Wild West."
+        }
+      ]
+    },
+    {
+      "id": "m4_w2_vcccv",
+      "title": "Module 4 Week 2 — VCCCV Words (Dictation)",
+      "words": [
+        {
+          "word": "anchor",
+          "sentence": "The sailors dropped the anchor before the storm began."
+        },
+        {
+          "word": "arctic",
+          "sentence": "A cold arctic wind blew across the empty plains."
+        },
+        {
+          "word": "childhood",
+          "sentence": "Grandma spent her childhood in a house made of sod."
+        },
+        {
+          "word": "complex",
+          "sentence": "Building a railroad through mountains was a complex job."
+        },
+        {
+          "word": "conflict",
+          "sentence": "The two families ended their conflict over the water."
+        },
+        {
+          "word": "dolphin",
+          "sentence": "We saw a dolphin jump beside the ship."
+        },
+        {
+          "word": "employ",
+          "sentence": "The company will employ fifty new workers this spring."
+        },
+        {
+          "word": "instant",
+          "sentence": "The rock broke apart in an instant."
+        },
+        {
+          "word": "laundry",
+          "sentence": "She washed the laundry in the river every Monday."
+        },
+        {
+          "word": "merchant",
+          "sentence": "The merchant sold cloth, tea, and boots in his store."
+        },
+        {
+          "word": "mischief",
+          "sentence": "The puppy got into mischief and chewed my hat."
+        },
+        {
+          "word": "partner",
+          "sentence": "My partner held the rope while I climbed down."
+        }
+      ]
+    },
+    {
+      "id": "m3_w1_ur_ir_sort",
+      "title": "Phonics — /ûr/ or /îr/? (Module 3 Week 1)",
+      "sortGame": true,
+      "groups": {
+        "/ûr/ as in her": [
+          "alert",
+          "burnt",
+          "earth",
+          "further",
+          "nerve",
+          "reverse",
+          "thirsty",
+          "twirl",
+          "worship",
+          "learn",
+          "world"
+        ],
+        "/îr/ as in deer": [
+          "appear",
+          "pier",
+          "volunteer",
+          "cheer",
+          "career",
+          "fierce",
+          "clear"
+        ]
+      }
+    },
+    {
+      "id": "m3_w1_ur_pattern_sort",
+      "title": "Phonics — /ûr/ Spelling Patterns (Module 3 Week 1)",
+      "sortGame": true,
+      "groups": {
+        "er": [
+          "alert",
+          "nerve",
+          "reverse",
+          "herd"
+        ],
+        "ir": [
+          "thirsty",
+          "twirl",
+          "first",
+          "birth"
+        ],
+        "ur": [
+          "burnt",
+          "further",
+          "curve",
+          "hurl"
+        ],
+        "ear": [
+          "earth",
+          "learn",
+          "early",
+          "search"
+        ],
+        "or (after w)": [
+          "worship",
+          "world",
+          "worth",
+          "worm"
+        ]
+      }
+    },
+    {
+      "id": "m3_w1_ir_pattern_sort",
+      "title": "Phonics — /îr/ Spelling Patterns (Module 3 Week 1)",
+      "sortGame": true,
+      "groups": {
+        "ear": [
+          "appear",
+          "clear",
+          "fear",
+          "nearby"
+        ],
+        "eer": [
+          "volunteer",
+          "cheer",
+          "career",
+          "steer"
+        ],
+        "ier": [
+          "pier",
+          "fierce",
+          "pierce",
+          "tier"
+        ]
+      }
+    },
+    {
+      "id": "m3_w2_compound_sort",
+      "title": "Compound Words — One Word, Hyphen, or Two Words? (Module 3 Week 2)",
+      "sortGame": true,
+      "groups": {
+        "Closed (one word)": [
+          "hairstyle",
+          "headache",
+          "motorcycle",
+          "outspoken",
+          "teammate",
+          "throughout",
+          "uproar",
+          "warehouse",
+          "wheelchair",
+          "earthquake",
+          "rainfall"
+        ],
+        "Hyphenated": [
+          "part-time",
+          "up-to-date",
+          "well-known",
+          "full-time",
+          "long-term"
+        ],
+        "Open (two words)": [
+          "fire drill",
+          "first aid",
+          "post office",
+          "living room"
+        ]
+      }
+    },
+    {
+      "id": "m3_w3_vccv_sort",
+      "title": "VCCV — Same or Different Middle Consonants? (Module 3 Week 3)",
+      "sortGame": true,
+      "groups": {
+        "Double consonants (tun|nel)": [
+          "arrive",
+          "common",
+          "pattern",
+          "scissors",
+          "sorrow",
+          "suppose",
+          "tunnel",
+          "lesson",
+          "happen"
+        ],
+        "Different consonants (sub|ject)": [
+          "bargain",
+          "lawyer",
+          "object",
+          "perhaps",
+          "subject",
+          "basket",
+          "window",
+          "napkin"
+        ]
+      }
+    },
+    {
       "id": "m4_w1_vcv_sort",
       "title": "VCV — Divide Before or After the Consonant? (Module 4 Week 1)",
       "sortGame": true,
@@ -298,6 +450,717 @@
           "seven"
         ]
       }
+    },
+    {
+      "id": "m4_w2_vcccv_sort",
+      "title": "VCCCV — Where Does It Divide? (Module 4 Week 2)",
+      "sortGame": true,
+      "groups": {
+        "After 1 consonant: VC | CCV (chil|dren)": [
+          "anchor",
+          "complex",
+          "conflict",
+          "dolphin",
+          "employ",
+          "instant",
+          "laundry",
+          "merchant",
+          "mischief",
+          "hundred",
+          "monster"
+        ],
+        "After 2 consonants: VCC | CV (ant|ler)": [
+          "arctic",
+          "childhood",
+          "partner",
+          "pumpkin",
+          "empty"
+        ]
+      }
+    },
+    {
+      "id": "m3_find_sound",
+      "title": "Phonics — /ûr/ or /îr/? Find the Sound (Module 3 Week 1)",
+      "quiz": true,
+      "intro": "Know-It, Show-It pp. 49 & 52 style. Say each word quietly. /ûr/ is the sound in her, bird, turn, earth, and word. /îr/ is the sound in deer, ear, and pier. Watch out for /âr/ (care), /är/ (car), and /ôr/ (more).",
+      "items": [
+        {
+          "q": "1. Which word has the /ûr/ sound, as in <i>her</i>? <i>The earth shook for ten seconds.</i>",
+          "choices": [
+            "seconds",
+            "shook",
+            "ten",
+            "earth"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "2. Which word has the /îr/ sound, as in <i>deer</i>? <i>Waves crashed against the old pier.</i>",
+          "choices": [
+            "old",
+            "crashed",
+            "pier",
+            "waves"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "3. Which word has the /ûr/ sound, as in <i>her</i>? <i>A loud siren will alert the town.</i>",
+          "choices": [
+            "loud",
+            "siren",
+            "alert",
+            "town"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "4. Which word has the /îr/ sound, as in <i>deer</i>? <i>Smoke began to appear above the volcano.</i>",
+          "choices": [
+            "smoke",
+            "began",
+            "appear",
+            "volcano"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "5. Which word has the /ûr/ sound, as in <i>her</i>? <i>The thirsty dog drank from a puddle.</i>",
+          "choices": [
+            "puddle",
+            "drank",
+            "dog",
+            "thirsty"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "6. Which word has the /îr/ sound, as in <i>deer</i>? <i>Mom will volunteer at the shelter.</i>",
+          "choices": [
+            "will",
+            "shelter",
+            "Mom",
+            "volunteer"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "7. Which word has the /ûr/ sound, as in <i>her</i>? <i>Watch the leaves twirl in the wind.</i>",
+          "choices": [
+            "leaves",
+            "watch",
+            "twirl",
+            "wind"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "8. Which word has the /ûr/ sound, as in <i>her</i>? <i>Dad put the truck in reverse.</i>",
+          "choices": [
+            "truck",
+            "reverse",
+            "Dad",
+            "put"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "9. Which word has the /ûr/ sound, as in <i>her</i>? <i>The trees were burnt black by the lava.</i>",
+          "choices": [
+            "trees",
+            "lava",
+            "burnt",
+            "black"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "10. Which word has the /ûr/ sound, as in <i>her</i>? <i>It takes nerve to climb a steep cliff.</i>",
+          "choices": [
+            "steep",
+            "takes",
+            "nerve",
+            "climb"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "11. Which word has the /ûr/ sound, as in <i>her</i>? <i>The village had a place to worship near the sea.</i>",
+          "choices": [
+            "worship",
+            "village",
+            "sea",
+            "place"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "12. Which word has the /ûr/ sound, as in <i>her</i>? <i>Walk a little further down the path.</i>",
+          "choices": [
+            "little",
+            "further",
+            "path",
+            "walk"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "13. Which word has the /îr/ sound, as in <i>deer</i>? <i>Choose from this list.</i>",
+          "choices": [
+            "clear",
+            "care",
+            "curl",
+            "car"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "14. Which word has the /ûr/ sound, as in <i>her</i>? <i>Choose from this list.</i>",
+          "choices": [
+            "word",
+            "wear",
+            "ward",
+            "wore"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "15. Which word has the /îr/ sound, as in <i>deer</i>? <i>Watch out for look-alikes.</i>",
+          "choices": [
+            "pour",
+            "purr",
+            "pear",
+            "pier"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "16. Which word has the /ûr/ sound, as in <i>her</i>? <i>Watch out for look-alikes.</i>",
+          "choices": [
+            "hare",
+            "hear",
+            "heard",
+            "heart"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "17. Which word has the /îr/ sound, as in <i>deer</i>? <i>Say each word aloud.</i>",
+          "choices": [
+            "steer",
+            "stare",
+            "star",
+            "stir"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "18. Which word has the /ûr/ sound, as in <i>her</i>? <i>Say each word aloud.</i>",
+          "choices": [
+            "clearly",
+            "nearly",
+            "early",
+            "yearly"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "19. Which word has the /îr/ sound, as in <i>deer</i>? <i>Listen to the vowel before the r.</i>",
+          "choices": [
+            "force",
+            "fierce",
+            "first",
+            "farm"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "20. Which word does <b>NOT</b> have the /ûr/ sound, as in <i>her</i>?",
+          "choices": [
+            "word",
+            "worn",
+            "worth",
+            "worship"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "21. Which word does <b>NOT</b> have the /îr/ sound, as in <i>deer</i>?",
+          "choices": [
+            "earth",
+            "appear",
+            "career",
+            "cheer"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "22. Which word has the same vowel sound as <i>ear</i> in <b>earth</b>?",
+          "choices": [
+            "search",
+            "heart",
+            "beard",
+            "bear"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "23. Which word has the same vowel sound as <i>ier</i> in <b>pier</b>?",
+          "choices": [
+            "weird",
+            "word",
+            "wired",
+            "ward"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "m3_compound_parts",
+      "title": "Compound Words — Parts and Forms (Module 3 Week 2)",
+      "quiz": true,
+      "intro": "Know-It, Show-It pp. 56 & 59 style. A compound word is made of two smaller words. Some are written as one word (headache), some with hyphens (well-known), and some as two words (first aid).",
+      "items": [
+        {
+          "q": "1. Which two words make up <b>headache</b>?",
+          "choices": [
+            "had + ache",
+            "head + ace",
+            "heed + ache",
+            "head + ache"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "2. Which two words make up <b>wheelchair</b>?",
+          "choices": [
+            "wheel + chair",
+            "when + chair",
+            "wheel + hair",
+            "whee + chair"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "3. Which two words make up <b>throughout</b>?",
+          "choices": [
+            "thorough + out",
+            "throw + out",
+            "though + out",
+            "through + out"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "4. Which two words make up <b>outspoken</b>?",
+          "choices": [
+            "out + spoke",
+            "our + spoken",
+            "out + spoken",
+            "outs + poken"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "5. Which two words make up <b>warehouse</b>?",
+          "choices": [
+            "wear + house",
+            "war + house",
+            "where + house",
+            "ware + house"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "6. Which two words make up <b>uproar</b>?",
+          "choices": [
+            "up + rear",
+            "upper + oar",
+            "up + roar",
+            "u + proar"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "7. Which two words make up <b>hairstyle</b>?",
+          "choices": [
+            "hair + style",
+            "hairs + tile",
+            "air + style",
+            "hare + style"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "8. Which two words make up <b>motorcycle</b>?",
+          "choices": [
+            "motor + cycle",
+            "motorcy + cle",
+            "moto + recycle",
+            "motor + circle"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "9. <b>ware</b> + <b>house</b> makes a building where goods are stored. Which other compound word ends with <b>house</b> and means a tall tower with a light that guides ships?",
+          "choices": [
+            "greenhouse",
+            "doghouse",
+            "storehouse",
+            "lighthouse"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "10. Which word is a compound word?",
+          "choices": [
+            "earthquake",
+            "hurricane",
+            "volcano",
+            "tornado"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "11. Which word is a compound word?",
+          "choices": [
+            "volunteer",
+            "teammate",
+            "lawyer",
+            "pattern"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "12. Which word is <b>NOT</b> a compound word?",
+          "choices": [
+            "warehouse",
+            "tunnel",
+            "headache",
+            "uproar"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "13. Which word can join <b>quake</b> to make a compound word?",
+          "choices": [
+            "earth",
+            "shake",
+            "rock",
+            "ground"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "14. Which word can join <b>mate</b> to make a word that means someone on your team?",
+          "choices": [
+            "teem",
+            "team",
+            "tame",
+            "steam"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "15. Mount Fuji is a ____ volcano in Japan.",
+          "choices": [
+            "well-known",
+            "wellknown",
+            "well known",
+            "wel-known"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "16. My aunt has a ____ job at the weather station.",
+          "choices": [
+            "part time",
+            "part-tim",
+            "parttime",
+            "part-time"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "17. We need an ____ map of the flood zone.",
+          "choices": [
+            "up-to date",
+            "up-to-date",
+            "uptodate",
+            "up to-date"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "18. The nurse pushed the ____ up the ramp to the shelter.",
+          "choices": [
+            "wheelchare",
+            "wheelchair",
+            "wheel-chair",
+            "wheel chair"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "19. Bottles of water were stacked in the ____ by the harbor.",
+          "choices": [
+            "ware house",
+            "ware-house",
+            "wearhouse",
+            "warehouse"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "20. The rain fell ____ the whole night.",
+          "choices": [
+            "throughout",
+            "through-out",
+            "throughtout",
+            "through out"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "21. Which pair of words stays as <b>two separate words</b> in its compound word?",
+          "choices": [
+            "team + mate",
+            "first + aid",
+            "up + roar",
+            "wheel + chair"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "22. Which compound word needs <b>hyphens</b> when it comes before a noun?",
+          "choices": [
+            "out spoken",
+            "up to date",
+            "wheel chair",
+            "head ache"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "m3_vccv_syllables",
+      "title": "VCCV — Dividing Syllables (Module 3 Week 3)",
+      "quiz": true,
+      "intro": "Know-It, Show-It pp. 65 & 70 style. In a VCCV word, two consonants stand between two vowels. Divide between the two consonants: hel | met, car | pet.",
+      "items": [
+        {
+          "q": "1. Where do you divide <b>pattern</b> into syllables?",
+          "choices": [
+            "patt | ern",
+            "patte | rn",
+            "pat | tern",
+            "pa | ttern"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "2. Where do you divide <b>object</b> into syllables?",
+          "choices": [
+            "obje | ct",
+            "o | bject",
+            "ob | ject",
+            "obj | ect"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "3. Where do you divide <b>lawyer</b> into syllables?",
+          "choices": [
+            "la | wyer",
+            "l | awyer",
+            "lawy | er",
+            "law | yer"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "4. Where do you divide <b>arrive</b> into syllables?",
+          "choices": [
+            "arr | ive",
+            "arri | ve",
+            "a | rrive",
+            "ar | rive"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "5. Where do you divide <b>bargain</b> into syllables?",
+          "choices": [
+            "barg | ain",
+            "bar | gain",
+            "ba | rgain",
+            "barga | in"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "6. Where do you divide <b>common</b> into syllables?",
+          "choices": [
+            "c | ommon",
+            "comm | on",
+            "co | mmon",
+            "com | mon"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "7. Where do you divide <b>perhaps</b> into syllables?",
+          "choices": [
+            "perha | ps",
+            "per | haps",
+            "pe | rhaps",
+            "perh | aps"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "8. Where do you divide <b>scissors</b> into syllables?",
+          "choices": [
+            "scis | sors",
+            "sciss | ors",
+            "sci | ssors",
+            "s | cissors"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "9. Where do you divide <b>sorrow</b> into syllables?",
+          "choices": [
+            "sor | row",
+            "so | rrow",
+            "sorr | ow",
+            "sorro | w"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "10. Where do you divide <b>subject</b> into syllables?",
+          "choices": [
+            "sub | ject",
+            "subj | ect",
+            "su | bject",
+            "subje | ct"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "11. Where do you divide <b>suppose</b> into syllables?",
+          "choices": [
+            "su | ppose",
+            "supp | ose",
+            "suppo | se",
+            "sup | pose"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "12. Where do you divide <b>tunnel</b> into syllables?",
+          "choices": [
+            "tun | nel",
+            "tunne | l",
+            "tunn | el",
+            "tu | nnel"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "13. Which word divides between two of the <b>same</b> consonants, like <b>tun | nel</b>?",
+          "choices": [
+            "lesson",
+            "basket",
+            "napkin",
+            "window"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "14. Which word divides between two <b>different</b> consonants, like <b>sub | ject</b>?",
+          "choices": [
+            "happen",
+            "rabbit",
+            "tennis",
+            "napkin"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "15. Which word has the same syllable pattern as <b>bargain</b> (two different consonants in the middle)?",
+          "choices": [
+            "robot",
+            "garden",
+            "music",
+            "carry"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "16. Which word has the same syllable pattern as <b>sorrow</b> (a double consonant in the middle)?",
+          "choices": [
+            "pillow",
+            "picnic",
+            "public",
+            "pilot"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "17. Which word is <b>NOT</b> a VCCV word?",
+          "choices": [
+            "sister",
+            "tiger",
+            "puppet",
+            "picnic"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "18. Which word is <b>NOT</b> a VCCV word?",
+          "choices": [
+            "perhaps",
+            "pattern",
+            "object",
+            "pupil"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "19. In <b>perhaps</b>, which two consonants stand between the vowels <i>e</i> and <i>a</i>?",
+          "choices": [
+            "p and s",
+            "p and r",
+            "r and h",
+            "h and p"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "20. Which word is divided correctly?",
+          "choices": [
+            "law | yer",
+            "o | bject",
+            "sci | ssors",
+            "a | rrive"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "21. Which word is divided correctly?",
+          "choices": [
+            "su | bject",
+            "ba | rgain",
+            "pe | rhaps",
+            "sup | pose"
+          ],
+          "answer": 3
+        }
+      ]
     },
     {
       "id": "m4_vcv_syllables",
@@ -506,33 +1369,6 @@
           "answer": 3
         }
       ]
-    },
-    {
-      "id": "m4_w2_vcccv_sort",
-      "title": "VCCCV — Where Does It Divide? (Module 4 Week 2)",
-      "sortGame": true,
-      "groups": {
-        "After 1 consonant: VC | CCV (chil|dren)": [
-          "anchor",
-          "complex",
-          "conflict",
-          "dolphin",
-          "employ",
-          "instant",
-          "laundry",
-          "merchant",
-          "mischief",
-          "hundred",
-          "monster"
-        ],
-        "After 2 consonants: VCC | CV (ant|ler)": [
-          "arctic",
-          "childhood",
-          "partner",
-          "pumpkin",
-          "empty"
-        ]
-      }
     },
     {
       "id": "m4_vcccv_syllables",
@@ -903,6 +1739,254 @@
       ]
     },
     {
+      "id": "m3_spelled_correctly",
+      "title": "Spelling — Which Word Is Spelled Correctly? (Module 3)",
+      "quiz": true,
+      "intro": "Read the clue. Choose the word that is spelled correctly.",
+      "items": [
+        {
+          "q": "1. Which word is spelled correctly? <i>(someone who offers to help for free)</i>",
+          "choices": [
+            "volunteer",
+            "volunter",
+            "volenteer",
+            "voluntear"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "2. Which word is spelled correctly? <i>(a tool for cutting paper)</i>",
+          "choices": [
+            "scissers",
+            "sissors",
+            "scisors",
+            "scissors"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "3. Which word is spelled correctly? <i>(a passage under the ground)</i>",
+          "choices": [
+            "tunnell",
+            "tunnel",
+            "tunel",
+            "tunnle"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "4. Which word is spelled correctly? <i>(more; to a greater distance)</i>",
+          "choices": [
+            "furter",
+            "further",
+            "furthur",
+            "ferther"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "5. Which word is spelled correctly? <i>(needing a drink)</i>",
+          "choices": [
+            "thirsty",
+            "thursty",
+            "thirstey",
+            "thersty"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "6. Which word is spelled correctly? <i>(to go backward)</i>",
+          "choices": [
+            "revurse",
+            "reverce",
+            "reverse",
+            "riverse"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "7. Which word is spelled correctly? <i>(something bought for a low price)</i>",
+          "choices": [
+            "bargan",
+            "bargain",
+            "bargin",
+            "barguin"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "8. Which word is spelled correctly? <i>(a person who gives legal advice)</i>",
+          "choices": [
+            "lawier",
+            "lawyer",
+            "loyer",
+            "lawer"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "9. Which word is spelled correctly? <i>(great sadness)</i>",
+          "choices": [
+            "sarrow",
+            "sorro",
+            "sorrow",
+            "sorow"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "10. Which word is spelled correctly? <i>(happening often)</i>",
+          "choices": [
+            "comon",
+            "common",
+            "commun",
+            "commen"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "11. Which word is spelled correctly? <i>(maybe)</i>",
+          "choices": [
+            "perhaps",
+            "prehaps",
+            "perhops",
+            "perhapps"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "12. Which word is spelled correctly? <i>(during the whole time)</i>",
+          "choices": [
+            "throughtout",
+            "thruoghout",
+            "throughout",
+            "througout"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "13. Which word is spelled correctly? <i>(a building where goods are stored)</i>",
+          "choices": [
+            "werehouse",
+            "warehowse",
+            "wearhouse",
+            "warehouse"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "14. Which word is spelled correctly? <i>(a pain in your head)</i>",
+          "choices": [
+            "headach",
+            "hedache",
+            "headache",
+            "headake"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "15. Which word is spelled correctly? <i>(to honor and pray to)</i>",
+          "choices": [
+            "worship",
+            "wurship",
+            "wership",
+            "worshup"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "16. Which word is spelled correctly? <i>(the planet we live on)</i>",
+          "choices": [
+            "erth",
+            "urth",
+            "earth",
+            "eirth"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "17. Which word is spelled correctly? <i>(to come into sight)</i>",
+          "choices": [
+            "appeer",
+            "appere",
+            "apear",
+            "appear"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "18. Which word is spelled correctly? <i>(to spin around quickly)</i>",
+          "choices": [
+            "twurl",
+            "twerl",
+            "twirl",
+            "twirle"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "19. Which word is spelled correctly? <i>(courage)</i>",
+          "choices": [
+            "nerv",
+            "nerve",
+            "nirve",
+            "nurve"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "20. Which word is spelled correctly? <i>(a dock that sticks out over the water)</i>",
+          "choices": [
+            "piere",
+            "pier",
+            "peir",
+            "pire"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "21. Which word is spelled correctly? <i>(to guess or think)</i>",
+          "choices": [
+            "suppoze",
+            "suppose",
+            "sappose",
+            "supose"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "22. Which word is spelled correctly? <i>(to reach a place)</i>",
+          "choices": [
+            "arive",
+            "arrieve",
+            "urrive",
+            "arrive"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "23. Which word is spelled correctly? <i>(a chair with wheels)</i>",
+          "choices": [
+            "wheelcheir",
+            "wheelchare",
+            "wheelchair",
+            "wealchair"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "24. Which word is spelled correctly? <i>(a loud, noisy disturbance)</i>",
+          "choices": [
+            "uprore",
+            "upror",
+            "uproar",
+            "uproor"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
       "id": "m4_spelled_correctly",
       "title": "Spelling — Which Word Is Spelled Correctly? (Module 4)",
       "quiz": true,
@@ -1141,7 +2225,7 @@
         {
           "q": "24. Which word is spelled correctly? <i>(someone you work with)</i>",
           "choices": [
-            "pardner",
+            "partnar",
             "partner",
             "partnur",
             "partener"
@@ -1151,971 +2235,145 @@
       ]
     },
     {
-      "id": "m3_w1_ur_ir_sort",
-      "title": "Phonics — /ûr/ or /îr/? (Week 1)",
-      "sortGame": true,
-      "groups": {
-        "/ûr/ as in her": [
-          "alert",
-          "burnt",
-          "earth",
-          "further",
-          "nerve",
-          "reverse",
-          "thirsty",
-          "twirl",
-          "worship",
-          "learn",
-          "world"
-        ],
-        "/îr/ as in deer": [
-          "appear",
-          "pier",
-          "volunteer",
-          "cheer",
-          "career",
-          "fierce",
-          "clear"
-        ]
-      }
-    },
-    {
-      "id": "m3_w1_ur_pattern_sort",
-      "title": "Phonics — /ûr/ Spelling Patterns (Week 1)",
-      "sortGame": true,
-      "groups": {
-        "er": [
-          "alert",
-          "nerve",
-          "reverse",
-          "herd"
-        ],
-        "ir": [
-          "thirsty",
-          "twirl",
-          "first",
-          "birth"
-        ],
-        "ur": [
-          "burnt",
-          "further",
-          "curve",
-          "hurl"
-        ],
-        "ear": [
-          "earth",
-          "learn",
-          "early",
-          "search"
-        ],
-        "or (after w)": [
-          "worship",
-          "world",
-          "worth",
-          "worm"
-        ]
-      }
-    },
-    {
-      "id": "m3_w1_ir_pattern_sort",
-      "title": "Phonics — /îr/ Spelling Patterns (Week 1)",
-      "sortGame": true,
-      "groups": {
-        "ear": [
-          "appear",
-          "clear",
-          "fear",
-          "nearby"
-        ],
-        "eer": [
-          "volunteer",
-          "cheer",
-          "career",
-          "steer"
-        ],
-        "ier": [
-          "pier",
-          "fierce",
-          "pierce",
-          "tier"
-        ]
-      }
-    },
-    {
-      "id": "m3_find_sound",
-      "title": "Phonics — /ûr/ or /îr/? Find the Sound (Module 3 Week 1)",
+      "id": "m3_spelling_sentences",
+      "title": "Spelling — Choose the Word for the Sentence (Module 3)",
       "quiz": true,
-      "intro": "Know-It, Show-It pp. 49 & 52 style. Say each word quietly. /ûr/ is the sound in her, bird, turn, earth, and word. /îr/ is the sound in deer, ear, and pier. Watch out for /âr/ (care), /är/ (car), and /ôr/ (more).",
+      "intro": "Choose the correctly spelled word that fits the sentence. Watch out for real look-alike words such as pier / peer and lawyer / layer.",
       "items": [
         {
-          "q": "1. Which word has the /ûr/ sound, as in <i>her</i>? <i>The earth shook for ten seconds.</i>",
+          "q": "1. Fishermen tied their boats to the ____ before the storm.",
           "choices": [
-            "seconds",
-            "shook",
-            "ten",
-            "earth"
-          ],
-          "answer": 3
-        },
-        {
-          "q": "2. Which word has the /îr/ sound, as in <i>deer</i>? <i>Waves crashed against the old pier.</i>",
-          "choices": [
-            "old",
-            "crashed",
+            "peir",
             "pier",
-            "waves"
+            "peer",
+            "pire"
           ],
-          "answer": 2
+          "answer": 1
         },
         {
-          "q": "3. Which word has the /ûr/ sound, as in <i>her</i>? <i>A loud siren will alert the town.</i>",
+          "q": "2. Cracks began to ____ in the walls after the earthquake.",
           "choices": [
-            "loud",
-            "siren",
-            "alert",
-            "town"
-          ],
-          "answer": 2
-        },
-        {
-          "q": "4. Which word has the /îr/ sound, as in <i>deer</i>? <i>Smoke began to appear above the volcano.</i>",
-          "choices": [
-            "smoke",
-            "began",
+            "apear",
+            "uppear",
             "appear",
-            "volcano"
+            "appeer"
           ],
           "answer": 2
         },
         {
-          "q": "5. Which word has the /ûr/ sound, as in <i>her</i>? <i>The thirsty dog drank from a puddle.</i>",
+          "q": "3. The ____ shook so hard that dishes fell off the shelves.",
           "choices": [
-            "puddle",
-            "drank",
-            "dog",
+            "eirth",
+            "urth",
+            "earth",
+            "erth"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "4. Stay back! Do not walk any ____ toward the lava.",
+          "choices": [
+            "ferther",
+            "furthur",
+            "further",
+            "furthar"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "5. After running from the wave, the boy was hot and ____.",
+          "choices": [
+            "thirstey",
+            "thersty",
+            "thursty",
             "thirsty"
           ],
           "answer": 3
         },
         {
-          "q": "6. Which word has the /îr/ sound, as in <i>deer</i>? <i>Mom will volunteer at the shelter.</i>",
+          "q": "6. The siren will ____ people that a tsunami is coming.",
           "choices": [
-            "will",
-            "shelter",
-            "Mom",
+            "alirt",
+            "alert",
+            "allert",
+            "alurt"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "7. It took a lot of ____ to walk across the shaking bridge.",
+          "choices": [
+            "nurve",
+            "nerv",
+            "nerve",
+            "nirve"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "8. Back the truck up by putting it in ____.",
+          "choices": [
+            "revurse",
+            "riverse",
+            "reverce",
+            "reverse"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "9. Many people came to ____ at the shelter after the flood.",
+          "choices": [
+            "volunter",
+            "volenteer",
+            "voluntear",
             "volunteer"
           ],
           "answer": 3
         },
         {
-          "q": "7. Which word has the /ûr/ sound, as in <i>her</i>? <i>Watch the leaves twirl in the wind.</i>",
+          "q": "10. The lava left the trees black and ____.",
           "choices": [
-            "leaves",
-            "watch",
+            "birnt",
+            "burnd",
+            "bernt",
+            "burnt"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "11. The wind made the paper ____ in circles.",
+          "choices": [
+            "twurl",
+            "twirle",
             "twirl",
-            "wind"
+            "twerl"
           ],
           "answer": 2
         },
         {
-          "q": "8. Which word has the /ûr/ sound, as in <i>her</i>? <i>Dad put the truck in reverse.</i>",
+          "q": "12. My ____ helped me fill sandbags before the storm.",
           "choices": [
-            "truck",
-            "reverse",
-            "Dad",
-            "put"
-          ],
-          "answer": 1
-        },
-        {
-          "q": "9. Which word has the /ûr/ sound, as in <i>her</i>? <i>The trees were burnt black by the lava.</i>",
-          "choices": [
-            "trees",
-            "lava",
-            "burnt",
-            "black"
-          ],
-          "answer": 2
-        },
-        {
-          "q": "10. Which word has the /ûr/ sound, as in <i>her</i>? <i>It takes nerve to climb a steep cliff.</i>",
-          "choices": [
-            "steep",
-            "takes",
-            "nerve",
-            "climb"
-          ],
-          "answer": 2
-        },
-        {
-          "q": "11. Which word has the /ûr/ sound, as in <i>her</i>? <i>The village had a place to worship near the sea.</i>",
-          "choices": [
-            "worship",
-            "village",
-            "sea",
-            "place"
-          ],
-          "answer": 0
-        },
-        {
-          "q": "12. Which word has the /ûr/ sound, as in <i>her</i>? <i>Walk a little further down the path.</i>",
-          "choices": [
-            "little",
-            "further",
-            "path",
-            "walk"
-          ],
-          "answer": 1
-        },
-        {
-          "q": "13. Which word has the /îr/ sound, as in <i>deer</i>? <i>Choose from this list.</i>",
-          "choices": [
-            "clear",
-            "care",
-            "curl",
-            "car"
-          ],
-          "answer": 0
-        },
-        {
-          "q": "14. Which word has the /ûr/ sound, as in <i>her</i>? <i>Choose from this list.</i>",
-          "choices": [
-            "word",
-            "wear",
-            "ward",
-            "wore"
-          ],
-          "answer": 0
-        },
-        {
-          "q": "15. Which word has the /îr/ sound, as in <i>deer</i>? <i>Watch out for look-alikes.</i>",
-          "choices": [
-            "pour",
-            "purr",
-            "pear",
-            "pier"
-          ],
-          "answer": 3
-        },
-        {
-          "q": "16. Which word has the /ûr/ sound, as in <i>her</i>? <i>Watch out for look-alikes.</i>",
-          "choices": [
-            "hare",
-            "hear",
-            "heard",
-            "heart"
-          ],
-          "answer": 2
-        },
-        {
-          "q": "17. Which word has the /îr/ sound, as in <i>deer</i>? <i>Say each word aloud.</i>",
-          "choices": [
-            "steer",
-            "stare",
-            "star",
-            "stir"
-          ],
-          "answer": 0
-        },
-        {
-          "q": "18. Which word has the /ûr/ sound, as in <i>her</i>? <i>Say each word aloud.</i>",
-          "choices": [
-            "clearly",
-            "nearly",
-            "early",
-            "yearly"
-          ],
-          "answer": 2
-        },
-        {
-          "q": "19. Which word has the /îr/ sound, as in <i>deer</i>? <i>Listen to the vowel before the r.</i>",
-          "choices": [
-            "force",
-            "fierce",
-            "first",
-            "farm"
-          ],
-          "answer": 1
-        },
-        {
-          "q": "20. Which word does <b>NOT</b> have the /ûr/ sound, as in <i>her</i>?",
-          "choices": [
-            "word",
-            "worn",
-            "worth",
-            "worship"
-          ],
-          "answer": 1
-        },
-        {
-          "q": "21. Which word does <b>NOT</b> have the /îr/ sound, as in <i>deer</i>?",
-          "choices": [
-            "earth",
-            "appear",
-            "career",
-            "cheer"
-          ],
-          "answer": 0
-        },
-        {
-          "q": "22. Which word has the same vowel sound as <i>ear</i> in <b>earth</b>?",
-          "choices": [
-            "search",
-            "heart",
-            "beard",
-            "bear"
-          ],
-          "answer": 0
-        },
-        {
-          "q": "23. Which word has the same vowel sound as <i>ier</i> in <b>pier</b>?",
-          "choices": [
-            "weird",
-            "word",
-            "wired",
-            "ward"
-          ],
-          "answer": 0
-        }
-      ]
-    },
-    {
-      "id": "m3_w2_compound_sort",
-      "title": "Compound Words — One Word, Hyphen, or Two Words? (Week 2)",
-      "sortGame": true,
-      "groups": {
-        "Closed (one word)": [
-          "hairstyle",
-          "headache",
-          "motorcycle",
-          "outspoken",
-          "teammate",
-          "throughout",
-          "uproar",
-          "warehouse",
-          "wheelchair",
-          "earthquake",
-          "rainfall"
-        ],
-        "Hyphenated": [
-          "part-time",
-          "up-to-date",
-          "well-known",
-          "full-time",
-          "long-term"
-        ],
-        "Open (two words)": [
-          "fire drill",
-          "first aid",
-          "post office",
-          "living room"
-        ]
-      }
-    },
-    {
-      "id": "m3_compound_parts",
-      "title": "Compound Words — Parts and Forms (Module 3 Week 2)",
-      "quiz": true,
-      "intro": "Know-It, Show-It pp. 56 & 59 style. A compound word is made of two smaller words. Some are written as one word (headache), some with hyphens (well-known), and some as two words (first aid).",
-      "items": [
-        {
-          "q": "1. Which two words make up <b>headache</b>?",
-          "choices": [
-            "had + ache",
-            "head + ace",
-            "heed + ache",
-            "head + ache"
-          ],
-          "answer": 3
-        },
-        {
-          "q": "2. Which two words make up <b>wheelchair</b>?",
-          "choices": [
-            "wheel + chair",
-            "when + chair",
-            "wheel + hair",
-            "whee + chair"
-          ],
-          "answer": 0
-        },
-        {
-          "q": "3. Which two words make up <b>throughout</b>?",
-          "choices": [
-            "thorough + out",
-            "throw + out",
-            "though + out",
-            "through + out"
-          ],
-          "answer": 3
-        },
-        {
-          "q": "4. Which two words make up <b>outspoken</b>?",
-          "choices": [
-            "out + spoke",
-            "our + spoken",
-            "out + spoken",
-            "outs + poken"
-          ],
-          "answer": 2
-        },
-        {
-          "q": "5. Which two words make up <b>warehouse</b>?",
-          "choices": [
-            "wear + house",
-            "war + house",
-            "where + house",
-            "ware + house"
-          ],
-          "answer": 3
-        },
-        {
-          "q": "6. Which two words make up <b>uproar</b>?",
-          "choices": [
-            "up + rear",
-            "upper + oar",
-            "up + roar",
-            "u + proar"
-          ],
-          "answer": 2
-        },
-        {
-          "q": "7. Which two words make up <b>hairstyle</b>?",
-          "choices": [
-            "hair + style",
-            "hairs + tile",
-            "air + style",
-            "hare + style"
-          ],
-          "answer": 0
-        },
-        {
-          "q": "8. Which two words make up <b>motorcycle</b>?",
-          "choices": [
-            "motor + cycle",
-            "motorcy + cle",
-            "moto + recycle",
-            "motor + circle"
-          ],
-          "answer": 0
-        },
-        {
-          "q": "9. <b>ware</b> + <b>house</b> makes a building where goods are stored. Which other compound word ends with <b>house</b> and means a tall tower with a light that guides ships?",
-          "choices": [
-            "greenhouse",
-            "doghouse",
-            "storehouse",
-            "lighthouse"
-          ],
-          "answer": 3
-        },
-        {
-          "q": "10. Which word is a compound word?",
-          "choices": [
-            "earthquake",
-            "hurricane",
-            "volcano",
-            "tornado"
-          ],
-          "answer": 0
-        },
-        {
-          "q": "11. Which word is a compound word?",
-          "choices": [
-            "volunteer",
+            "temmate",
             "teammate",
-            "lawyer",
-            "pattern"
+            "teemmate",
+            "teamate"
           ],
           "answer": 1
         },
         {
-          "q": "12. Which word is <b>NOT</b> a compound word?",
+          "q": "13. There was a loud ____ when the lights went out during the concert.",
           "choices": [
-            "warehouse",
-            "tunnel",
-            "headache",
-            "uproar"
+            "uprore",
+            "uproar",
+            "upror",
+            "uproor"
           ],
           "answer": 1
         },
         {
-          "q": "13. Which word can join <b>quake</b> to make a compound word?",
+          "q": "14. Bottled water was stored in a big ____ near the harbor.",
           "choices": [
-            "earth",
-            "shake",
-            "rock",
-            "ground"
-          ],
-          "answer": 0
-        },
-        {
-          "q": "14. Which word can join <b>mate</b> to make a word that means someone on your team?",
-          "choices": [
-            "teem",
-            "team",
-            "tame",
-            "steam"
-          ],
-          "answer": 1
-        },
-        {
-          "q": "15. Mount Fuji is a ____ volcano in Japan.",
-          "choices": [
-            "well-known",
-            "wellknown",
-            "well known",
-            "wel-known"
-          ],
-          "answer": 0
-        },
-        {
-          "q": "16. My aunt has a ____ job at the weather station.",
-          "choices": [
-            "part time",
-            "part-tim",
-            "parttime",
-            "part-time"
-          ],
-          "answer": 3
-        },
-        {
-          "q": "17. We need an ____ map of the flood zone.",
-          "choices": [
-            "up-to date",
-            "up-to-date",
-            "uptodate",
-            "up to-date"
-          ],
-          "answer": 1
-        },
-        {
-          "q": "18. The nurse pushed the ____ up the ramp to the shelter.",
-          "choices": [
-            "wheelchare",
-            "wheelchair",
-            "wheel-chair",
-            "wheel chair"
-          ],
-          "answer": 1
-        },
-        {
-          "q": "19. Bottles of water were stacked in the ____ by the harbor.",
-          "choices": [
-            "ware house",
-            "ware-house",
-            "wearhouse",
-            "warehouse"
-          ],
-          "answer": 3
-        },
-        {
-          "q": "20. The rain fell ____ the whole night.",
-          "choices": [
-            "throughout",
-            "through-out",
-            "throughtout",
-            "through out"
-          ],
-          "answer": 0
-        },
-        {
-          "q": "21. Which pair of words stays as <b>two separate words</b> in its compound word?",
-          "choices": [
-            "team + mate",
-            "first + aid",
-            "up + roar",
-            "wheel + chair"
-          ],
-          "answer": 1
-        },
-        {
-          "q": "22. Which compound word needs <b>hyphens</b> when it comes before a noun?",
-          "choices": [
-            "out spoken",
-            "up to date",
-            "wheel chair",
-            "head ache"
-          ],
-          "answer": 1
-        }
-      ]
-    },
-    {
-      "id": "m3_w3_vccv_sort",
-      "title": "VCCV — Same or Different Middle Consonants? (Week 3)",
-      "sortGame": true,
-      "groups": {
-        "Double consonants (tun|nel)": [
-          "arrive",
-          "common",
-          "pattern",
-          "scissors",
-          "sorrow",
-          "suppose",
-          "tunnel",
-          "lesson",
-          "happen"
-        ],
-        "Different consonants (sub|ject)": [
-          "bargain",
-          "lawyer",
-          "object",
-          "perhaps",
-          "subject",
-          "basket",
-          "window",
-          "napkin"
-        ]
-      }
-    },
-    {
-      "id": "m3_vccv_syllables",
-      "title": "VCCV — Dividing Syllables (Module 3 Week 3)",
-      "quiz": true,
-      "intro": "Know-It, Show-It pp. 65 & 70 style. In a VCCV word, two consonants stand between two vowels. Divide between the two consonants: tun | nel, sub | ject.",
-      "items": [
-        {
-          "q": "1. Where do you divide <b>pattern</b> into syllables?",
-          "choices": [
-            "patt | ern",
-            "patte | rn",
-            "pat | tern",
-            "pa | ttern"
-          ],
-          "answer": 2
-        },
-        {
-          "q": "2. Where do you divide <b>object</b> into syllables?",
-          "choices": [
-            "obje | ct",
-            "o | bject",
-            "ob | ject",
-            "obj | ect"
-          ],
-          "answer": 2
-        },
-        {
-          "q": "3. Where do you divide <b>lawyer</b> into syllables?",
-          "choices": [
-            "la | wyer",
-            "l | awyer",
-            "lawy | er",
-            "law | yer"
-          ],
-          "answer": 3
-        },
-        {
-          "q": "4. Where do you divide <b>arrive</b> into syllables?",
-          "choices": [
-            "arr | ive",
-            "arri | ve",
-            "a | rrive",
-            "ar | rive"
-          ],
-          "answer": 3
-        },
-        {
-          "q": "5. Where do you divide <b>bargain</b> into syllables?",
-          "choices": [
-            "barg | ain",
-            "bar | gain",
-            "ba | rgain",
-            "barga | in"
-          ],
-          "answer": 1
-        },
-        {
-          "q": "6. Where do you divide <b>common</b> into syllables?",
-          "choices": [
-            "c | ommon",
-            "comm | on",
-            "co | mmon",
-            "com | mon"
-          ],
-          "answer": 3
-        },
-        {
-          "q": "7. Where do you divide <b>perhaps</b> into syllables?",
-          "choices": [
-            "perha | ps",
-            "per | haps",
-            "pe | rhaps",
-            "perh | aps"
-          ],
-          "answer": 1
-        },
-        {
-          "q": "8. Where do you divide <b>scissors</b> into syllables?",
-          "choices": [
-            "scis | sors",
-            "sciss | ors",
-            "sci | ssors",
-            "s | cissors"
-          ],
-          "answer": 0
-        },
-        {
-          "q": "9. Where do you divide <b>sorrow</b> into syllables?",
-          "choices": [
-            "sor | row",
-            "so | rrow",
-            "sorr | ow",
-            "sorro | w"
-          ],
-          "answer": 0
-        },
-        {
-          "q": "10. Where do you divide <b>subject</b> into syllables?",
-          "choices": [
-            "sub | ject",
-            "subj | ect",
-            "su | bject",
-            "subje | ct"
-          ],
-          "answer": 0
-        },
-        {
-          "q": "11. Where do you divide <b>suppose</b> into syllables?",
-          "choices": [
-            "su | ppose",
-            "supp | ose",
-            "suppo | se",
-            "sup | pose"
-          ],
-          "answer": 3
-        },
-        {
-          "q": "12. Where do you divide <b>tunnel</b> into syllables?",
-          "choices": [
-            "tun | nel",
-            "tunne | l",
-            "tunn | el",
-            "tu | nnel"
-          ],
-          "answer": 0
-        },
-        {
-          "q": "13. Which word divides between two of the <b>same</b> consonants, like <b>tun | nel</b>?",
-          "choices": [
-            "lesson",
-            "basket",
-            "napkin",
-            "window"
-          ],
-          "answer": 0
-        },
-        {
-          "q": "14. Which word divides between two <b>different</b> consonants, like <b>sub | ject</b>?",
-          "choices": [
-            "happen",
-            "rabbit",
-            "tennis",
-            "napkin"
-          ],
-          "answer": 3
-        },
-        {
-          "q": "15. Which word has the same syllable pattern as <b>bargain</b> (two different consonants in the middle)?",
-          "choices": [
-            "robot",
-            "garden",
-            "music",
-            "carry"
-          ],
-          "answer": 1
-        },
-        {
-          "q": "16. Which word has the same syllable pattern as <b>sorrow</b> (a double consonant in the middle)?",
-          "choices": [
-            "pillow",
-            "picnic",
-            "public",
-            "pilot"
-          ],
-          "answer": 0
-        },
-        {
-          "q": "17. Which word is <b>NOT</b> a VCCV word?",
-          "choices": [
-            "sister",
-            "tiger",
-            "puppet",
-            "picnic"
-          ],
-          "answer": 1
-        },
-        {
-          "q": "18. Which word is <b>NOT</b> a VCCV word?",
-          "choices": [
-            "perhaps",
-            "pattern",
-            "object",
-            "pupil"
-          ],
-          "answer": 3
-        },
-        {
-          "q": "19. In <b>perhaps</b>, which two consonants stand between the vowels <i>e</i> and <i>a</i>?",
-          "choices": [
-            "p and s",
-            "p and r",
-            "r and h",
-            "h and p"
-          ],
-          "answer": 2
-        },
-        {
-          "q": "20. Which word is divided correctly?",
-          "choices": [
-            "law | yer",
-            "o | bject",
-            "sci | ssors",
-            "a | rrive"
-          ],
-          "answer": 0
-        },
-        {
-          "q": "21. Which word is divided correctly?",
-          "choices": [
-            "su | bject",
-            "ba | rgain",
-            "pe | rhaps",
-            "sup | pose"
-          ],
-          "answer": 3
-        }
-      ]
-    },
-    {
-      "id": "m3_spelled_correctly",
-      "title": "Spelling — Which Word Is Spelled Correctly? (Module 3)",
-      "quiz": true,
-      "intro": "Read the clue. Choose the word that is spelled correctly.",
-      "items": [
-        {
-          "q": "1. Which word is spelled correctly? <i>(someone who offers to help for free)</i>",
-          "choices": [
-            "volunteer",
-            "volunter",
-            "volenteer",
-            "voluntear"
-          ],
-          "answer": 0
-        },
-        {
-          "q": "2. Which word is spelled correctly? <i>(a tool for cutting paper)</i>",
-          "choices": [
-            "scissers",
-            "sissors",
-            "scisors",
-            "scissors"
-          ],
-          "answer": 3
-        },
-        {
-          "q": "3. Which word is spelled correctly? <i>(a passage under the ground)</i>",
-          "choices": [
-            "tunnell",
-            "tunnel",
-            "tunel",
-            "tunnle"
-          ],
-          "answer": 1
-        },
-        {
-          "q": "4. Which word is spelled correctly? <i>(more; to a greater distance)</i>",
-          "choices": [
-            "furter",
-            "further",
-            "furthur",
-            "ferther"
-          ],
-          "answer": 1
-        },
-        {
-          "q": "5. Which word is spelled correctly? <i>(needing a drink)</i>",
-          "choices": [
-            "thirsty",
-            "thursty",
-            "thirstey",
-            "thersty"
-          ],
-          "answer": 0
-        },
-        {
-          "q": "6. Which word is spelled correctly? <i>(to go backward)</i>",
-          "choices": [
-            "revurse",
-            "reverce",
-            "reverse",
-            "riverse"
-          ],
-          "answer": 2
-        },
-        {
-          "q": "7. Which word is spelled correctly? <i>(something bought for a low price)</i>",
-          "choices": [
-            "bargan",
-            "bargain",
-            "bargin",
-            "barguin"
-          ],
-          "answer": 1
-        },
-        {
-          "q": "8. Which word is spelled correctly? <i>(a person who gives legal advice)</i>",
-          "choices": [
-            "lawier",
-            "lawyer",
-            "loyer",
-            "lawer"
-          ],
-          "answer": 1
-        },
-        {
-          "q": "9. Which word is spelled correctly? <i>(great sadness)</i>",
-          "choices": [
-            "sarrow",
-            "sorro",
-            "sorrow",
-            "sorow"
-          ],
-          "answer": 2
-        },
-        {
-          "q": "10. Which word is spelled correctly? <i>(happening often)</i>",
-          "choices": [
-            "comon",
-            "common",
-            "commun",
-            "commen"
-          ],
-          "answer": 1
-        },
-        {
-          "q": "11. Which word is spelled correctly? <i>(maybe)</i>",
-          "choices": [
-            "perhaps",
-            "prehaps",
-            "perhops",
-            "perhapps"
-          ],
-          "answer": 0
-        },
-        {
-          "q": "12. Which word is spelled correctly? <i>(during the whole time)</i>",
-          "choices": [
-            "throughtout",
-            "thruoghout",
-            "throughout",
-            "througout"
-          ],
-          "answer": 2
-        },
-        {
-          "q": "13. Which word is spelled correctly? <i>(a building where goods are stored)</i>",
-          "choices": [
-            "werehouse",
+            "wherehouse",
             "warehowse",
             "wearhouse",
             "warehouse"
@@ -2123,14 +2381,352 @@
           "answer": 3
         },
         {
-          "q": "14. Which word is spelled correctly? <i>(a pain in your head)</i>",
+          "q": "15. Mount Vesuvius is a ____ volcano in Italy.",
+          "choices": [
+            "well-knowen",
+            "wel-known",
+            "well-known",
+            "wellknown"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "16. Use ____ to cut the tape.",
+          "choices": [
+            "scissors",
+            "scisors",
+            "scissers",
+            "sissors"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "17. Cars were trapped inside the ____ when it flooded.",
+          "choices": [
+            "tunnell",
+            "tunel",
+            "tunnle",
+            "tunnel"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "18. If the storm turns north, ____ we will not need to leave.",
+          "choices": [
+            "perhaps",
+            "perhops",
+            "prehaps",
+            "perhapps"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "19. The town felt deep ____ for the families who lost everything.",
+          "choices": [
+            "sorow",
+            "sorrow",
+            "sarrow",
+            "sorrough"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "20. The ____ helped the family fill out the papers to rebuild their home.",
+          "choices": [
+            "lawer",
+            "loyer",
+            "lawyer",
+            "layer"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "21. A heavy ____ fell off the shelf when the ground shook.",
+          "choices": [
+            "abject",
+            "objekt",
+            "obgect",
+            "object"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "22. Volcanoes are my favorite ____ in science class.",
+          "choices": [
+            "subject",
+            "subjict",
+            "supject",
+            "subjeck"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "23. My uncle rides his ____ to work every day.",
+          "choices": [
+            "motorsycle",
+            "motorcycle",
+            "motercycle",
+            "motorcicle"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "24. The loud thunder gave me a terrible ____.",
           "choices": [
             "headach",
             "hedache",
-            "headache",
-            "headake"
+            "headake",
+            "headache"
+          ],
+          "answer": 3
+        }
+      ]
+    },
+    {
+      "id": "m4_spelling_sentences",
+      "title": "Spelling — Choose the Word for the Sentence (Module 4)",
+      "quiz": true,
+      "intro": "Choose the correctly spelled word that fits the sentence.",
+      "items": [
+        {
+          "q": "1. Flour, salt, and beans were ____ supplies for every wagon.",
+          "choices": [
+            "basik",
+            "basick",
+            "bacic",
+            "basic"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "2. My uncle's son is my ____.",
+          "choices": [
+            "cousen",
+            "cozin",
+            "cousin",
+            "cusin"
           ],
           "answer": 2
+        },
+        {
+          "q": "3. Give the workers ____ for their hard work.",
+          "choices": [
+            "creddit",
+            "credit",
+            "kredit",
+            "credet"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "4. You ____ a rest after such a long day.",
+          "choices": [
+            "deserve",
+            "desserve",
+            "deserv",
+            "disurve"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "5. In the old story, an ____ king steals all the gold.",
+          "choices": [
+            "ivel",
+            "eval",
+            "evle",
+            "evil"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "6. Please count the coins again. I need the ____ number.",
+          "choices": [
+            "exact",
+            "egzact",
+            "exzact",
+            "exackt"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "7. A robot can lift heavy rocks, but it is not a ____ being.",
+          "choices": [
+            "humen",
+            "hewman",
+            "human",
+            "humin"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "8. Old trains burned coal, but most ____ trains run on electricity.",
+          "choices": [
+            "moderen",
+            "modern",
+            "moddern",
+            "modurn"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "9. The president spoke to the whole ____ on the radio.",
+          "choices": [
+            "nashun",
+            "nacion",
+            "nayshun",
+            "nation"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "10. The cattle ran in ____ when the thunder began.",
+          "choices": [
+            "panik",
+            "panic",
+            "pannic",
+            "panick"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "11. Do you ____ tea or hot chocolate?",
+          "choices": [
+            "prefer",
+            "perfer",
+            "preffer",
+            "prefur"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "12. Read all four choices before you ____ your answer.",
+          "choices": [
+            "sellect",
+            "silect",
+            "select",
+            "selekt"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "13. The heavy ____ held the ship in one place.",
+          "choices": [
+            "anchur",
+            "anchor",
+            "ancher",
+            "ankor"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "14. Polar bears live in the cold ____ region.",
+          "choices": [
+            "arctic",
+            "arktic",
+            "artic",
+            "arcktic"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "15. Dad told us funny stories about his ____.",
+          "choices": [
+            "childehood",
+            "chilldhood",
+            "childhud",
+            "childhood"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "16. The map was so ____ that nobody could read it.",
+          "choices": [
+            "komplex",
+            "complecks",
+            "complex",
+            "compleks"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "17. Talking calmly can end a ____ between friends.",
+          "choices": [
+            "confflict",
+            "konflict",
+            "conflict",
+            "conflick"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "18. A ____ is a smart sea animal that breathes air.",
+          "choices": [
+            "dollphin",
+            "dolfin",
+            "dolphen",
+            "dolphin"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "19. The new store will ____ ten people from our town.",
+          "choices": [
+            "employ",
+            "imploy",
+            "emploi",
+            "employe"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "20. The lights went out, and in an ____ the room was dark.",
+          "choices": [
+            "enstant",
+            "instant",
+            "instint",
+            "instent"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "21. Hang the wet ____ outside so it can dry.",
+          "choices": [
+            "lawndry",
+            "laundrey",
+            "landry",
+            "laundry"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "22. The ____ sold blankets and boots to the settlers.",
+          "choices": [
+            "merchint",
+            "merchant",
+            "murchant",
+            "merchent"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "23. The twins are always getting into ____ at recess.",
+          "choices": [
+            "misschief",
+            "mischif",
+            "mischief",
+            "mischeif"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "24. Work with a ____ and share your ideas.",
+          "choices": [
+            "partner",
+            "partnur",
+            "partener",
+            "partnar"
+          ],
+          "answer": 0
         }
       ]
     }

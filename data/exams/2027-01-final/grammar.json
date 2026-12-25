@@ -1,6 +1,6 @@
 {
   "title": "Grammar — Adjectives and Adverbs (My Next Grammar, Lessons 11-12)",
-  "intro": "Final grammar: adjectives and adverbs.",
+  "intro": "Mixed Lessons 11-12 practice: adjectives, be / get, adverbs, -ly spelling, what the adverb modifies, word order, and error spotting. New questions, not from the textbook.",
   "explanation": {
     "title": "Adjectives and Adverbs Quick Guide",
     "intro": "期末考文法範圍是 My Next Grammar 第 11 課 Adjectives（形容詞）和第 12 課 Adverbs（副詞）。先問自己：這個字在形容「名詞」還是「動詞」？形容名詞用形容詞；形容動詞、形容詞或其他副詞，用副詞。",
@@ -127,7 +127,296 @@
       "標示題（underline and label）要看清楚句子裡可能沒有副詞，也可能有兩個形容詞。"
     ]
   },
-  "items": [],
+  "items": [
+    {
+      "id": "main-01",
+      "q": "The prairie was ____, and we could see for miles.",
+      "choices": [
+        "flatly",
+        "flat",
+        "flatten",
+        "flatness"
+      ],
+      "answer": 1,
+      "use": "choose the word"
+    },
+    {
+      "id": "main-02",
+      "q": "The settlers built the fence ____ before the storm came.",
+      "choices": [
+        "quickly",
+        "quickness",
+        "quick",
+        "quicken"
+      ],
+      "answer": 0,
+      "use": "choose the word"
+    },
+    {
+      "id": "main-03",
+      "q": "\"How was the show?\" \"It was ____ funny. We could not stop laughing!\"",
+      "choices": [
+        "real",
+        "more real",
+        "really",
+        "reality"
+      ],
+      "answer": 2,
+      "use": "choose the word"
+    },
+    {
+      "id": "main-04",
+      "q": "Be ____ with that glass bowl. It breaks easily.",
+      "choices": [
+        "carefuly",
+        "care",
+        "carefully",
+        "careful"
+      ],
+      "answer": 3,
+      "use": "choose the word"
+    },
+    {
+      "id": "main-05",
+      "q": "The horses drank ____ after the long, dry ride.",
+      "choices": [
+        "thirsty",
+        "thirstly",
+        "thirstily",
+        "thirst"
+      ],
+      "answer": 2,
+      "use": "choose the word"
+    },
+    {
+      "id": "main-06",
+      "q": "I was fine this morning, but I ____ nervous when the test began.",
+      "choices": [
+        "getting",
+        "get",
+        "gets",
+        "got"
+      ],
+      "answer": 3,
+      "use": "be or get"
+    },
+    {
+      "id": "main-07",
+      "q": "Turn on a lamp, please. It is ____ dark in here.",
+      "choices": [
+        "getting",
+        "gets",
+        "get",
+        "got"
+      ],
+      "answer": 0,
+      "use": "be or get"
+    },
+    {
+      "id": "main-08",
+      "q": "The soup was not cheap at all. It was ____!",
+      "choices": [
+        "easy",
+        "expensive",
+        "bitter",
+        "diligent"
+      ],
+      "answer": 1,
+      "use": "opposites"
+    },
+    {
+      "id": "main-09",
+      "q": "Leo is not lazy. He is a ____ student.",
+      "choices": [
+        "diligent",
+        "bitter",
+        "difficult",
+        "bored"
+      ],
+      "answer": 0,
+      "use": "opposites"
+    },
+    {
+      "id": "main-10",
+      "q": "Which adverb is spelled correctly?",
+      "choices": [
+        "hevily",
+        "heavyly",
+        "heavily",
+        "heavilly"
+      ],
+      "answer": 2,
+      "use": "-ly spelling"
+    },
+    {
+      "id": "main-11",
+      "q": "Which adverb is spelled correctly? Choose the one made from <b>comfortable</b>.",
+      "choices": [
+        "comfortabley",
+        "comfortabily",
+        "comfortablely",
+        "comfortably"
+      ],
+      "answer": 3,
+      "use": "-ly spelling"
+    },
+    {
+      "id": "main-12",
+      "q": "Change to an adverb: <b>polite</b>",
+      "choices": [
+        "polite",
+        "politely",
+        "politly",
+        "politily"
+      ],
+      "answer": 1,
+      "use": "-ly spelling"
+    },
+    {
+      "id": "main-13",
+      "q": "\"The old wagon rolled <b>too</b> fast.\" What does <b>too</b> modify?",
+      "choices": [
+        "old",
+        "wagon",
+        "fast",
+        "rolled"
+      ],
+      "answer": 2,
+      "use": "what it modifies"
+    },
+    {
+      "id": "main-14",
+      "q": "\"Grandma tells stories <b>well</b>.\" What does <b>well</b> modify?",
+      "choices": [
+        "stories",
+        "nothing",
+        "Grandma",
+        "tells"
+      ],
+      "answer": 3,
+      "use": "what it modifies"
+    },
+    {
+      "id": "main-15",
+      "q": "\"The tunnel was <b>so</b> narrow.\" What does <b>so</b> modify?",
+      "choices": [
+        "narrow",
+        "was",
+        "tunnel",
+        "The"
+      ],
+      "answer": 0,
+      "use": "what it modifies"
+    },
+    {
+      "id": "main-16",
+      "q": "Which sentence is correct?",
+      "choices": [
+        "Mia the drums plays loudly.",
+        "Mia plays the drums loudly.",
+        "Mia loudly the drums plays.",
+        "Mia plays loudly the drums."
+      ],
+      "answer": 1,
+      "use": "word order"
+    },
+    {
+      "id": "main-17",
+      "q": "Which sentence is correct? Look at where <b>very</b> goes.",
+      "choices": [
+        "This road is very long.",
+        "This road is long very.",
+        "Very this road is long.",
+        "This road very is long."
+      ],
+      "answer": 0,
+      "use": "word order"
+    },
+    {
+      "id": "main-18",
+      "q": "In which sentence is <b>hard</b> an <b>adjective</b>?",
+      "choices": [
+        "He kicks the ball hard.",
+        "It rained hard all night.",
+        "The hard ground hurt my feet.",
+        "She studied hard for the exam."
+      ],
+      "answer": 2,
+      "use": "same form"
+    },
+    {
+      "id": "main-19",
+      "q": "In which sentence is <b>late</b> an <b>adverb</b>?",
+      "choices": [
+        "She was late for class.",
+        "The late bus was empty.",
+        "I ate a late lunch.",
+        "We stayed up late on Friday."
+      ],
+      "answer": 3,
+      "use": "same form"
+    },
+    {
+      "id": "main-20",
+      "q": "Find the mistake: \"The shopkeeper answered us kind and helped us.\"",
+      "choices": [
+        "us → we",
+        "kind → kindly",
+        "answered → answer",
+        "helped → helpfully"
+      ],
+      "answer": 1,
+      "use": "find the mistake"
+    },
+    {
+      "id": "main-21",
+      "q": "Find the mistake: \"The puppies are very playfully in the morning.\"",
+      "choices": [
+        "morning → mornings",
+        "playfully → playful",
+        "very → so",
+        "are → is"
+      ],
+      "answer": 1,
+      "use": "find the mistake"
+    },
+    {
+      "id": "main-22",
+      "q": "Find the mistake: \"Dad arrived home lately because the train was slow.\"",
+      "choices": [
+        "lately → late",
+        "because → but",
+        "arrived → arrive",
+        "slow → slowly"
+      ],
+      "answer": 0,
+      "use": "find the mistake"
+    },
+    {
+      "id": "main-23",
+      "q": "\"Nora is a fast runner.\" Which sentence means the same thing?",
+      "choices": [
+        "Nora runs fastly.",
+        "Nora is running late.",
+        "Nora runs fast.",
+        "Nora hardly runs."
+      ],
+      "answer": 2,
+      "use": "same meaning"
+    },
+    {
+      "id": "main-24",
+      "q": "\"Sam's answer was honest.\" Which sentence means the same thing?",
+      "choices": [
+        "Sam answered honest.",
+        "Sam hardly answered.",
+        "Sam honestly was an answer.",
+        "Sam answered honestly."
+      ],
+      "answer": 3,
+      "use": "same meaning"
+    }
+  ],
   "practiceSets": [
     {
       "id": "mng-l11-book",
@@ -1490,7 +1779,7 @@
           "q": "(drive, negative) He ____ his truck at the moment.",
           "choices": [
             "isn't drive",
-            "doesn't drive",
+            "didn't drive",
             "isn't driving",
             "aren't driving"
           ],

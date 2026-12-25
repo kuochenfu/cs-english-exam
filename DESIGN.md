@@ -184,7 +184,7 @@ Rounded corners everywhere, on one scale: 6px marks, 10px chips and inputs, 12px
 - **Don't** ship PNG photos or posters; use WebP (`cwebp -q 86`) or JPEG, and `loading="lazy"` for images in lists.
 
 
-## FoxLand interactive practice (Quiz 2)
+## FoxLand interactive practice (Quiz 2 and the Fall Final)
 
 FoxBot uses large word buttons within a blue speech card; the next step is always
 manual. Evidence Detective keeps the complete article on screen and turns its

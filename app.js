@@ -758,9 +758,10 @@ function badgesHTML() {
   </div>`;
 }
 
-// FoxLand is a short-session entrance for Quiz 2. Its scores never replace a
-// complete practice set's record; missed items keep their original topic IDs.
-function foxlandEnabled() { return currentExam?.id === "2026-12-quiz2"; }
+// FoxLand is a short-session home for tests whose game.json has a `foxland.home`
+// block (Quiz 2 and the Fall Final). Its scores never replace a complete practice
+// set's record; missed items keep their original topic IDs.
+function foxlandEnabled() { return !!(currentExam && foxlandContent().home); }
 const FOXLAND_DECOR = [
   { id: "flag", icon: "🚩", name: "FoxLand flag", stars: 0 },
   { id: "garden", icon: "🌻", name: "Sunflower garden", stars: 8 },
@@ -861,7 +862,7 @@ function foxlandInteractive(kind, caseId) {
     $("fox-interactive-again").onclick = isBot ? () => foxlandInteractive("foxbot") : foxlandDetectiveMenu;
   }
   function hintText() {
-    if (isBot) return stage === "locate" ? "Tap the verb that needs a different form. " + items[index].hint : items[index].hint;
+    if (isBot) return stage === "locate" ? `${config.locateHint} ${items[index].hint}` : items[index].hint;
     return stage === "evidence" ? `Look in paragraph ${chosenCase.paragraph}. Find the sentence that directly supports your answer.` : "Compare every word in the statement with what the article actually says.";
   }
   function choose(value, ok) {
@@ -923,12 +924,13 @@ function foxlandQuests() {
   const vocabCount = rounds.filter(r => r.id === "signals").length;
   const grammarCount = rounds.filter(r => r.id === "rescue").length;
   const sets = (data.grammar.practiceSets || []).filter(s => s.items?.length);
-  const preferred = ["mng-l7-book", "mng-l8-book", "mng-l9-book", "mng-l10-book"]
+  const { quests, grammarSets = [] } = foxlandContent().home;
+  const preferred = grammarSets
     .map(id => sets.find(s => s.id === id)).filter(Boolean);
   const pool = preferred.length ? preferred : sets;
   return [
-    { id: "signals", topic: "vocab", icon: "📡", title: "Restore the signal", place: "Coastal lookout", mode: ["word", "blank", "definition"][vocabCount % 3], count: Math.min(6, data.vocabulary.words.length), story: "The lookout has lost its signal. Decode the words to reconnect FoxLand!" },
-    { id: "rescue", topic: "grammar", icon: "🚁", title: "Ready for rescue", place: "Rescue station", setId: pool[grammarCount % pool.length]?.id, count: Math.min(6, pool[grammarCount % pool.length]?.items.length || 0), story: "The rescue team needs clear instructions. Help your crew get ready!" }
+    { id: "signals", topic: "vocab", ...quests.vocab, mode: ["word", "blank", "definition"][vocabCount % 3], count: Math.min(6, data.vocabulary.words.length) },
+    { id: "rescue", topic: "grammar", ...quests.grammar, setId: pool[grammarCount % pool.length]?.id, count: Math.min(6, pool[grammarCount % pool.length]?.items.length || 0) }
   ].filter(q => q.count > 0);
 }
 function startFoxlandQuest(id) {
@@ -967,19 +969,20 @@ function renderFoxlandHome(resetPosition = true) {
   const today = state.rounds.filter(r => r.at === todayString());
   const quests = foxlandQuests();
   const missed = totalMissedForCurrentExam();
+  const home = foxlandContent().home;
   renderContent(`<div class="fox-home">
     <section class="fox-hero" aria-labelledby="fox-title">
-      <img class="fox-hero-art" src="assets/2026-12-quiz2/passages/racing-the-wave.webp" alt="A coastal lookout connects to an ocean buoy and satellite at sunset." width="1280" height="720">
-      <div class="fox-hero-copy"><span class="fox-eyebrow">THE FOXLAND RESCUE CLUB · MODULE 3</span><h2 id="fox-title">Small missions.<br>Big fox energy.</h2><p>Welcome back, President Fox Lover. Your crew is ready.</p><div class="fox-hero-pills"><span>🦊 You’re in command</span><span>⭐ ${ensureExamGame().stars} stars</span></div></div>
+      <img class="fox-hero-art" src="${esc(home.image)}" alt="${esc(home.imageAlt)}" width="1280" height="720">
+      <div class="fox-hero-copy"><span class="fox-eyebrow">${esc(home.eyebrow)}</span><h2 id="fox-title">Small missions.<br>Big fox energy.</h2><p>Welcome back, President Fox Lover. Your crew is ready.</p><div class="fox-hero-pills"><span>🦊 You’re in command</span><span>⭐ ${ensureExamGame().stars} stars</span></div></div>
     </section>
     <section class="fox-missions" aria-labelledby="fox-missions-title"><div class="fox-section-head"><div><span class="fox-eyebrow">PICK YOUR ADVENTURE</span><h3 id="fox-missions-title">One little mission. Then you decide.</h3></div>${today.length ? `<span class="fox-today">✓ ${today.length} completed today</span>` : ""}</div><p class="fox-section-intro">Six questions, no countdown. Finish one to bring your crew home.</p>
-      <div class="fox-mission-grid">${quests.map(q => `<button class="fox-mission-card" data-fox-quest="${q.id}"><span class="fox-mission-icon" aria-hidden="true">${q.icon}</span><span class="fox-eyebrow">${q.place}</span><strong>${q.title}</strong><span>${q.story}</span><span class="fox-mission-meta">${q.count} questions · ${q.topic === "vocab" ? "Vocabulary" : "Grammar"} · +5–10 ⭐</span><span class="fox-mission-go">Let’s go →</span></button>`).join("")}</div>
+      <div class="fox-mission-grid">${quests.map(q => `<button class="fox-mission-card" data-fox-quest="${q.id}"><span class="fox-mission-icon" aria-hidden="true">${esc(q.icon)}</span><span class="fox-eyebrow">${esc(q.place)}</span><strong>${esc(q.title)}</strong><span>${esc(q.story)}</span><span class="fox-mission-meta">${q.count} questions · ${q.topic === "vocab" ? "Vocabulary" : "Grammar"} · +5–10 ⭐</span><span class="fox-mission-go">Let’s go →</span></button>`).join("")}</div>
     </section>
     <section class="fox-hands-on"><span class="fox-eyebrow">TRY SOMETHING HANDS-ON</span><h3>You’re the expert.</h3><div class="fox-mission-grid"><button class="fox-mission-card" id="foxbot-start"><span class="fox-mission-icon" aria-hidden="true">🤖</span><strong>Repair FoxBot</strong><span>Check the message. Tap the mistake. Make the repair.</span><span class="fox-mission-meta">6 messages · some are already correct</span><span class="fox-mission-go">Check FoxBot →</span></button><button class="fox-mission-card" id="fox-detective-start"><span class="fox-mission-icon" aria-hidden="true">🔎</span><strong>Evidence Detective</strong><span>Read the article, then find the sentence that proves your answer.</span><span class="fox-mission-meta">1 article · answer + evidence</span><span class="fox-mission-go">Choose a case →</span></button></div></section>
     ${foxlandBaseHTML()}
     ${foxlandComicHTML()}
     ${foxlandNotebookHTML()}
-    <section class="panel fox-practice"><h3>Keep exploring</h3><p>Read a complete story, practice spelling, or listen to your crew.</p><div class="fox-explore-grid"><button class="ghost" data-fox-topic="reading">📚 Reading</button><button class="ghost" data-fox-topic="spell">🔤 Spelling</button><button class="ghost" data-fox-topic="listen">🎧 Listening</button></div>${missed ? `<button class="boss-button" id="boss-review">💥 Boss Review · ${missed} to revisit</button>` : `<p class="hint">✨ Your review queue is clear.</p>`}</section>
+    <section class="panel fox-practice"><h3>Keep exploring</h3><p>${esc(home.explore)}</p><div class="fox-explore-grid"><button class="ghost" data-fox-topic="reading">📚 Reading</button><button class="ghost" data-fox-topic="spell">🔤 Spelling</button><button class="ghost" data-fox-topic="listen">🎧 Listening</button></div>${missed ? `<button class="boss-button" id="boss-review">💥 Boss Review · ${missed} to revisit</button>` : `<p class="hint">✨ Your review queue is clear.</p>`}</section>
     <details class="fox-full-practice"><summary>📋 Full practice & daily missions</summary><div class="panel"><p>Short missions have their own records. Complete a full set here for test scores, daily missions, and badges.</p>${dailyMissionsHTML()}<div class="cards quest-map">${topicCards(moduleWeeksLabel()).filter(t => topicIsAvailable(t.id)).map(t => `<button class="card quest-card" data-topic="${t.id}"><span class="icon">${t.icon}</span><h3>${t.title}</h3><span>${esc(readTopicProgress(t.id)?.text || "Not tried yet")}</span></button>`).join("")}</div></div></details>
     <details class="fox-badge-drawer"><summary>🏅 Your badge collection</summary>${badgesHTML()}</details>
   </div>`, resetPosition);
