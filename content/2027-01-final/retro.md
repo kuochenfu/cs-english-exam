@@ -76,5 +76,4 @@ Still no change to `app.js` or `styles.css`. The suite stays at 80 tests, all pa
 
 - Closed the same day: the guide-overlap test is written, and an independent reviewer found no defects in Review Quizzes 10-11
 - Module 4 homework, Know-It, Show-It pp. 72, 75, 79, 82, and the story texts for the oral test
-- Badge art of its own
 - Module 3 words are never mixed with Module 4 words as wrong choices in their generated questions; only `final_mixed` does that

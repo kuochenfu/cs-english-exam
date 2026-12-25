@@ -47,7 +47,7 @@ Shaded (bonus) words are in italics. Module 4 Week 3 is on the list (1/11-1/20) 
 | Grammar | Spring Test 2 review sheets on the same topic (My Next Grammar), with neutral tags; 20 picked Lessons 7-10 items as an optional refresh | 4 textbook sets from pp. 44-51 (`mng-l11-*`, `mng-l12-*`, see `grammar.md`), `l11-adjectives`, `l12-adverbs`, `adj-adv-mix`, Chinese quick guide |
 | Reading | 5 of the 10 Quiz 2 passages, without their Author's Purpose questions (not on this notice); Night Before Mara gained two Literary Elements questions | 5 `fin_*` passages on Module 4 themes, `fin_oral_practice`, `fin_opinion_essay`, Opinion Essay chart |
 | Listening | 3 dialogues | 3 dialogues |
-| Game | Badge art from the midterm and Quiz 2 | `game.json` missions and badge rules |
+| Game | Ten Wild West badges with the fox as the hero (Codex image_gen; prompts in `badge-art/`) | `game.json` missions and badge rules |
 
 - Oral and writing practice live in the Reading topic because it already supports typed answers with sample answers. No new topic or code was needed.
 - Since 2026-12-25 the Final uses the same FoxLand home and menu order as Quiz 2, at the user's request (`foxland.md`). The weekly Module 3 vocabulary reviews, the full Module 3 spelling quizzes, and a 24-question grammar Mixed Practice were added so that no Quiz 2 menu is missing.
@@ -73,4 +73,4 @@ One reviewer compared the four textbook grammar sets, the new Lesson 11-12 items
 4. Into Reading texts or story summaries, for the oral test
 5. Opinion essay prompt or rubric, if the teacher shared one
 6. ~~Pictures for the 16 Module 4 words and the 7 new reading cards~~ — made 2026-12-25 with Codex image_gen (`assets/2027-01-final/`; prompts in `image-art/`)
-7. Badge art of its own
+7. ~~Badge art of its own~~ — made 2026-12-25 (`assets/badges/2027-01-final/`)

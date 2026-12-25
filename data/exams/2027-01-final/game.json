@@ -1,5 +1,5 @@
 {
-  "_comment": "Missions and badges for the Fall Final only. Rules are evaluated by evaluateBadgeRule() in app.js. Badge art is reused from the midterm and Quiz 2.",
+  "_comment": "Missions and badges for the Fall Final only. Rules are evaluated by evaluateBadgeRule() in app.js. Badge art: assets/badges/2027-01-final/ (prompts in content/2027-01-final/badge-art/prompts.json).",
   "missionHelp": "Four missions a day for the final. Spelling, phonics, grammar, and listening are tested first (12/29), then the oral test (12/31), writing (1/5), and vocabulary and reading (1/6). Missions reset every day; badges stay.",
   "missions": [
     {
@@ -57,13 +57,13 @@
       ]
     }
   ],
-  "badgeIntro": "Ten badges for the last stretch of the semester. Ride west with your cat and fox companions!",
+  "badgeIntro": "Ten Wild West badges for the last stretch of the semester. Ride west with your fox and your cat helper!",
   "badges": [
     {
       "id": "final_launch",
-      "name": "Final Launch",
+      "name": "All Aboard",
       "desc": "Complete your first practice round.",
-      "image": "assets/badges/2026-11-midterm/sky_launch.webp",
+      "image": "assets/badges/2027-01-final/final_launch.webp",
       "rule": {
         "type": "rounds",
         "count": 1
@@ -73,16 +73,16 @@
       "id": "camp_ready",
       "name": "Camp Ready",
       "desc": "Finish all of today's missions.",
-      "image": "assets/badges/2026-12-quiz2/safe_shelter.webp",
+      "image": "assets/badges/2027-01-final/camp_ready.webp",
       "rule": {
         "type": "todayMissions"
       }
     },
     {
       "id": "strong_foundation",
-      "name": "Strong Foundation",
+      "name": "Homestead Builder",
       "desc": "Finish all of the daily missions on 3 different days.",
-      "image": "assets/badges/2026-12-quiz2/steady_foundation.webp",
+      "image": "assets/badges/2027-01-final/strong_foundation.webp",
       "rule": {
         "type": "missionDays",
         "count": 3
@@ -92,7 +92,7 @@
       "id": "word_collector",
       "name": "Word Collector",
       "desc": "Score 90% or more in 3 different vocabulary activities.",
-      "image": "assets/badges/2026-11-midterm/word_collector.webp",
+      "image": "assets/badges/2027-01-final/word_collector.webp",
       "rule": {
         "type": "scores",
         "keys": [
@@ -106,7 +106,7 @@
       "id": "syllable_splitter",
       "name": "Syllable Splitter",
       "desc": "Get 100% on a VCV, VCCV, or VCCCV sort or quiz.",
-      "image": "assets/badges/2026-11-midterm/sound_sorter.webp",
+      "image": "assets/badges/2027-01-final/syllable_splitter.webp",
       "rule": {
         "type": "scores",
         "min": 100,
@@ -126,7 +126,7 @@
       "id": "dictation_ace",
       "name": "Dictation Ace",
       "desc": "Type every word right on a whole dictation list (100%).",
-      "image": "assets/badges/2026-12-quiz2/dictation_ace.webp",
+      "image": "assets/badges/2027-01-final/dictation_ace.webp",
       "rule": {
         "type": "scores",
         "min": 100,
@@ -144,7 +144,7 @@
       "id": "grammar_pair",
       "name": "Perfect Pair",
       "desc": "Score 90% or more on a Lesson 11 (adjectives) set and a Lesson 12 (adverbs) set.",
-      "image": "assets/badges/2026-11-midterm/time_traveler.webp",
+      "image": "assets/badges/2027-01-final/grammar_pair.webp",
       "rule": {
         "type": "groups",
         "min": 90,
@@ -166,7 +166,7 @@
       "id": "trail_reader",
       "name": "Trail Reader",
       "desc": "Complete 8 reading activities.",
-      "image": "assets/badges/2026-11-midterm/story_navigator.webp",
+      "image": "assets/badges/2027-01-final/trail_reader.webp",
       "rule": {
         "type": "activities",
         "category": "reading",
@@ -177,7 +177,7 @@
       "id": "sharp_listener",
       "name": "Sharp Listener",
       "desc": "Complete every listening dialogue.",
-      "image": "assets/badges/2026-12-quiz2/alert_listener.webp",
+      "image": "assets/badges/2027-01-final/sharp_listener.webp",
       "rule": {
         "type": "activities",
         "category": "listen",
@@ -188,7 +188,7 @@
       "id": "final_boss",
       "name": "Storm Tamer",
       "desc": "Clear Boss Review: answer every saved missed question correctly.",
-      "image": "assets/badges/2026-12-quiz2/storm_tamer_q2.webp",
+      "image": "assets/badges/2027-01-final/final_boss.webp",
       "rule": {
         "type": "bossClear"
       }

@@ -1341,7 +1341,7 @@ test('the Fall Final is the current test, with its own missions and badges on th
   const grammar = new Set(final.grammar.practiceSets.map(s => `grammar:${s.id}`));
   const keys = [...final.game.badges.flatMap(b => [...(b.rule.keys || []), ...(b.rule.groups || []).flat()]), ...final.game.missions.flatMap(m => m.match || [])];
   for (const k of keys) assert.ok(k.endsWith(':') || spell.has(k) || grammar.has(k), k);
-  for (const b of final.game.badges) assert.ok(fs.existsSync(b.image), b.id);
+  for (const b of final.game.badges) { assert.equal(b.image, `assets/badges/2027-01-final/${b.id}.webp`); assert.ok(fs.existsSync(b.image), b.id); }
   for (const fn of ['vocabularyTopic', 'spellingTopic', 'grammarTopic', 'readingTopic', 'listeningTopic', 'showAnchorCharts']) {
     h.run(`${fn}()`); assert.ok(h.element('app').innerHTML.length > 200, fn);
   }

@@ -1,0 +1,79 @@
+{
+  "generator": "Codex built-in image_gen",
+  "generatedOn": "2026-12-25",
+  "output": {
+    "format": "WebP",
+    "size": [
+      512,
+      512
+    ],
+    "quality": 86
+  },
+  "styleReferences": [
+    "assets/badges/2026-12-quiz2/dictation_ace.webp",
+    "assets/badges/2026-12-quiz2/safe_shelter.webp"
+  ],
+  "basePrompt": "Use your built-in image generation tool (image_gen) exactly once, then stop. Create ONE finished collectible achievement badge for a Grade 5 English review game, square 1024x1024. The attached images are STYLE AND CHARACTER references, not edit targets. Match their hand-painted children's storybook illustration: soft visible fur, warm luminous shading, expressive chibi faces, jewel-colored enamel scene, substantial gold circular rim with a small top star and bottom star and laurel details. Characters: the orange fox with white muzzle and navy neckerchief is the HERO, largest and in front, wearing a small brown cowboy hat; the cream tabby cat with teal scarf is the smaller helper beside the fox. Large simple composition, legible at 96px. Circle centered and fully in frame with about 4% warm ivory outside padding; ears, hat, and props inside the circle. No text, letters, numbers, watermark, extra animals, duplicate characters, or weapons. Theme: the friendly American West around 1870, cheerful and safe.",
+  "badges": [
+    {
+      "id": "final_launch",
+      "name": "All Aboard",
+      "image": "assets/badges/2027-01-final/final_launch.webp",
+      "scene": "The fox leans out of the cab of a small shiny red-and-brass steam locomotive, waving proudly, while the cat rings the brass bell. White steam puffs, golden prairie, turquoise morning sky."
+    },
+    {
+      "id": "camp_ready",
+      "name": "Camp Ready",
+      "image": "assets/badges/2027-01-final/camp_ready.webp",
+      "scene": "At dusk the fox stirs a pot over a cozy campfire and the cat holds a tin cup, with a white covered wagon behind them. Deep violet sky with a few stars, warm orange firelight."
+    },
+    {
+      "id": "strong_foundation",
+      "name": "Homestead Builder",
+      "image": "assets/badges/2027-01-final/strong_foundation.webp",
+      "scene": "The fox proudly sets the last block of grassy sod on the wall of a small sod house while the cat carries another small block. Green prairie, blue sky, wildflowers on the roof."
+    },
+    {
+      "id": "word_collector",
+      "name": "Word Collector",
+      "image": "assets/badges/2027-01-final/word_collector.webp",
+      "scene": "Kneeling at a clear mountain creek, the fox lifts a round gold pan full of glowing golden nuggets with delight, and the cat holds an open book with blank cream pages. Emerald pines, sparkling teal water."
+    },
+    {
+      "id": "syllable_splitter",
+      "name": "Syllable Splitter",
+      "image": "assets/badges/2027-01-final/syllable_splitter.webp",
+      "scene": "The fox has just split a thick round log into two perfectly equal halves using a wooden mallet and a wedge; the two halves fall neatly apart, and the cat cheers. Sunny green forest edge with a split-rail fence."
+    },
+    {
+      "id": "dictation_ace",
+      "name": "Dictation Ace",
+      "image": "assets/badges/2027-01-final/dictation_ace.webp",
+      "scene": "Inside a cozy wooden telegraph office, the fox taps a brass telegraph key with one paw while listening closely, and the cat writes on a blank paper strip with a pencil. Amber lamp light, a window with telegraph poles at sunset."
+    },
+    {
+      "id": "grammar_pair",
+      "name": "Perfect Pair",
+      "image": "assets/badges/2027-01-final/grammar_pair.webp",
+      "scene": "The fox and the cat pump a small red railroad handcar together, one on each side of the see-saw lever, perfectly in step, smiling. Rails run through golden hills, bright sky-blue background."
+    },
+    {
+      "id": "trail_reader",
+      "name": "Trail Reader",
+      "image": "assets/badges/2027-01-final/trail_reader.webp",
+      "scene": "Sitting on the front bench of a covered wagon, the fox reads a big unfolded trail map with simple painted hills and a dotted path, no writing, and the cat points toward distant red mesas. Warm coral and gold sunset."
+    },
+    {
+      "id": "sharp_listener",
+      "name": "Sharp Listener",
+      "image": "assets/badges/2027-01-final/sharp_listener.webp",
+      "scene": "On a moonlit canyon overlook, the fox cups one paw behind a big raised ear and holds a brass ear trumpet, listening with a smile; the cat listens too. Soft glowing curved sound ripples float from the canyon. Deep indigo and teal night."
+    },
+    {
+      "id": "final_boss",
+      "name": "Storm Tamer",
+      "image": "assets/badges/2027-01-final/final_boss.webp",
+      "scene": "The fox confidently swings a golden rope lasso around a small, funny, swirling dust whirlwind, while the cat holds its hat and cheers. Swirling tan dust, violet and turquoise sky clearing to sunshine."
+    }
+  ]
+}
