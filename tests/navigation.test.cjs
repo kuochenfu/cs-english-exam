@@ -820,7 +820,7 @@ test('vocabulary modes turn on speech; other topics do not; reading speaks a pic
   h.context.document.querySelectorAll = sel => sel === '.qa-choice input' ? inputs : [];
   h.run(`readPassage({id:'demo',title:'Demo',skills:[],body:'Read.',questions:[{q:'Which?',skill:'evidence',choices:['The <i>first</i> one','Two'],answer:0}]})`);
   assert.match(h.element('app').innerHTML, /speak-toggle/);
-  const input = { checked: true, closest: () => ({ querySelector: () => ({ innerHTML: 'The <i>first</i> one' }) }) };
+  const input = { name: 'q0', value: '0', checked: true, closest: () => ({ querySelector: () => ({ innerHTML: 'The <i>first</i> one' }) }) };
   inputs.push(input);
   h.run(`readPassage({id:'demo',title:'Demo',skills:[],body:'Read.',questions:[{q:'Which?',skill:'evidence',choices:['The <i>first</i> one','Two'],answer:0}]})`);
   input.onchange();
@@ -1599,4 +1599,87 @@ test('round history keeps the first score, caps the rest, shows growth and clear
   assert.match(h.element('app').innerHTML, /Fri, Dec 25: 12 rounds/);
   h.context.confirm = () => true; h.element('reset-btn').onclick();
   assert.match(h.element('app').innerHTML, /Finish the same activity twice/);
+});
+
+// ---------- Critique fixes: drafts, next test on Home, sort game, spelling menu ----------
+test('typed and chosen reading answers survive leaving and are cleared on submit or reset', () => {
+  const h = finalHarness();
+  const box = { name: 'q0' }, radio = { name: 'q1', value: '1', checked: true, closest: () => ({ querySelector: () => ({ innerHTML: 'B' }) }) };
+  const real = h.context.document.querySelectorAll;
+  h.context.document.querySelectorAll = s => s === 'textarea.qa-text' ? [box] : s === '.qa-choice input' ? [radio] : real(s);
+  h.run(`const p = {id:'essay',title:'Essay',skills:[],body:'x',questions:[{q:'Write',skill:'oral',sampleAnswer:'s'},{q:'Pick',skill:'oral',choices:['A','B'],answer:1}]}; readPassage(p)`);
+  assert.doesNotMatch(h.element('app').innerHTML, /clear-draft/);
+  box.value = 'My <b> essay'; box.oninput(); radio.onchange();
+  h.run('renderHome(); readPassage(p)');
+  assert.match(h.element('app').innerHTML, /My &lt;b&gt; essay<\/textarea>/);
+  assert.match(h.element('app').innerHTML, /value="1" checked/);
+  assert.match(h.element('app').innerHTML, /clear-draft/);
+  assert.match(h.saved.get('cs-english-exam-drafts'), /essay/);
+  h.element('clear-draft').onclick();
+  assert.match(h.element('app').innerHTML, /My &lt;b&gt; essay/, 'cancelled confirm keeps the draft');
+  h.context.document.querySelector = s => s.startsWith('.qa-block') ? { querySelectorAll: () => [] } : s.startsWith('textarea') ? box : radio;
+  h.context.document.createElement = () => ({ scrollIntoView() {} });
+  h.element('app').insertBefore = () => {};
+  h.element('submit-all').disabled = false;
+  h.element('submit-all').onclick();
+  assert.equal(h.run(`JSON.stringify(passageDraft('essay'))`), '{}');
+  assert.equal(h.run(`examReadingLog().attempts.at(-1).answers[0].short`), 'My <b> essay');
+  h.run(`saveDraftAnswer('essay','Write','again'); drafts.other = {x:{q:'keep'}}; progressScreen()`);
+  h.context.confirm = () => true; h.element('reset-btn').onclick();
+  assert.equal(h.run('JSON.stringify(drafts)'), '{"other":{"x":{"q":"keep"}}}');
+});
+
+test('Home leads with the next test and starts its suggested activity', () => {
+  const h = finalHarness(); h.run('renderHome()');
+  const html = h.element('app').innerHTML;
+  assert.match(html, /Next test: Tue, Dec 29 <span>\(in 4 days\)/);
+  assert.ok(html.indexOf('next-test-start') < html.indexOf('data-fox-quest'));
+  for (const id of ['vocab', 'spell', 'grammar', 'reading', 'listen']) assert.match(html, new RegExp(`data-fox-topic="${id}"`));
+  const title = h.run('dashNextSteps(dashActivities())[0].title');
+  assert.ok(html.includes(h.run(`esc(${JSON.stringify(title)})`)));
+  h.element('next-test-start').onclick();
+  assert.doesNotMatch(h.element('app').innerHTML, /next-test-start/);
+  const after = finalHarness('2027-01-10'); after.run('renderHome()');
+  assert.doesNotMatch(after.element('app').innerHTML, /Next test:/);
+});
+
+test('sort game lets words move until checked, then shows score, corrections and a redo', () => {
+  const h = finalHarness();
+  h.run(`const L = data.spelling.lists.find(l => l.sortGame); const names = Object.keys(L.groups); sortGame(L)`);
+  const tap = (attr, v) => h.buttons().find(b => b.dataset[attr] === String(v)).onclick();
+  const groups = JSON.parse(h.run('JSON.stringify(L.groups)')), names = Object.keys(groups);
+  const words = names.flatMap(n => groups[n].map(w => [w, names.indexOf(n)]));
+  // The harness buttons need classList and setAttribute for the selected state.
+  const real = h.context.document.querySelectorAll;
+  h.context.document.querySelectorAll = s => real(s).map(b => Object.assign(b, { classList: { add() {}, remove() {} }, setAttribute() {} }));
+  h.context.document.querySelector = () => null;
+  h.run('sortGame(L)');
+  words.forEach(([w]) => { tap('w', w); tap('bin', 0); });
+  assert.match(h.element('app').innerHTML, /sort-check/);
+  assert.equal(h.run(`missedCount('spell:'+L.id)`), 0, 'nothing is judged before the check');
+  words.slice(1).forEach(([w, g]) => { if (g) { tap('w', w); tap('bin', g); } });
+  tap('w', words[0][0]); tap('bin', 1);
+  h.element('sort-check').onclick();
+  const html = h.element('app').innerHTML;
+  assert.match(html, new RegExp(`<b>${words.length - 1}</b> right`));
+  assert.match(html, /Look at these again/); assert.match(html, /Redo the 1 missed/);
+  const pct = h.run(`readProgress('spell:'+L.id).best`);
+  h.element('sort-redo').onclick();
+  tap('w', words[0][0]); tap('bin', 0); h.element('sort-check').onclick();
+  assert.equal(h.run(`missedCount('spell:'+L.id)`), 0);
+  assert.equal(h.run(`readProgress('spell:'+L.id).best`), pct);
+});
+
+test('spelling menu groups every list once, by week, for all tests', () => {
+  for (const f of fs.readdirSync('data/exams').filter(d => fs.existsSync(`data/exams/${d}/spelling.json`))) {
+    const h = finalHarness(); h.context.lists = JSON.parse(fs.readFileSync(`data/exams/${f}/spelling.json`)).lists;
+    const groups = JSON.parse(h.run(`JSON.stringify(spellingGroups(lists))`));
+    const idx = groups.flatMap(g => g.items.map(i => i.idx)).sort((a, b) => a - b);
+    assert.deepEqual(idx, h.context.lists.map((_, i) => i), f);
+    assert.ok(groups.every(g => g.items.length <= 6 && g.items.every(i => i.label)), f);
+  }
+  const h = finalHarness(); h.run('spellingTopic()');
+  const html = h.element('app').innerHTML;
+  assert.match(html, /Module 3 Week 1<\/h3>[\s\S]*Module 4 Week 2<\/h3>[\s\S]*Mixed review<\/h3>/);
+  assert.doesNotMatch(html, /1 mode|\d{4}-\d\d-\d\d/);
 });

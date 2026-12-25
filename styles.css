@@ -74,10 +74,10 @@
 .fox-home { display: grid; gap: 24px; }
 .fox-hero { overflow: hidden; border-radius: 18px; background: var(--info-bg); border: 2px solid var(--info-line); }
 .fox-hero-art { width: 100%; height: 240px; object-fit: cover; object-position: center 38%; display: block; }
-.fox-hero-copy { padding: 24px 28px; }
+.fox-hero-copy { padding: 16px 28px; }
 .fox-eyebrow { display: block; font-size: 0.8rem; letter-spacing: 0.08em; font-weight: 700; color: var(--info-ink); }
-.fox-hero h2 { font-size: 2rem; line-height: 1.2; margin: 10px 0 12px; color: var(--info-ink); }
-.fox-hero-copy p { margin: 0 0 16px; color: var(--info-ink); }
+.fox-hero h2 { font-size: 1.4rem; line-height: 1.25; margin: 6px 0; color: var(--info-ink); }
+.fox-hero-copy p { margin: 0 0 10px; color: var(--info-ink); }
 .fox-hero-pills { display: flex; gap: 8px; flex-wrap: wrap; }
 .fox-hero-pills span, .fox-today, .fox-star-count { border-radius: 999px; padding: 6px 12px; font-size: 0.9rem; background: var(--card); color: var(--info-ink); }
 .fox-section-head { display: flex; gap: 12px; align-items: center; justify-content: space-between; }
@@ -109,8 +109,9 @@ button.fox-decor:disabled { opacity: 1; background: var(--locked-bg); color: var
 .fox-practice { margin: 0; }
 .fox-practice h3 { margin-top: 0; }
 .fox-practice p { color: var(--muted); font-size: 0.9rem; }
-.fox-explore-grid { display: flex; flex-wrap: wrap; gap: 8px; }
-.fox-explore-grid button { flex: 1; margin: 0; font-size: 0.9rem; }
+.fox-explore-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 8px; }
+.fox-explore-grid button { margin: 0; }
+.fox-explore-grid small { display: block; font-size: 0.9rem; font-weight: 400; }
 .fox-full-practice > summary, .fox-badge-drawer > summary { cursor: pointer; padding: 16px 20px; border: 2px solid var(--border); border-radius: 14px; background: var(--card); font-weight: 700; color: var(--muted); }
 .fox-full-practice[open] > summary, .fox-badge-drawer[open] > summary { margin-bottom: 12px; }
 .fox-quiz-brief { display: flex; align-items: center; gap: 14px; border-radius: 12px; padding: 16px; margin-bottom: 20px; background: var(--info-bg); color: var(--info-ink); }
@@ -161,17 +162,16 @@ button.fox-evidence-sentence:disabled { opacity: 1; background: var(--paper); }
 }
 @media (min-width: 700px) {
   .fox-hero { display: grid; grid-template-columns: 1fr 1fr; }
-  .fox-hero-art { grid-column: 2; grid-row: 1; height: 100%; min-height: 310px; object-position: 62% center; }
+  .fox-hero-art { grid-column: 2; grid-row: 1; height: 100%; max-height: 230px; object-position: 62% center; }
   .fox-hero-copy { grid-column: 1; grid-row: 1; align-self: center; }
 }
 @media (max-width: 540px) {
-  .fox-hero-art { height: 175px; }
+  .fox-hero-art { height: 120px; }
   .fox-hero-copy { padding: 20px; }
   .fox-section-head { flex-wrap: wrap; }
   .fox-mission-grid { grid-template-columns: 1fr; }
   .fox-base { padding: 18px; }
   .fox-decor-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .fox-explore-grid button { flex-basis: 100%; }
 }
 
 * { box-sizing: border-box; }
@@ -849,7 +849,7 @@ input[type=text]:focus { border-color: var(--accent); }
   color: var(--text);
   padding: 8px 14px;
   border-radius: 10px;
-  cursor: grab;
+  cursor: pointer;
   user-select: none;
 }
 .sort-word:hover {
@@ -862,9 +862,6 @@ input[type=text]:focus { border-color: var(--accent); }
   border-color: var(--primary-dark);
   color: white;
 }
-.sort-word.placed { cursor: default; background: var(--paper); }
-.sort-word.placed.ok { color: var(--good); border-color: var(--good-line); }
-.sort-word.placed.no { color: var(--bad); border-color: var(--bad-line); }
 .sort-bin {
   border: 2px dashed var(--border);
   border-radius: 12px;
@@ -872,7 +869,11 @@ input[type=text]:focus { border-color: var(--accent); }
   min-height: 60px;
   margin-bottom: 10px;
 }
-.sort-bin h4 { margin: 0 0 8px; }
+.sort-bin h3 { margin: 0 0 8px; font-size: 1rem; }
+button.sort-bin-button { margin: 0; padding: 8px 14px; min-height: 44px; font-size: 1rem; text-align: left; background: var(--info-bg); color: var(--info-ink); border: 2px solid var(--info-line); }
+button.sort-bin-button:hover { background: var(--info-line); }
+.sort-fixes { padding-left: 20px; }
+.sort-fixes li { margin: 6px 0; }
 
 details { margin: 10px 0; }
 details summary { cursor: pointer; font-weight: bold; padding: 8px 0; }
@@ -1232,3 +1233,45 @@ button.dash-step { display: flex; align-items: center; gap: 12px; margin: 0; pad
 @media (max-width: 520px) {
   .dash-topic > summary { grid-template-areas: "name name" "level score" "bar bar" "counts counts"; }
 }
+
+/* ---------- Next test strip, spelling menu, reading drafts ---------- */
+.next-test {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+  padding: 16px 20px;
+  background: var(--card);
+  border: 2px solid var(--primary);
+  border-radius: 18px;
+}
+.next-test > div:first-child { flex: 1 1 320px; }
+.next-test h2 { margin: 0; font-size: 1.2rem; }
+.next-test h2 span { font-weight: 400; }
+.next-test p { margin: 4px 0 0; color: var(--muted); }
+.next-test .next-test-step { color: var(--text); }
+.next-test-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.next-test-actions button { margin: 0; }
+
+.list-choice { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
+.list-choice > .small { margin: 0; }
+button.list-button {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  width: 100%;
+  margin: 0;
+  padding: 14px 16px;
+  text-align: left;
+  background: var(--card);
+  color: var(--text);
+  border: 2px solid var(--border);
+}
+button.list-button:hover { background: var(--warm-hover); border-color: var(--primary); }
+.list-meta { font-size: 0.9rem; font-weight: 400; color: var(--muted); }
+
+.draft-note { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; margin: 12px 0; padding: 10px 16px; background: var(--info-bg); color: var(--info-ink); border: 2px solid var(--info-line); border-radius: 12px; }
+.draft-note p, .draft-note button { margin: 0; }

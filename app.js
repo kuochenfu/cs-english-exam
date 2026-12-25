@@ -11,6 +11,7 @@ const VOICE_KEY = "cs-english-exam-voice";
 const EXAM_KEY = "cs-english-exam-current-exam";
 const SEEN_KEY = "cs-english-exam-seen-exams";
 const READING_LOG_KEY = "cs-english-exam-reading-log";
+const DRAFT_KEY = "cs-english-exam-drafts";
 const SPEAK_CHOICE_KEY = "cs-english-exam-speak-choice";
 // Set in index.html; appended to every data fetch so GitHub Pages' cache never serves stale JSON.
 const APP_VERSION = window.APP_VERSION || "";
@@ -23,6 +24,9 @@ const saveGame = () => localStorage.setItem(GAME_KEY, JSON.stringify(game));
 // Per-exam reading answer log: {attempts:[{passageId,title,at,review,first,answers[]}], ratings:{"<passageId>::<q>": 0|1|2}}
 const readingLog = JSON.parse(localStorage.getItem(READING_LOG_KEY) || "{}");
 const saveReadingLog = () => localStorage.setItem(READING_LOG_KEY, JSON.stringify(readingLog));
+// Unfinished reading, oral and essay answers: {"<exam-id>": {"<passageId>": {"<question>": text or choice index}}}
+const drafts = JSON.parse(localStorage.getItem(DRAFT_KEY) || "{}");
+const saveDrafts = () => localStorage.setItem(DRAFT_KEY, JSON.stringify(drafts));
 const esc = (value = "") => String(value).replace(/[&<>"']/g, ch => ({
   "&": "&amp;",
   "<": "&lt;",
@@ -695,7 +699,7 @@ function progressScreen() {
 
     ${badgesHTML()}
     <details class="reset-section"><summary>Reset progress…</summary>
-      <p>Clear scores, missed questions, stars and badges for <b>${esc(currentExam.title)}</b> on this device.</p>
+      <p>Clear scores, missed questions, stars, badges and unfinished reading answers for <b>${esc(currentExam.title)}</b> on this device.</p>
       <p>Other tests, your Reading Report answers and your voice preference will stay the same.</p>
       <button id="reset-btn" class="ghost danger">Reset this test</button>
     </details>
@@ -714,7 +718,8 @@ function progressScreen() {
       }
     }
     delete game[currentExam.id];
-    saveProgress(); saveMissed(); saveGame();
+    delete drafts[currentExam.id];
+    saveProgress(); saveMissed(); saveGame(); saveDrafts();
     progressScreen();
   };
 }
@@ -1200,16 +1205,36 @@ function foxlandBaseHTML() {
     <div class="fox-decor-grid">${FOXLAND_DECOR.map(d => `<button type="button" id="fox-decor-${d.id}" class="fox-decor ${d.id === chosen.id ? "selected" : ""}" data-fox-decor="${d.id}" aria-pressed="${d.id === chosen.id}" ${d.stars > stars ? "disabled" : ""}><span aria-hidden="true">${d.icon}</span><b>${d.name}</b><small>${d.stars > stars ? `🔒 ${d.stars} stars` : d.id === chosen.id ? "✓ On display" : "Display"}</small></button>`).join("")}</div>
   </section>`;
 }
+// The next test and one suggested activity, so the first button on Home is the most useful one.
+function nextTestHTML(step) {
+  const next = dashSchedule().filter(s => dashDaysUntil(s.date) >= 0).sort((a, b) => a.date.localeCompare(b.date))[0];
+  if (!next) return "";
+  return `<section class="next-test" aria-labelledby="next-test-title">
+    <div>
+      <h2 id="next-test-title">📅 Next test: ${dashDate(next.date)} <span>(${dashWhen(dashDaysUntil(next.date))})</span></h2>
+      <p>${esc(next.label)}</p>
+      ${step ? `<p class="next-test-step">Try this now: ${TOPIC_META[step.topic].icon} ${TOPIC_META[step.topic].title}, <b>${esc(step.title)}</b></p>` : `<p class="next-test-step">🌟 Everything left to test is strong.</p>`}
+    </div>
+    <div class="next-test-actions">${step ? `<button id="next-test-start">Practice now →</button>` : ""}<button id="next-test-more" class="ghost">See my progress</button></div>
+  </section>`;
+}
+
 function renderFoxlandHome(resetPosition = true) {
   const state = foxlandState();
   const today = state.rounds.filter(r => r.at === todayString());
   const quests = foxlandQuests();
   const missed = totalMissedForCurrentExam();
   const home = foxlandContent().home;
+  const step = dashNextSteps(dashActivities())[0];
+  const testDay = topicId => {
+    const test = dashSchedule().find(s => s.match.includes(topicId));
+    return test && dashDaysUntil(test.date) >= 0 ? `Test ${dashDate(test.date)}` : "";
+  };
   renderContent(`<div class="fox-home">
+    ${nextTestHTML(step)}
     <section class="fox-hero" aria-labelledby="fox-title">
       <img class="fox-hero-art" src="${esc(home.image)}" alt="${esc(home.imageAlt)}" width="1280" height="720">
-      <div class="fox-hero-copy"><span class="fox-eyebrow">${esc(home.eyebrow)}</span><h2 id="fox-title">Small missions.<br>Big fox energy.</h2><p>Welcome back, President Fox Lover. Your crew is ready.</p><div class="fox-hero-pills"><span>🦊 You’re in command</span><span>⭐ ${ensureExamGame().stars} stars</span></div></div>
+      <div class="fox-hero-copy"><span class="fox-eyebrow">${esc(home.eyebrow)}</span><h2 id="fox-title">Small missions. Big fox energy.</h2><p>Welcome back, President Fox Lover. Your crew is ready.</p><div class="fox-hero-pills"><span>🦊 You’re in command</span><span>⭐ ${ensureExamGame().stars} stars</span></div></div>
     </section>
     <section class="fox-missions" aria-labelledby="fox-missions-title"><div class="fox-section-head"><div><span class="fox-eyebrow">PICK YOUR ADVENTURE</span><h3 id="fox-missions-title">One little mission. Then you decide.</h3></div>${today.length ? `<span class="fox-today">✓ ${today.length} completed today</span>` : ""}</div><p class="fox-section-intro">Six questions, no countdown. Finish one to bring your crew home.</p>
       <div class="fox-mission-grid">${quests.map(q => `<button class="fox-mission-card" data-fox-quest="${q.id}"><span class="fox-mission-icon" aria-hidden="true">${esc(q.icon)}</span><span class="fox-eyebrow">${esc(q.place)}</span><strong>${esc(q.title)}</strong><span>${esc(q.story)}</span><span class="fox-mission-meta">${q.count} questions · ${q.topic === "vocab" ? "Vocabulary" : "Grammar"} · +5–10 ⭐</span><span class="fox-mission-go">Let’s go →</span></button>`).join("")}</div>
@@ -1218,11 +1243,13 @@ function renderFoxlandHome(resetPosition = true) {
     ${foxlandBaseHTML()}
     ${foxlandComicHTML()}
     ${foxlandNotebookHTML()}
-    <section class="panel fox-practice"><h3>Keep exploring</h3><p>${esc(home.explore)}</p><div class="fox-explore-grid"><button class="ghost" data-fox-topic="reading">📚 Reading</button><button class="ghost" data-fox-topic="spell">🔤 Spelling</button><button class="ghost" data-fox-topic="listen">🎧 Listening</button></div>${missed ? `<button class="boss-button" id="boss-review">💥 Boss Review · ${missed} to revisit</button>` : `<p class="hint">✨ Your review queue is clear.</p>`}</section>
+    <section class="panel fox-practice"><h3>Keep exploring</h3><p>${esc(home.explore)}</p><div class="fox-explore-grid">${topicCards(moduleWeeksLabel()).filter(t => topicIsAvailable(t.id)).map(t => `<button class="ghost" data-fox-topic="${t.id}">${t.icon} ${t.title}${testDay(t.id) ? `<small>${testDay(t.id)}</small>` : ""}</button>`).join("")}</div>${missed ? `<button class="boss-button" id="boss-review">💥 Boss Review · ${missed} to revisit</button>` : `<p class="hint">✨ Your review queue is clear.</p>`}</section>
     <details class="fox-full-practice"><summary>📋 Full practice & daily missions</summary><div class="panel"><p>Short missions have their own records. Complete a full set here for test scores, daily missions, and badges.</p>${dailyMissionsHTML()}<div class="cards quest-map">${topicCards(moduleWeeksLabel()).filter(t => topicIsAvailable(t.id)).map(t => `<button class="card quest-card" data-topic="${t.id}"><span class="icon">${t.icon}</span><h3>${t.title}</h3><span>${esc(readTopicProgress(t.id)?.text || "Not tried yet")}</span></button>`).join("")}</div></div></details>
     <details class="fox-badge-drawer"><summary>🏅 Your badge collection</summary>${badgesHTML()}</details>
   </div>`, resetPosition);
   document.querySelectorAll("button[data-fox-quest]").forEach(b => { b.onclick = () => startFoxlandQuest(b.dataset.foxQuest); });
+  if ($("next-test-start") && step) $("next-test-start").onclick = step.open;
+  if ($("next-test-more")) $("next-test-more").onclick = progressScreen;
   $("foxbot-start").onclick = () => foxlandInteractive("foxbot");
   $("fox-detective-start").onclick = foxlandDetectiveMenu;
   document.querySelectorAll("button[data-fox-route]").forEach(b => { b.onclick = () => {
@@ -1850,21 +1877,58 @@ function vocabularyTopic(context = {}) {
 }
 
 // ---------- Spelling / Phonics ----------
+// Groups lists by the module and week named in their titles; the rest go to "Mixed review".
+function spellingGroups(lists) {
+  const weekOf = l => l.title.match(/Module (\d+) Week (\d+)/);
+  const modules = new Set(lists.map(weekOf).filter(Boolean).map(m => m[1]));
+  const onlyModule = modules.size === 1 ? [...modules][0] : null;
+  const groups = new Map();
+  lists.forEach((list, idx) => {
+    const full = weekOf(list);
+    const week = full?.[2] || list.title.match(/\(Week (\d+)\)/)?.[1] || list.week;
+    const module = full?.[1] || onlyModule;
+    const title = week ? `${module ? `Module ${module} ` : ""}Week ${week}` : "Mixed review";
+    const label = list.title.replace(/^Module \d+ Week \d+ — /, "").replace(/ \((Module \d+ )?Week \d+\)$/, "").replace(/ \(Dictation\)$/, "");
+    if (!groups.has(title)) groups.set(title, { title, items: [] });
+    groups.get(title).items.push({ list, idx, label });
+  });
+  return [...groups.values()].sort((a, b) => (a.title === "Mixed review") - (b.title === "Mixed review"));
+}
+function spellingListMeta(l) {
+  if (l.sortGame) return `🧺 Sort · ${Object.values(l.groups).flat().length} words`;
+  if (l.quiz) return `❓ Choose the answer · ${l.items.length} questions`;
+  return `🔊 Listen and spell · ${l.words.length} words`;
+}
+function spellingListRecord(base, activities) {
+  const parts = activities.filter(a => a.id === base || a.id.startsWith(`${base}:`));
+  const done = a => a.pct === null ? "not tried" : `${a.pct}%${a.level === "strong" ? " ✓" : ""}`;
+  if (parts.length === 1) return parts[0].pct === null ? "Not tried yet" : `Last ${done(parts[0])}${parts[0].best > parts[0].pct ? ` · Best ${parts[0].best}%` : ""}`;
+  return parts.every(a => a.pct === null) ? "Not tried yet" : parts.map(a => `${a.id.endsWith(":choose") ? "Choose" : "Type"}: ${done(a)}`).join(" · ");
+}
+
 function spellingTopic(context = {}) {
   enterScreen("Phonics & Spelling", () => spellingTopic(context), topicParents(context));
   const lists = quiz1Enabled() ? quiz1Lists(context.week || 0) : data.spelling.lists;
   if (!lists.length) return emptyTopic("Phonics & Spelling");
+  const activities = dashActivities();
   renderContent(`
     <div class="panel">
       <h2>🔤 Phonics & Spelling</h2>
       ${quiz1Enabled() ? quiz1WeekHTML(context.week || 0) + quiz1ModeHTML("spell", context.week || 0) + "<h3>Lists & sound patterns</h3>" : ""}
-      <p>Pick a list:</p>
-      ${lists.map((l,idx) => {
-        const topicId = `spell:${l.id || idx}`;
-        const p = readTopicProgress(topicId);
-        const miss = missedCountForPrefix(topicId);
-        return `<button data-i="${idx}">${l.title}${p ? ` · ${p.text}` : ""}</button>${miss ? `<button class="ghost" data-review-i="${idx}">Review missed (${miss})</button>` : ""}`;
-      }).join("")}
+      ${spellingGroups(lists).map(group => `
+        <h3>${esc(group.title)}</h3>
+        <div class="mode-grid">${group.items.map(({ list: l, idx, label }) => {
+          const base = `spell:${l.id || l.title}`;
+          const miss = missedCountForPrefix(base);
+          return `<div class="list-choice">
+            <button class="list-button" data-i="${idx}">
+              <span class="mode-title">${esc(label)}</span>
+              <span class="list-meta">${spellingListMeta(l)}</span>
+              <span class="list-meta">${spellingListRecord(base, activities)}</span>
+            </button>
+            ${miss ? `<button class="ghost small" data-review-i="${idx}">Review missed (${miss})</button>` : ""}
+          </div>`;
+        }).join("")}</div>`).join("")}
     </div>`);
   if (quiz1Enabled()) bindQuiz1Modes("spell", context);
   document.querySelectorAll(".panel button[data-i]").forEach(b => {
@@ -2059,62 +2123,82 @@ function sortGame(list, reviewOnly = false) {
   if (!allWords.length) return spellingTopic();
 
   const placed = {}; // word -> chosen group
-  let remaining = shuffle([...allWords]);
-  let finalRecorded = false;
-  let finalReward = null;
+  const bank = shuffle([...allWords]);
+  let selected = null, checked = false;
 
   function render() {
-    if (remaining.length === 0 && !finalRecorded) {
-      const total = allWords.length;
-      const right = Object.entries(placed).filter(([w,g]) => wordGroup[w] === g).length;
-      const pct = Math.round((right/total)*100);
-      if (!reviewOnly) writeProgress(topicId, pct);
-      finalReward = recordGameCompletion(topicId, pct, right, total, { reviewOnly });
-      finalRecorded = true;
-    }
-
+    const remaining = bank.filter(w => !placed[w]);
+    const word = w => `<button class="sort-word" data-w="${esc(w)}" aria-pressed="false">${esc(w)}</button>`;
     renderContent(`
       <div class="panel">
         <h2>${list.title}</h2>
-        <p>Click a word, then click the bin where it belongs.</p>
+        <p>Tap a word, then tap its group. You can move a word until you check your answers.</p>
         ${list.intro ? `<p>${esc(list.intro)}</p>` : ""}
-        <div class="sort-row" id="bank">
-          ${remaining.map(w => `<button class="sort-word" data-w="${w}">${w}</button>`).join("") || "<i>(All sorted!)</i>"}
-        </div>
-        ${groupNames.map(g => `
-          <div class="sort-bin" data-g="${g}">
-            <h4>${g}</h4>
-            <div class="sort-row">
-              ${Object.entries(placed).filter(([,gg]) => gg === g).map(([w]) => {
-                const ok = wordGroup[w] === g;
-                return `<span class="sort-word placed ${ok ? 'ok' : 'no'}">${ok ? '✓' : '✗'} ${w}</span>`;
-              }).join("")}
-            </div>
+        <p class="quiz-count" role="status">${remaining.length ? `<b>${remaining.length}</b> of ${allWords.length} words left` : "All words are sorted. Check your answers when you are ready."}</p>
+        <div class="sort-row" id="bank">${remaining.map(word).join("")}</div>
+        ${remaining.length ? "" : `<button id="sort-check">✅ Check my answers</button>`}
+        ${groupNames.map((g, i) => `
+          <div class="sort-bin" data-g="${i}">
+            <h3><button class="sort-bin-button" data-bin="${i}">${esc(g)}</button></h3>
+            <div class="sort-row">${bank.filter(w => placed[w] === g).map(word).join("")}</div>
           </div>`).join("")}
-        ${remaining.length === 0 ? `${gameRewardHTML(finalReward)}` : ""}
       </div>`, false);
-    let selected = null;
-    document.querySelectorAll(".sort-word[data-w]").forEach(el => {
-      el.onclick = () => {
-        selected = el.dataset.w;
-        document.querySelectorAll(".sort-word[data-w]").forEach(x => x.classList.remove("selected"));
-        el.classList.add("selected");
-      };
+    const words = [...document.querySelectorAll("button[data-w]")];
+    const select = w => {
+      selected = selected === w ? null : w;
+      words.forEach(b => {
+        b.classList[b.dataset.w === selected ? "add" : "remove"]("selected");
+        b.setAttribute("aria-pressed", String(b.dataset.w === selected));
+      });
+    };
+    words.forEach(b => { b.onclick = event => { event?.stopPropagation(); select(b.dataset.w); }; });
+    const place = i => {
+      if (!selected) return;
+      placed[selected] = groupNames[i];
+      selected = null;
+      render();
+      // Keep keyboard users in place: the next word, or the check button when none is left.
+      (document.querySelector("#bank button") || $("sort-check"))?.focus({ preventScroll: true });
+    };
+    document.querySelectorAll("button[data-bin]").forEach(b => { b.onclick = event => { event?.stopPropagation(); place(+b.dataset.bin); }; });
+    document.querySelectorAll(".sort-bin").forEach(bin => { bin.onclick = () => place(+bin.dataset.g); });
+    if ($("sort-check")) $("sort-check").onclick = finish;
+  }
+
+  function finish() {
+    if (checked || bank.some(w => !placed[w])) return;
+    checked = true;
+    const wrong = bank.filter(w => placed[w] !== wordGroup[w]);
+    bank.forEach(w => {
+      if (placed[w] === wordGroup[w]) clearMissed(topicId, w);
+      else recordMissed(topicId, { id: w, label: w, title: list.title });
     });
-    document.querySelectorAll(".sort-bin").forEach(bin => {
-      bin.onclick = () => {
-        if (!selected) return;
-        placed[selected] = bin.dataset.g;
-        if (wordGroup[selected] === bin.dataset.g) {
-          clearMissed(topicId, selected);
-        } else {
-          recordMissed(topicId, { id: selected, label: selected, title: list.title });
-        }
-        remaining = remaining.filter(w => w !== selected);
-        selected = null;
-        render();
-      };
-    });
+    const total = bank.length, right = total - wrong.length;
+    const pct = Math.round((right/total)*100);
+    if (!reviewOnly) writeProgress(topicId, pct, { correct: right, total });
+    const reward = recordGameCompletion(topicId, pct, right, total, { reviewOnly });
+    const toReview = missedCount(topicId);
+    renderContent(`
+      <div class="panel">
+        <h2>🎉 Done!</h2>
+        <div class="result-summary">
+          <span class="tally-good">✅ <b>${right}</b> right</span>
+          <span class="tally-bad">❌ <b>${wrong.length}</b> wrong</span>
+          <span>${pct}%</span>
+        </div>
+        ${wrong.length ? `<h3>Look at these again</h3>
+        <ul class="sort-fixes">${wrong.map(w => `<li><b>${esc(w)}</b> goes in <b>${esc(wordGroup[w])}</b>. You put it in ${esc(placed[w])}.</li>`).join("")}</ul>` : "<p>Perfect score! 🌟</p>"}
+        ${toReview ? `<button id="sort-redo">Redo the ${toReview} missed</button>` : ""}
+        <button id="sort-again" ${toReview ? 'class="ghost"' : ""}>🔁 Practice again</button>
+        <button id="sort-back" class="ghost">Back to Phonics & Spelling</button>
+        ${gameRewardHTML(reward)}
+        <details><summary>See every word in its group</summary>
+          ${groupNames.map(g => `<p><b>${esc(g)}:</b> ${bank.filter(w => wordGroup[w] === g).map(esc).join(", ") || "none in this round"}</p>`).join("")}
+        </details>
+      </div>`);
+    if ($("sort-redo")) $("sort-redo").onclick = () => sortGame(list, true);
+    $("sort-again").onclick = () => sortGame(list);
+    $("sort-back").onclick = () => spellingTopic();
   }
   render();
 }
@@ -2324,6 +2408,23 @@ function showAnchorCharts(openSkill = "") {
     </div>`);
 }
 
+function passageDraft(passageId) {
+  return drafts[currentExam?.id]?.[passageId] || {};
+}
+function saveDraftAnswer(passageId, question, value) {
+  const exam = drafts[currentExam.id] ||= {};
+  const draft = exam[passageId] ||= {};
+  if (value === "") delete draft[question];
+  else draft[question] = value;
+  if (!Object.keys(draft).length) delete exam[passageId];
+  saveDrafts();
+}
+function clearDraft(passageId) {
+  if (!drafts[currentExam?.id]?.[passageId]) return;
+  delete drafts[currentExam.id][passageId];
+  saveDrafts();
+}
+
 function readPassage(passage, reviewOnly = false) {
   enterScreen(passage.title, () => readPassage(passage, reviewOnly), topicTrail("reading"));
   const topicId = `reading:${passage.id || passage.title}`;
@@ -2334,6 +2435,10 @@ function readPassage(passage, reviewOnly = false) {
   window.__currentPassageReviewOnly = reviewOnly;
   // Pre-shuffle choice order per question so answer letters aren't always in the same spot.
   const qOrders = questions.map(q => q.choices ? shuffle([...q.choices.keys()]) : []);
+  // Answers are kept as the child works, so leaving the page never loses an essay. Review rounds are short and start clean.
+  const draftId = passage.id || passage.title;
+  const draft = reviewOnly ? {} : passageDraft(draftId);
+  const hasDraft = questions.some(q => draft[q.q] !== undefined);
 
   renderContent(`
     <div class="panel">
@@ -2349,6 +2454,9 @@ function readPassage(passage, reviewOnly = false) {
       <h3>Questions</h3>
       ${speakChoiceToggleHTML()}
       <p class="hint">Read the passage above (you can scroll back any time), pick one answer for each question, then click <b>Submit all answers</b> at the bottom.</p>
+      ${reviewOnly ? "" : hasDraft
+        ? `<div class="draft-note"><p>✏️ Your answers from last time are still here.</p><button id="clear-draft" class="ghost small">Clear them and start again</button></div>`
+        : `<p class="hint">Your answers are saved while you work. You can leave and come back.</p>`}
       ${reviewOnly ? `<p class="review-note">Reviewing missed questions only.</p>` : ""}
       ${questions.map((q, qi) => `
         <div class="qa-block" data-qi="${qi}">
@@ -2356,9 +2464,9 @@ function readPassage(passage, reviewOnly = false) {
           ${q.choices ? `<div class="choices">
             ${qOrders[qi].map(idx => `
               <label class="qa-choice">
-                <input type="radio" name="q${qi}" value="${idx}"> <span>${q.choices[idx]}</span>
+                <input type="radio" name="q${qi}" value="${idx}"${draft[q.q] === idx ? " checked" : ""}> <span>${q.choices[idx]}</span>
               </label>`).join("")}
-          </div>` : `<textarea class="qa-text" name="q${qi}" rows="3" aria-label="Your answer to question ${qi+1}" placeholder="Write your answer here."></textarea>
+          </div>` : `<textarea class="qa-text" name="q${qi}" rows="3" aria-label="Your answer to question ${qi+1}" placeholder="Write your answer here.">${esc(typeof draft[q.q] === "string" ? draft[q.q] : "")}</textarea>
           <p class="hint small">This short answer will show a sample answer after you submit.</p>`}
           <div class="feedback" id="fb${qi}"></div>
         </div>
@@ -2375,8 +2483,20 @@ function readPassage(passage, reviewOnly = false) {
   $("stop-passage").onclick = () => speechSynthesis.cancel();
   bindSpeakChoiceToggle();
   document.querySelectorAll(".qa-choice input").forEach(input => {
-    input.onchange = () => { if (input.checked) speakChoice(input.closest(".qa-choice").querySelector("span").innerHTML); };
+    input.onchange = () => {
+      if (!input.checked) return;
+      if (!reviewOnly) saveDraftAnswer(draftId, questions[+input.name.slice(1)].q, +input.value);
+      speakChoice(input.closest(".qa-choice").querySelector("span").innerHTML);
+    };
   });
+  document.querySelectorAll("textarea.qa-text").forEach(box => {
+    box.oninput = () => { if (!reviewOnly) saveDraftAnswer(draftId, questions[+box.name.slice(1)].q, box.value); };
+  });
+  if ($("clear-draft")) $("clear-draft").onclick = () => {
+    if (!confirm("Clear your answers on this page and start again?")) return;
+    clearDraft(draftId);
+    readPassage(passage);
+  };
 
   $("submit-all").onclick = () => {
     if ($("submit-all").disabled) return;
@@ -2448,6 +2568,7 @@ function readPassage(passage, reviewOnly = false) {
     log.attempts.push({ passageId, title: passage.title, at: new Date().toISOString(), review: !!reviewOnly, first: firstTry, answers });
     if (log.attempts.length > 400) log.attempts.splice(0, log.attempts.length - 400);
     saveReadingLog();
+    if (!reviewOnly) clearDraft(passageId);
     if (!reviewOnly) writeProgress(topicId, pct, total ? { correct, total } : null);
     const reward = recordGameCompletion(topicId, pct, correct, total || questions.length, { reviewOnly });
 
