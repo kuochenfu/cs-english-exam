@@ -1,6 +1,8 @@
 # Grade 5 Fall Final build: retro
 
-Build date: 2026-12-24, one session. Tests: 12/29 to 1/6 (Module 3 Weeks 1-3 and Module 4 Weeks 1-2).
+Built 2026-12-24, extended 2026-12-25 (Part 2). Tests: 12/29 to 1/6 (Module 3 Weeks 1-3 and Module 4 Weeks 1-2).
+
+# Part 1: first build (2026-12-24)
 
 ## What shipped
 
@@ -29,9 +31,45 @@ Build date: 2026-12-24, one session. Tests: 12/29 to 1/6 (Module 3 Weeks 1-3 and
 3. **Check definitions of terms against our own material.** *Childhood* was called a compound word, while the Module 3 set defines a compound as two smaller words.
 4. **When an old word list joins a new one, protect the reviewed choices.** Adding the new words to each old word's `avoid[]` kept them unchanged.
 
+# Part 2: additions (2026-12-25)
+
+## What shipped
+
+| Commit | Change |
+| --- | --- |
+| `1f253bb` | The complete Module 3 phonics practice: /ûr/, /îr/, compound words, VCCV |
+| `287239b` | 23 illustrations: 16 Module 4 words and 7 reading cards; a test now requires a picture for every word and passage |
+| `7fca2f8` | Four textbook grammar sets for Lessons 11-12 (pp. 44-51, 96 questions), 12 new practice questions, and a corrected Chinese guide |
+| `3d4d61f` | Grammar Review Quizzes 10 and 11 (pp. 103-104, 30 questions) |
+
+Still no change to `app.js` or `styles.css`. The suite stays at 80 tests, all passing.
+
+## What went well
+
+- **The Quiz 2 patterns were reusable.** Set names, item format, and the answer-key notes were already settled, so new photos became practice quickly.
+- **Checking the textbook sets against the photos paid off.** An independent reviewer found all 96 answers right, plus six kinds of smaller defect, fixed before release.
+- **Correct alternatives were recorded, not offered as wrong.** For example, *won't go* is also right in Quiz 10 Q7. `grammar.md` lists these.
+
+## What did not go well
+
+- **"Selected content" cut too much.** The first build carried over only part of the Module 3 phonics, although the final covers all of it. The user noticed the gap.
+- **The grammar scope was a guess.** It came from the spring book on the same topic. The real pages teach be / get + adjective and adverbs that modify adjectives and adverbs. They do not teach look / smell / feel + adjective, which the first build had in the main set.
+- **Guide examples repeated quiz questions again.** This is the same mistake as in Part 1 and in Quiz 2.
+- **Shuffling broke story questions.** "It gets really ____ during the day" made sense on the textbook page, but not alone.
+- **One deploy failed** with a missing Pages artifact, although its tests passed. Rerunning the same job fixed it.
+
+## Lessons
+
+1. **Select extra practice, never tested scope.** When an older test's content joins a new one, compare the two list by list and write down anything left out.
+2. **Label inferred scope in the app's own plan, and ask for the pages early.** When they arrive, realign the older items and the guide, not just add new sets.
+3. **Read each textbook question alone.** The app shuffles, so story sentences need their context inside the question.
+4. **Move the guide check into a test.** Reminders have now failed three times. A test could compare guide examples with quiz items and flag shared phrases.
+
 ## Still open
 
-- Closed: the Lesson 11-12 pages and Grammar Review Quizzes 10-11 arrived on 2026-12-25 and corrected the inferred scope: the book teaches be / get + adjective, not linking verbs, and adverbs that modify adjectives and adverbs
+- The guide-overlap test in lesson 4 is not written yet
+- Review Quizzes 10-11 were checked only by their author, not by an independent reviewer; the book prints no key
+
 - Module 4 homework, Know-It, Show-It pp. 72, 75, 79, 82, and the story texts for the oral test
-- Badge art of its own (the 23 word and reading pictures were added on 2026-12-25)
+- Badge art of its own
 - Module 3 words are never mixed with Module 4 words as wrong choices in their generated questions; only `final_mixed` does that

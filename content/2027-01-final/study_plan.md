@@ -61,6 +61,10 @@ Two reviewers (reading/listening; vocabulary/spelling/grammar) read every new it
 - Second correct answers: Word Forms sentences that allowed singular and plural, *shine bright*, and `avoid[]` gaps for primary, slogan, celestial, trigger, and modified.
 - Facts and logic: *childhood* is not a compound word; Clara's coat and milk pail in the blizzard story; the slogan contest dates; schooling for girls in the 1867 letter.
 
+## Independent review (2026-12-25)
+
+One reviewer compared the four textbook grammar sets, the new Lesson 11-12 items, and the guide with the photos. All 96 textbook answers were right. Fixed before release: a second correct answer (*enormous* desert), story questions that lost their context when shuffled, *lately* as a wrong choice with no sentence, and guide examples that repeated quiz items. Review Quizzes 10-11 have not had an independent review.
+
 ## Missing reference material
 
 1. ~~My Next Grammar Lessons 11-12 pages~~ — received 2026-12-25 (`grammar.md`). Grammar Review Quizzes 10-11 (pp. 103-104) arrived the same day (`mng-review-quiz10`, `mng-review-quiz11`)
