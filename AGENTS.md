@@ -60,6 +60,7 @@ The TTS uses the browser's `speechSynthesis`, which uses OS voices. macOS defaul
 ## Conventions
 - Before committing, read `git status` and the full diff: other agents (Claude Code via `CLAUDE.md`) also edit this repo, so the tree can hold changes you did not make. Validate them like your own.
 - Generated art (badges, posters, vocabulary and passage pictures, set banners) is WebP, with prompts saved beside the content (`content/<exam-id>/image-art/*.json`, `badge-art/`). Keep long text in the app's guides, not on the image. Images come from Codex's built-in `image_gen` (a Claude session calls `codex exec -i <style reference> "..."`; needs the npm `@openai/codex` CLI at v0.166+). Export at 1280×720 for 16:9 art with `cwebp -q 86 -resize 1280 720`, and make one test image before a batch.
+- Every activity must end with a score, what was wrong, and one clear next step, and any text box must keep a draft. Test the end screen, not only the data.
 - Don't introduce a build step, framework, or package manager. The "double-click and go" simplicity is a feature.
 - All UI is rendered by replacing `app.innerHTML` and re-binding handlers. Avoid sprinkling DOM mutations elsewhere.
 - Inline `onclick="..."` handlers reference functions on `window` (e.g. `window.__currentPassage`, `window.__replayDialogue`) when a closure can't be captured another way. This is intentional given the no-framework constraint.

@@ -103,6 +103,40 @@ The suite grew from 84 to 91 tests, all passing.
 3. **Save dated results from the first day of a test.** The next exam will have full history.
 4. **Ask what is public before adding source material.** School notices, textbook pages, and homework stay on the owner's computer. Stage files by name.
 
+# Part 5: UI and user-flow review (2026-12-25)
+
+Two independent reviews (one design, one measured) scored the app 24 out of 40. Single questions worked well; the weak parts were before and after practice. The user chose to fix the four most important problems before the tests and to keep the FoxLand missions in place.
+
+## What shipped
+
+| Problem | Change in `5b4b9e9` |
+| --- | --- |
+| Typed essay and oral answers were lost on leaving the page | Answers are saved while the child works and restored on return |
+| Home did not say what is tested next | A next-test strip with one suggested activity, a smaller picture, and all five topics with their test dates |
+| The sort game had no score, corrections, or next step, and could not be played by keyboard | Words can be moved until **Check my answers**; then a score, corrections, and a redo |
+| The spelling menu was 22 similar buttons | Lists are grouped by week and show their type and result |
+
+The suite grew from 91 to 95 tests, all passing.
+
+## What went well
+
+- **Walking whole flows found what single screens hid.** The lost essay showed up only by typing, leaving, and coming back.
+- **The dashboard work paid off at once.** Home uses the same suggestions and test dates as Progress.
+- **Each review caught different things.** The design review found the lost essay; the measurements gave exact text sizes, contrast, and button positions. Both found that the sort game could not be finished by keyboard.
+
+## What did not go well
+
+- **The most urgent topics had the plainest screens.** Effort went into the FoxLand home, while spelling and listening, tested first, stayed as plain button lists.
+- **The sort game had been a dead end since the first exam.** Tests checked its data and scores, never what the child sees at the end.
+- **The sort game changed four days before the test.** Results now come at the end, not after each word, so the child needs a short introduction.
+
+## Lessons
+
+1. **Test the end of every activity:** a score, what was wrong, and one clear next step.
+2. **Never lose typed work.** Any new screen with a text box needs a saved draft.
+3. **Review the whole flow when a test is first built,** not in its last week.
+4. **Polish in test-date order.** The first topics tested come first.
+
 ## Still open
 
 - Closed the same day: the guide-overlap test is written, and an independent reviewer found no defects in Review Quizzes 10-11
@@ -110,3 +144,6 @@ The suite grew from 84 to 91 tests, all passing.
 - Module 3 words are never mixed with Module 4 words as wrong choices in their generated questions; only `final_mixed` does that
 - Old commits still hold the 104 photos. Removing them means rewriting history or making the repo private; the user has not asked for either
 - `raw/` has no copy on GitHub now, so new photos need a separate backup
+- After the tests: one shared set of end-of-round buttons, Back to Progress from a suggested activity, and Boss Review starting the missed questions directly
+- Small items: 12.8px text on Home and badges, the vocabulary buttons' 4.42:1 contrast, the 29px "Open chart full size" link, hard terms such as VCCCV, "quest map" in the reward text, and UTC dates in saved scores
+- Not yet checked on a real iPad
