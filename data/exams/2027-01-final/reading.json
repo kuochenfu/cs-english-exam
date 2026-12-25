@@ -479,7 +479,9 @@
           "sampleAnswer": "They had to cut tunnels through hard granite by hand, and they used explosives, which was dangerous. In the winter of 1866 to 1867, storms buried their camps, and avalanches killed some men. They were also paid less than white workers and had to buy their own food. When they went on strike, the company cut off their food.",
           "skill": "evidence"
         }
-      ]
+      ],
+      "image": "assets/2027-01-final/passages/through-the-granite.webp",
+      "imageAlt": "Chinese railroad workers drill into a granite mountainside above a snowy valley."
     },
     {
       "id": "fin_free_land",
@@ -616,7 +618,9 @@
           "sampleAnswer": "Settlers paid a small fee, but they also had to live on the land, build a home, and farm it for five years. They faced dry years, blizzards, and grasshoppers. The land also cost Native American nations a lot, because the government forced them off land where they had lived for a very long time.",
           "skill": "evidence"
         }
-      ]
+      ],
+      "image": "assets/2027-01-final/passages/free-land.webp",
+      "imageAlt": "A settler family stacks blocks of sod to build a house on the treeless plains."
     },
     {
       "id": "fin_rope_in_the_snow",
@@ -752,7 +756,9 @@
           "sampleAnswer": "At the beginning, Clara misses Ohio and calls the farm \"Pa's homestead,\" never \"ours.\" During the blizzard, she ties a rope around her waist, finds the barn, and saves the cow. At the end, she tells Pa, \"It's our homestead, isn't it?\" This shows that she now feels that she belongs there and is proud of it.",
           "skill": "literary_elements"
         }
-      ]
+      ],
+      "image": "assets/2027-01-final/passages/rope-in-the-snow.webp",
+      "imageAlt": "A girl ties a rope to the door handle as a blizzard blows outside and her little brother watches."
     },
     {
       "id": "fin_movie_cowboys",
@@ -889,7 +895,9 @@
           "sampleAnswer": "Movie cowboys chase outlaws and win gunfights, but real cowboys spent long, dusty days moving cattle to railroad towns. Movie cowboys used to look almost the same, but real cowboys included many Black, Mexican, and Native American riders. Gunfights were also much rarer than in movies, because some towns made visitors leave their guns with an officer.",
           "skill": "evidence"
         }
-      ]
+      ],
+      "image": "assets/2027-01-final/passages/movie-cowboys.webp",
+      "imageAlt": "Working cowboys guide a herd of cattle across a dusty plain."
     },
     {
       "id": "fin_two_voices_rail",
@@ -1026,7 +1034,9 @@
           "sampleAnswer": "The poem means that the workers' story was forgotten, but the tunnel they made still reminds us of them. Earlier, the poem says \"the names are gone like smoke in the morning.\" If you listen in the tunnel, it is as if you can still hear a thousand hammers and remember the people who did the work.",
           "skill": "evidence"
         }
-      ]
+      ],
+      "image": "assets/2027-01-final/passages/two-voices-iron-road.webp",
+      "imageAlt": "A young railroad worker writes a letter by lantern light in a snowy mountain camp."
     },
     {
       "id": "fin_oral_practice",
@@ -1100,7 +1110,9 @@
           "sampleAnswer": "In the hurricane story, people face a dangerous storm for a few days. In the homesteading story, people also face bad weather, but their hardships last for years. In both, people stay safer when they prepare and help one another.",
           "skill": "oral"
         }
-      ]
+      ],
+      "image": "assets/2027-01-final/passages/oral-practice.webp",
+      "imageAlt": "A student speaks confidently to a teacher across a desk."
     },
     {
       "id": "fin_opinion_essay",
@@ -1194,7 +1206,9 @@
           "sampleAnswer": "In conclusion, life on a homestead would suit me better than life on the railroad. I would have land, my family, and my own food. Hard work feels lighter when you are building something of your own.",
           "skill": "opinion_writing"
         }
-      ]
+      ],
+      "image": "assets/2027-01-final/passages/opinion-essay.webp",
+      "imageAlt": "A boy at his desk plans an essay with a pencil and three picture cards."
     },
     {
       "id": "q2_night_before_mara",

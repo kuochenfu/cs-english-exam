@@ -1,0 +1,68 @@
+{
+  "generator": "Built-in image_gen",
+  "generatedOn": "2026-12-25",
+  "useCase": "illustration-story",
+  "source": "data/exams/2027-01-final/reading.json (fin_* passages)",
+  "export": {
+    "format": "WebP",
+    "size": [
+      1280,
+      720
+    ],
+    "quality": 86
+  },
+  "styleReferences": [
+    "assets/2026-10-quiz1/passages/the_flying_bathtub.jpg"
+  ],
+  "items": [
+    {
+      "id": "fin_iron_road",
+      "title": "Through the Granite: Chinese Workers and the Railroad",
+      "image": "assets/2027-01-final/passages/through-the-granite.webp",
+      "imageAlt": "Chinese railroad workers drill into a granite mountainside above a snowy valley.",
+      "prompt": "Use case: illustration-story. Asset type: a landscape hero illustration and reading-menu thumbnail for a Grade 5 English review passage. Create ONE finished 16:9 landscape image, 1536x864. Warm polished hand-painted children's storybook art with soft brush textures, believable anatomy, rich but gentle colors, expressive characters and thoughtful light. The reference is a STYLE reference only; do not copy its flying bathtub, dog, characters or composition. Follow this passage-specific scene precisely. Keep main faces and meaningful objects in the central 80% so the composition reads on a small 16:9 card; leave breathing room. No title, readable writing, labels, captions, question answers, border, logo or watermark. No unrelated mascots or extra story events. Illustrate atmosphere and action instead of a collage of every plot point.\nPassage: Through the Granite: Chinese Workers and the Railroad.\nScene: High in the snowy Sierra Nevada in the 1860s, a team of Chinese railroad workers in padded jackets and wide hats works together at the mouth of a tunnel in pale grey granite: two swing hammers while one holds a steel drill, another carries rock away in a wheelbarrow, and one pours hot tea from a kettle. Behind them a curved ledge with new rails leads along the mountain. Dignified, strong, cooperative. No explosion, no train. Calm and safe for 10-year-olds: no injured or panicking people. Show Chinese, Native American, Black and Mexican people, when present, respectfully and naturally, never as caricatures. No readable text, letters, numbers or symbols anywhere."
+    },
+    {
+      "id": "fin_free_land",
+      "title": "Free Land? The Hard Bargain of Homesteading",
+      "image": "assets/2027-01-final/passages/free-land.webp",
+      "imageAlt": "A settler family stacks blocks of sod to build a house on the treeless plains.",
+      "prompt": "Use case: illustration-story. Asset type: a landscape hero illustration and reading-menu thumbnail for a Grade 5 English review passage. Create ONE finished 16:9 landscape image, 1536x864. Warm polished hand-painted children's storybook art with soft brush textures, believable anatomy, rich but gentle colors, expressive characters and thoughtful light. The reference is a STYLE reference only; do not copy its flying bathtub, dog, characters or composition. Follow this passage-specific scene precisely. Keep main faces and meaningful objects in the central 80% so the composition reads on a small 16:9 card; leave breathing room. No title, readable writing, labels, captions, question answers, border, logo or watermark. No unrelated mascots or extra story events. Illustrate atmosphere and action instead of a collage of every plot point.\nPassage: Free Land? The Hard Bargain of Homesteading.\nScene: On the wide treeless Great Plains in the 1870s, a settler family builds a sod house: the father lays a thick strip of grassy earth on a half-built wall as if it were a brick, the mother cuts sod from the ground, and two children carry a small piece together. A covered wagon and a small plowed field stand behind them under a huge sky. Hard work, hopeful mood. No insects. Calm and safe for 10-year-olds: no injured or panicking people. Show Chinese, Native American, Black and Mexican people, when present, respectfully and naturally, never as caricatures. No readable text, letters, numbers or symbols anywhere."
+    },
+    {
+      "id": "fin_rope_in_the_snow",
+      "title": "The Rope in the Snow",
+      "image": "assets/2027-01-final/passages/rope-in-the-snow.webp",
+      "imageAlt": "A girl ties a rope to the door handle as a blizzard blows outside and her little brother watches.",
+      "prompt": "Use case: illustration-story. Asset type: a landscape hero illustration and reading-menu thumbnail for a Grade 5 English review passage. Create ONE finished 16:9 landscape image, 1536x864. Warm polished hand-painted children's storybook art with soft brush textures, believable anatomy, rich but gentle colors, expressive characters and thoughtful light. The reference is a STYLE reference only; do not copy its flying bathtub, dog, characters or composition. Follow this passage-specific scene precisely. Keep main faces and meaningful objects in the central 80% so the composition reads on a small 16:9 card; leave breathing room. No title, readable writing, labels, captions, question answers, border, logo or watermark. No unrelated mascots or extra story events. Illustrate atmosphere and action instead of a collage of every plot point.\nPassage: The Rope in the Snow.\nScene: Inside the doorway of a prairie sod house in January 1888, eleven-year-old Clara, wearing her father's much too large old coat, ties a clothesline rope to the door handle with a determined face; the other end is already around her waist. Her six-year-old brother Will holds the rope and looks up at her. The door stands open a little on a white, swirling blizzard, in which nothing else can be seen. Warm stove light inside, cold blue-white outside. Calm and safe for 10-year-olds: no injured or panicking people. Show Chinese, Native American, Black and Mexican people, when present, respectfully and naturally, never as caricatures. No readable text, letters, numbers or symbols anywhere."
+    },
+    {
+      "id": "fin_movie_cowboys",
+      "title": "Cowboys: The Movie and the Real Thing",
+      "image": "assets/2027-01-final/passages/movie-cowboys.webp",
+      "imageAlt": "Working cowboys guide a herd of cattle across a dusty plain.",
+      "prompt": "Use case: illustration-story. Asset type: a landscape hero illustration and reading-menu thumbnail for a Grade 5 English review passage. Create ONE finished 16:9 landscape image, 1536x864. Warm polished hand-painted children's storybook art with soft brush textures, believable anatomy, rich but gentle colors, expressive characters and thoughtful light. The reference is a STYLE reference only; do not copy its flying bathtub, dog, characters or composition. Follow this passage-specific scene precisely. Keep main faces and meaningful objects in the central 80% so the composition reads on a small 16:9 card; leave breathing room. No title, readable writing, labels, captions, question answers, border, logo or watermark. No unrelated mascots or extra story events. Illustrate atmosphere and action instead of a collage of every plot point.\nPassage: Cowboys: The Movie and the Real Thing.\nScene: On a dusty golden plain in the 1870s, three working cowboys on brown horses guide a long herd of cattle: a Black cowboy in front with a coiled rope, a Mexican vaquero with a wide sombrero, and a young white cowboy at the side. Worn work clothes, wide hats, bandanas, dust glowing in the late sun. The cattle walk calmly. No guns and no fighting. Calm and safe for 10-year-olds: no injured or panicking people. Show Chinese, Native American, Black and Mexican people, when present, respectfully and naturally, never as caricatures. No readable text, letters, numbers or symbols anywhere."
+    },
+    {
+      "id": "fin_two_voices_rail",
+      "title": "Two Voices from the Iron Road: A Letter and a Poem",
+      "image": "assets/2027-01-final/passages/two-voices-iron-road.webp",
+      "imageAlt": "A young railroad worker writes a letter by lantern light in a snowy mountain camp.",
+      "prompt": "Use case: illustration-story. Asset type: a landscape hero illustration and reading-menu thumbnail for a Grade 5 English review passage. Create ONE finished 16:9 landscape image, 1536x864. Warm polished hand-painted children's storybook art with soft brush textures, believable anatomy, rich but gentle colors, expressive characters and thoughtful light. The reference is a STYLE reference only; do not copy its flying bathtub, dog, characters or composition. Follow this passage-specific scene precisely. Keep main faces and meaningful objects in the central 80% so the composition reads on a small 16:9 card; leave breathing room. No title, readable writing, labels, captions, question answers, border, logo or watermark. No unrelated mascots or extra story events. Illustrate atmosphere and action instead of a collage of every plot point.\nPassage: Two Voices from the Iron Road: A Letter and a Poem.\nScene: At night in a small wooden hut in a snowy mountain railroad camp in 1867, a young Chinese worker sits by lantern light and writes a letter with a brush, smiling softly; the paper is turned so that no writing is visible. A friend beside him warms his hands around a cup of steaming tea. Hammers lean against the wall. Through the open door, moonlit snow and a pair of rails curve away like a silver ladder toward a dark tunnel. Calm and safe for 10-year-olds: no injured or panicking people. Show Chinese, Native American, Black and Mexican people, when present, respectfully and naturally, never as caricatures. No readable text, letters, numbers or symbols anywhere."
+    },
+    {
+      "id": "fin_oral_practice",
+      "title": "Oral Test Practice: Talk About Modules 3 and 4",
+      "image": "assets/2027-01-final/passages/oral-practice.webp",
+      "imageAlt": "A student speaks confidently to a teacher across a desk.",
+      "prompt": "Use case: illustration-story. Asset type: a landscape hero illustration and reading-menu thumbnail for a Grade 5 English review passage. Create ONE finished 16:9 landscape image, 1536x864. Warm polished hand-painted children's storybook art with soft brush textures, believable anatomy, rich but gentle colors, expressive characters and thoughtful light. The reference is a STYLE reference only; do not copy its flying bathtub, dog, characters or composition. Follow this passage-specific scene precisely. Keep main faces and meaningful objects in the central 80% so the composition reads on a small 16:9 card; leave breathing room. No title, readable writing, labels, captions, question answers, border, logo or watermark. No unrelated mascots or extra story events. Illustrate atmosphere and action instead of a collage of every plot point.\nPassage: Oral Test Practice: Talk About Modules 3 and 4.\nScene: In a bright, friendly classroom, a ten-year-old student sits across a small desk from a kind teacher and speaks confidently, one hand open as if explaining. Above the student float two soft empty speech bubbles, one holding a small painted volcano and the other a small covered wagon. The teacher listens and nods. A closed storybook without writing lies on the desk. Encouraging, relaxed mood. Calm and safe for 10-year-olds: no injured or panicking people. Show Chinese, Native American, Black and Mexican people, when present, respectfully and naturally, never as caricatures. No readable text, letters, numbers or symbols anywhere."
+    },
+    {
+      "id": "fin_opinion_essay",
+      "title": "Writing Practice: The Opinion Essay",
+      "image": "assets/2027-01-final/passages/opinion-essay.webp",
+      "imageAlt": "A boy at his desk plans an essay with a pencil and three picture cards.",
+      "prompt": "Use case: illustration-story. Asset type: a landscape hero illustration and reading-menu thumbnail for a Grade 5 English review passage. Create ONE finished 16:9 landscape image, 1536x864. Warm polished hand-painted children's storybook art with soft brush textures, believable anatomy, rich but gentle colors, expressive characters and thoughtful light. The reference is a STYLE reference only; do not copy its flying bathtub, dog, characters or composition. Follow this passage-specific scene precisely. Keep main faces and meaningful objects in the central 80% so the composition reads on a small 16:9 card; leave breathing room. No title, readable writing, labels, captions, question answers, border, logo or watermark. No unrelated mascots or extra story events. Illustrate atmosphere and action instead of a collage of every plot point.\nPassage: Writing Practice: The Opinion Essay.\nScene: A ten-year-old boy at a wooden desk by a window holds a pencil and thinks with a bright expression over a blank sheet of paper. In front of him lie three small cards with only simple pictures: a heart, a calm smiling face and a house with a family. An emergency backpack and a flashlight stand beside the desk. The paper is blank. Focused, cheerful mood. Calm and safe for 10-year-olds: no injured or panicking people. Show Chinese, Native American, Black and Mexican people, when present, respectfully and naturally, never as caricatures. No readable text, letters, numbers or symbols anywhere."
+    }
+  ]
+}

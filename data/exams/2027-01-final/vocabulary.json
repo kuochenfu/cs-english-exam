@@ -1191,7 +1191,9 @@
       ],
       "synonyms": [
         "be made up"
-      ]
+      ],
+      "image": "assets/2027-01-final/vocabulary/consist.webp",
+      "imageAlt": "A bowl of fruit salad sits beside the four fruits it is made of."
     },
     {
       "module": 4,
@@ -1223,7 +1225,9 @@
         "anchored",
         "secured",
         "fastened"
-      ]
+      ],
+      "image": "assets/2027-01-final/vocabulary/handy.webp",
+      "imageAlt": "A girl takes a small pocketknife tool from her belt and easily cuts a rope on a package."
     },
     {
       "module": 4,
@@ -1253,7 +1257,9 @@
         "complaint",
         "casualty",
         "care"
-      ]
+      ],
+      "image": "assets/2027-01-final/vocabulary/hardship.webp",
+      "imageAlt": "A tired pioneer family leans into wind and snow as they push their wagon."
     },
     {
       "module": 4,
@@ -1275,7 +1281,9 @@
       ],
       "avoid": [
         "domain"
-      ]
+      ],
+      "image": "assets/2027-01-final/vocabulary/knowledge.webp",
+      "imageAlt": "A grandmother shows two children which wild plants are safe to use."
     },
     {
       "module": 4,
@@ -1305,7 +1313,9 @@
         "farm",
         "area",
         "zone"
-      ]
+      ],
+      "image": "assets/2027-01-final/vocabulary/post.webp",
+      "imageAlt": "Travelers trade furs for goods at a log trading post beside the trail."
     },
     {
       "module": 4,
@@ -1325,7 +1335,9 @@
       "avoid": [
         "category",
         "complaint"
-      ]
+      ],
+      "image": "assets/2027-01-final/vocabulary/slogan.webp",
+      "imageAlt": "Children carry a banner with a water drop, a heart, and a leaf while people repeat the same short message."
     },
     {
       "module": 4,
@@ -1360,7 +1372,9 @@
         "adjusted",
         "convenient",
         "main"
-      ]
+      ],
+      "image": "assets/2027-01-final/vocabulary/typical.webp",
+      "imageAlt": "Wagon families all cook the same kind of supper beside matching wagons."
     },
     {
       "module": 4,
@@ -1381,7 +1395,9 @@
       ],
       "avoid": [
         "typical"
-      ]
+      ],
+      "image": "assets/2027-01-final/vocabulary/patriotic.webp",
+      "imageAlt": "A family proudly waves flags as a parade goes by."
     },
     {
       "module": 4,
@@ -1405,7 +1421,9 @@
       "avoid": [
         "hardship",
         "suffering"
-      ]
+      ],
+      "image": "assets/2027-01-final/vocabulary/complaint.webp",
+      "imageAlt": "A diner politely points at a bowl of cold soup while the waiter listens."
     },
     {
       "module": 4,
@@ -1440,7 +1458,9 @@
         "type",
         "foundation",
         "reservoir"
-      ]
+      ],
+      "image": "assets/2027-01-final/vocabulary/domain.webp",
+      "imageAlt": "A queen looks over all the land she controls from a castle balcony."
     },
     {
       "module": 4,
@@ -1464,7 +1484,9 @@
         "set off",
         "trigger",
         "spark"
-      ]
+      ],
+      "image": "assets/2027-01-final/vocabulary/employ.webp",
+      "imageAlt": "A bakery owner shakes hands with a new worker and gives her an apron."
     },
     {
       "module": 4,
@@ -1499,7 +1521,9 @@
         "patriotic",
         "original",
         "widespread"
-      ]
+      ],
+      "image": "assets/2027-01-final/vocabulary/primary.webp",
+      "imageAlt": "A firefighter carries a child and a kitten to safety while a hose and a helmet lie behind him."
     },
     {
       "module": 4,
@@ -1530,7 +1554,9 @@
         "station",
         "base",
         "reservoir"
-      ]
+      ],
+      "image": "assets/2027-01-final/vocabulary/residence.webp",
+      "imageAlt": "A family arrives home and opens the front door of their brick house."
     },
     {
       "module": 4,
@@ -1549,7 +1575,9 @@
         "evacuation",
         "maintenance",
         "complaint"
-      ]
+      ],
+      "image": "assets/2027-01-final/vocabulary/sacrifice.webp",
+      "imageAlt": "A girl gives her savings jar to help buy a coat for her little brother."
     },
     {
       "module": 4,
@@ -1574,7 +1602,9 @@
         "sideways",
         "handy",
         "modified"
-      ]
+      ],
+      "image": "assets/2027-01-final/vocabulary/celestial.webp",
+      "imageAlt": "Two children look through a telescope at the moon, planets, and stars."
     },
     {
       "module": 4,
@@ -1603,7 +1633,9 @@
         "area",
         "zone",
         "foundation"
-      ]
+      ],
+      "image": "assets/2027-01-final/vocabulary/homestead.webp",
+      "imageAlt": "A sod house, a barn, and plowed fields stand together on the open prairie."
     }
   ],
   "extraDistractors": [

@@ -33,5 +33,5 @@ Build date: 2026-12-24, one session. Tests: 12/29 to 1/6 (Module 3 Weeks 1-3 and
 
 - My Next Grammar Lessons 11-12 pages: the grammar scope is inferred until they arrive
 - Module 4 homework, Know-It, Show-It pp. 72, 75, 79, 82, and the story texts for the oral test
-- Pictures for the 16 Module 4 words and the 7 new reading cards; badge art of its own
+- Badge art of its own (the 23 word and reading pictures were added on 2026-12-25)
 - Module 3 words are never mixed with Module 4 words as wrong choices in their generated questions; only `final_mixed` does that

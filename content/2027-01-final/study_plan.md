@@ -68,4 +68,5 @@ Two reviewers (reading/listening; vocabulary/spelling/grammar) read every new it
 3. Know-It, Show-It pp. 72, 75, 79, 82 (and the Module 3 pages)
 4. Into Reading texts or story summaries, for the oral test
 5. Opinion essay prompt or rubric, if the teacher shared one
-6. Pictures for the 16 Module 4 words and the 7 new reading cards; badge art of its own
+6. ~~Pictures for the 16 Module 4 words and the 7 new reading cards~~ — made 2026-12-25 with Codex image_gen (`assets/2027-01-final/`; prompts in `image-art/`)
+7. Badge art of its own

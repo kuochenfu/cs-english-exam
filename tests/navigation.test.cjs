@@ -1371,7 +1371,7 @@ test('Fall Final authored data is valid and has no length giveaway', () => {
       assert.match(s, new RegExp(`\\b${w.word}\\w*`, 'i'), `${w.word}: ${s}`);
       if (w.module === 4) assert.equal(s.match(new RegExp(`\\b${w.word}`, 'gi')).length, 1, `${w.word} appears twice: ${s}`);
     }
-    if (w.image) assert.ok(fs.existsSync(w.image), w.word);
+    assert.ok(w.image && fs.existsSync(w.image) && w.imageAlt, w.word + ' picture');
   }
   for (const s of final.vocabulary.practiceSets) { unique(s.items.map(i => i.q), s.id); s.items.forEach(q => mcq(q, `${s.id}: ${q.q}`)); }
   for (const l of final.spelling.lists) {
@@ -1383,7 +1383,7 @@ test('Fall Final authored data is valid and has no length giveaway', () => {
   final.grammar.practiceSets.forEach(s => s.items.forEach(q => mcq(q, q.id)));
   for (const p of final.reading.passages) {
     unique(p.questions.map(q => q.q), p.id);
-    if (p.image) assert.ok(fs.existsSync(p.image), p.id);
+    assert.ok(p.image && fs.existsSync(p.image) && p.imageAlt, p.id + ' picture');
     for (const q of p.questions) {
       assert.ok(final.reading.skills[q.skill], `${p.id}: ${q.skill}`);
       if (q.type === 'short') assert.ok(q.sampleAnswer, p.id); else mcq(q, `${p.id}: ${q.q}`);
